@@ -1,0 +1,43 @@
+{
+ "frames": 150,
+ "width": 1200,
+ "height": 1200,
+ "widthMobile": 720,
+ "heightMobile": 720,
+ "pattern": "seq/box_{###}.webp",
+ "patternMobile": "seq-m/box_{###}.webp",
+ "totalBytesDesktop": 4842220,
+ "totalBytesMobile": 2162734,
+ "qualityDesktop": 88,
+ "qualityMobile": 82,
+ "segments": {
+  "closed": [
+   1,
+   50
+  ],
+  "open": [
+   50,
+   100
+  ],
+  "flat": [
+   100,
+   150
+  ]
+ },
+ "stills": {
+  "hero-closed-1600.webp": 39082,
+  "hero-closed-2400.webp": 62214,
+  "hero-dieline-1600.webp": 44790,
+  "hero-dieline-2400.webp": 71308,
+  "hero-navy-foil-1600.webp": 42102,
+  "hero-navy-foil-2400.webp": 63792,
+  "hero-open-1600.webp": 41994,
+  "hero-open-2400.webp": 67660
+ },
+ "variants": [
+  "navy"
+ ],
+ "mobileVariants": [
+  "navy"
+ ]
+}

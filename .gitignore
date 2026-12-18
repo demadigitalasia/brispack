@@ -1,0 +1,7 @@
+.DS_Store
+*.blend1
+*.png.preview.png
+__pycache__/
+
+# Frame PNG mentah dari Blender (±460 MB). Bisa dibuat ulang dari box-mailer*.blend; versi web ada di seq*/
+assets/3d/render/

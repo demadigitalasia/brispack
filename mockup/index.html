@@ -1,0 +1,1448 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup toko online Brispack</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20128%20128%22%3E%3Cstyle%3E%40media%20%28prefers-color-scheme%3Adark%29%7Bpath%7Bfill%3A%23FFFFFF%7D%7D%3C/style%3E%3Cpath%20fill%3D%22%231C2161%22%20fill-rule%3D%22evenodd%22%20d%3D%22M8%2034L55%2062V124L8%2096ZM20%2055V68L43%2081V68ZM20%2080V93L43%20106V93ZM13%2025L64%200L115%2025L64%2052ZM42%2025L64%2037L86%2025L64%2014ZM73%2062L120%2034V80L88%2099V115L73%20124ZM88%2068V84L108%2072V56Z%22/%3E%3C/svg%3E">
+<meta name="claude:search" content="Mockup website dan toko online Brispack, produsen kemasan custom: hero gelap dengan box kraft yang berubah saat di-scroll, katalog box dan paper bag, kalkulator harga per pcs, keranjang, checkout dengan ongkir dan simulasi pembayaran Midtrans, dan lacak pesanan. Gaya premium navy, silver, kraft dengan aksen oranye, mirip situs produk sinematik dan profil pabrik industri.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500..800&family=Red+Hat+Text:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--mid:#0e1033;--navy:#1c2161;--navy2:#262c7a;--silver:#a9afb8;--steel:#6e7581;--kraft:#b98a5a;--paper:#eeece8;--soft:#f6f5f2;--white:#fff;--ink:#121318;--mute:#5b606b;--or:#e2551f;--or2:#c2410c;--ok:#18794e;--line:rgba(18,19,24,.12);--lined:rgba(255,255,255,.14);--r:18px;--disp:'Red Hat Display',system-ui,sans-serif;--text:'Red Hat Text',system-ui,sans-serif;--fs-xs:12px;--fs-sm:14px;--fs-base:16px;--fs-md:18px;--fs-lg:var(--fs-lg);--fs-xl:30px;--fs-h2:clamp(30px,3.4vw,48px);--fs-h1:clamp(36px,4.4vw,60px);--fs-hero:clamp(38px,5vw,76px)}
+:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--paper);color:var(--ink);font:var(--fs-base)/1.55 var(--text);overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+button{font:inherit}
+small{font-size:var(--fs-sm)}
+.radios label small{flex:none}
+@media(max-width:560px){.radios label{flex-wrap:wrap}.radios label .small{order:3;flex-basis:100%;padding-left:32px}}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.05;margin:0;letter-spacing:-.02em}
+h1{font-size:var(--fs-h1)}
+h2{font-size:var(--fs-h2)}
+h3{font-size:var(--fs-lg);letter-spacing:-.01em}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+.band{padding-block:clamp(56px,8vw,112px)}
+.dark{background:var(--mid);color:#fff}
+.navy{background:var(--navy);color:#fff}
+.white{background:#fff}
+.mute{color:var(--mute)}
+.dark .mute,.navy .mute{color:#b7bcd0}
+.lede{font-size:var(--fs-md);max-width:56ch}
+.small{font-size:var(--fs-sm)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:0;font:600 var(--fs-base) var(--text);text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+.btn:active{transform:scale(.98)}
+.buy{background:var(--or2);color:#fff}.buy:hover{background:#a8370a}
+.buy.big{background:var(--or);font-size:var(--fs-md);font-weight:700}
+.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.ghost:hover{background:rgba(127,127,127,.12)}
+.ink{background:var(--ink);color:#fff}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.grid{display:grid;gap:clamp(14px,2vw,24px)}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.g3{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.g4{grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr))}
+.split{display:grid;gap:clamp(24px,4vw,56px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.split{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center}.split.rev{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}}
+
+/* note + header */
+.note{background:var(--ink);color:#d6d8de;font-size:var(--fs-sm);text-align:center;padding:7px 16px}
+header{position:sticky;top:0;z-index:40;background:rgba(14,16,51,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);color:#fff;border-bottom:1px solid var(--lined)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 var(--fs-md) var(--disp);letter-spacing:.02em}
+.logo svg{height:30px;width:auto;flex:none;display:block}
+.logo small{font:500 var(--fs-xs) var(--text);color:var(--silver);letter-spacing:0;display:block;margin-top:-3px}
+nav.main{display:flex;gap:4px;margin-left:auto}
+nav.main a{padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:500;font-size:var(--fs-sm);color:#dfe2ee}
+nav.main a:hover,nav.main a[aria-current=page]{background:rgba(255,255,255,.1);color:#fff}
+.cartbtn{position:relative;display:inline-grid;place-items:center;width:46px;height:46px;border-radius:999px;background:rgba(255,255,255,.1);color:#fff;text-decoration:none}
+.cartbtn b{position:absolute;top:-2px;right:-2px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--or);font-size:var(--fs-xs);display:grid;place-items:center}
+@media(max-width:1099px){nav.main{display:none}.cartbtn{margin-left:0}header .buy{margin-left:auto}}
+@media(max-width:860px){header .buy{display:none}.cartbtn{margin-left:auto}}
+.mnav{display:none}
+@media(max-width:1099px){.mnav{display:flex;gap:6px;overflow-x:auto;padding:8px max(4vw,16px);background:var(--mid);border-bottom:1px solid var(--lined)}.mnav a{flex:none;color:#dfe2ee;text-decoration:none;font-size:var(--fs-sm);padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.08)}}
+
+/* views */
+.view{display:none}.view.on{display:block}
+
+/* hero scroll: lembar spek. Box di tengah dengan tanda potong cetak, copy di kiri, spek di kanan */
+.hero{position:relative;height:300vh;background:radial-gradient(46% 52% at 50% 48%,#232870 0%,#15184a 52%,var(--mid) 82%)}
+.hero .stick{position:sticky;top:68px;height:calc(100vh - 68px);height:calc(100svh - 68px);overflow:hidden}
+.hero .stick::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent calc(50% - .5px),rgba(255,255,255,.06) 50%,transparent calc(50% + .5px)),linear-gradient(0deg,transparent calc(52% - .5px),rgba(255,255,255,.06) 52%,transparent calc(52% + .5px))}
+.hframe{position:relative;height:100%;max-width:1440px;margin:0 auto;padding:clamp(20px,3.4vh,40px) max(3.4vw,16px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,.72fr);grid-template-rows:auto minmax(0,1fr) auto;column-gap:clamp(16px,2.4vw,40px)}
+.kick{grid-column:1/-1;display:flex;justify-content:space-between;gap:16px;font:600 var(--fs-xs)/1.4 var(--disp);letter-spacing:.16em;text-transform:uppercase;color:#8d93b3}
+.kick b{color:#fff;font-weight:600}
+.hero .copy{grid-column:1;grid-row:2/4;align-self:end;position:relative;z-index:2}
+.hero h1{color:#fff;font-size:var(--fs-hero);line-height:.98;letter-spacing:-.035em;max-width:9.5ch}
+.hero h1 em{font-style:normal;color:var(--silver)}
+.hero .lede{color:#b9bed6;margin-top:20px;font-size:var(--fs-base);max-width:36ch}
+.hero .row{margin-top:26px;gap:10px}
+.stage{grid-column:2;grid-row:2/4;align-self:center;justify-self:center;position:relative;aspect-ratio:1;width:min(100%,calc(100svh - 190px),780px)}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;will-change:transform,opacity;filter:drop-shadow(0 40px 50px rgba(0,0,0,.45))}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;transform:scale(1.12)}
+.stage canvas[hidden]{display:none}
+.halo{position:absolute;inset:8%;border-radius:50%;background:radial-gradient(closest-side,rgba(150,160,255,.16),rgba(150,160,255,0))}
+.floor{position:absolute;left:20%;right:20%;bottom:13%;height:6%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.45),transparent)}
+.crop{position:absolute;inset:4%;pointer-events:none}
+.crop i{position:absolute;width:22px;height:22px;border-color:rgba(255,255,255,.38);border-style:solid;border-width:0}
+.crop i:nth-child(1){top:0;left:0;border-top-width:1px;border-left-width:1px}
+.crop i:nth-child(2){top:0;right:0;border-top-width:1px;border-right-width:1px}
+.crop i:nth-child(3){bottom:0;left:0;border-bottom-width:1px;border-left-width:1px}
+.crop i:nth-child(4){bottom:0;right:0;border-bottom-width:1px;border-right-width:1px}
+.reg{position:absolute;top:-3px;right:34px;width:22px;height:22px;opacity:.55}
+.dim{position:absolute;left:0;right:0;bottom:-4px;transform:translateY(100%);display:flex;justify-content:space-between;font:500 var(--fs-xs) var(--disp);letter-spacing:.12em;color:#7f86a8;text-transform:uppercase}
+.hero .side{grid-column:3;grid-row:2/4;align-self:end;display:grid;gap:22px;position:relative;z-index:2}
+.count{font:600 var(--fs-sm) var(--disp);letter-spacing:.08em;color:#8d93b3;font-variant-numeric:tabular-nums}
+.count b{color:#fff;font-size:var(--fs-xl);letter-spacing:-.02em;margin-right:4px}
+.steps{list-style:none;margin:0;padding:0 0 0 16px;position:relative;display:grid;gap:12px}
+.steps::before{content:"";position:absolute;left:0;top:4px;bottom:4px;width:1px;background:rgba(255,255,255,.14)}
+.steps::after{content:"";position:absolute;left:0;top:4px;width:1px;height:calc((100% - 8px)*var(--p,0));background:#fff}
+.steps li{display:flex;gap:12px;align-items:baseline;font-size:var(--fs-sm);color:#7f86a8;transition:color .25s}
+.steps li b{font:600 var(--fs-xs) var(--disp);letter-spacing:.12em}
+.steps li.on{color:#fff}
+.spec{margin:0;display:grid;gap:10px;padding-top:18px;border-top:1px solid var(--lined)}
+.spec div{display:grid;gap:2px}
+.spec dt{font:600 var(--fs-xs) var(--disp);letter-spacing:.14em;text-transform:uppercase;color:#7f86a8}
+.spec dd{margin:0;font-size:var(--fs-sm);color:#e4e6f1}
+.vsw{display:inline-flex;justify-self:start;gap:4px;padding:4px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--lined)}
+.vsw[hidden]{display:none}
+.vsw button{min-height:40px;padding:0 14px;border:0;border-radius:999px;background:none;color:#aab0c8;font:500 var(--fs-sm) var(--text);cursor:pointer}
+.vsw button[aria-pressed=true]{background:#fff;color:var(--mid)}
+.scrollhint{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);font:600 var(--fs-xs) var(--disp);letter-spacing:.2em;text-transform:uppercase;color:#7f86a8;display:flex;flex-direction:column;align-items:center;gap:8px}
+.scrollhint::after{content:"";width:1px;height:28px;background:linear-gradient(#7f86a8,transparent)}
+@media(max-width:1179px) and (min-width:900px){.hframe{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)} .hero .side{grid-column:2;grid-row:3;grid-template-columns:auto 1fr;align-items:end;margin-top:12px} .hero .side .spec,.scrollhint{display:none}.stage{grid-row:2;width:min(100%,calc(100svh - 360px),620px)}.dim{display:none}}
+@media(max-width:899px){.hero{height:240vh}.hframe{grid-template-columns:1fr;grid-template-rows:auto auto auto auto;align-content:start;row-gap:14px;padding-top:18px}.kick span:last-child{display:none}.hero .copy{grid-row:2;align-self:start}.hero h1{font-size:var(--fs-hero)}.hero .lede{display:none}.hero .row{margin-top:14px}.stage{grid-column:1;grid-row:3;width:min(82vw,calc(100svh - 400px),420px)} .hero .side{grid-column:1;grid-row:4;grid-template-columns:auto 1fr;align-items:center;gap:14px} .hero .side .spec,.dim,.scrollhint,.hero .stick::before{display:none}.steps{display:flex;gap:12px;padding:0}.steps::before,.steps::after{display:none}.steps li{font-size:var(--fs-sm);white-space:nowrap}.steps li b{display:none}.hero .row{flex-wrap:nowrap}.hero .row .btn{flex:1 1 auto;white-space:nowrap;min-height:46px;padding:0 14px;font-size:var(--fs-base)}.count b{font-size:var(--fs-lg)}.vsw{grid-column:1/-1}}
+@media (prefers-reduced-motion:reduce){.hero{height:auto}.hero .stick{position:relative;height:auto}.hframe{min-height:100svh}.scrollhint{display:none}}
+
+/* strip */
+:root{--gut:max(max(4vw,16px),calc((100vw - 1240px)/2 + max(4vw,16px)))}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px var(--gut) 22px;scroll-padding-inline:var(--gut);scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip>.pc{flex:0 0 clamp(220px,21vw,264px);scroll-snap-align:start}
+.sbar{display:flex;align-items:center;gap:16px;margin-top:6px}
+.sbar .track{flex:1;height:1px;background:var(--line);position:relative}
+.sbar .track i{position:absolute;left:0;top:-1px;height:3px;background:var(--ink);width:var(--w,20%);transform:translateX(var(--x,0));transition:transform .15s}
+.sbar .cnt{font:600 var(--fs-xs) var(--disp);letter-spacing:.12em;color:var(--steel);font-variant-numeric:tabular-nums}
+/* kartu produk: dipakai di beranda dan katalog */
+.pc{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:#fff;border-radius:16px;overflow:hidden;border:1px solid rgba(18,19,24,.07);transition:border-color .25s,box-shadow .35s}
+.pc:hover{border-color:rgba(18,19,24,.18);box-shadow:0 22px 44px -18px rgba(14,16,51,.28)}
+.pc-im{position:relative;aspect-ratio:1;background:#f2f0eb;overflow:hidden}
+.pc-im::after{content:"";position:absolute;left:22%;right:22%;bottom:11%;height:7%;border-radius:50%;background:radial-gradient(closest-side,rgba(14,16,51,.22),transparent);transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .5s}
+.pc-im img{position:absolute;inset:9%;width:82%;height:82%;object-fit:contain;z-index:1;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.pc:hover .pc-im img{transform:translateY(-8px) scale(1.03)}
+.pc:hover .pc-im::after{transform:scaleX(.86);opacity:.7}
+.pc-no{position:absolute;top:12px;left:14px;z-index:2;font:600 var(--fs-xs) var(--disp);letter-spacing:.14em;color:#9b9ea8}
+.pc-tx{padding:16px 18px 16px;display:grid;gap:3px;flex:1;align-content:start}
+.pc-cat{font:600 var(--fs-xs) var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--steel)}
+.pc b{font:600 var(--fs-md)/1.2 var(--disp);letter-spacing:-.01em;margin-top:2px}
+.pc-dim{font-size:var(--fs-sm);color:var(--mute);font-variant-numeric:tabular-nums}
+.pc-t{font-size:var(--fs-sm);color:var(--mute);margin-top:4px}
+.pc-pr{display:flex;align-items:baseline;gap:4px;margin:12px 18px 0;padding:12px 0 16px;border-top:1px solid var(--line);font-size:var(--fs-sm);color:var(--mute)}
+.pc-pr strong{font:600 var(--fs-md) var(--disp);color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.pc-pr i{margin-left:auto;font-style:normal;font-size:var(--fs-base);color:var(--ink);transition:transform .25s}
+.pc:hover .pc-pr i{transform:translateX(4px)}
+.pc.custom{background:var(--mid);color:#fff;border-color:var(--mid)}
+.pc.custom .pc-im{background:radial-gradient(70% 60% at 50% 45%,#262c7a,var(--mid))}
+.pc.custom .pc-im::after{display:none}
+.pc.custom .pc-cat,.pc.custom .pc-dim,.pc.custom .pc-t,.pc.custom .pc-pr{color:#aab0c8}
+.pc.custom .pc-pr{border-color:var(--lined)}
+.pc.custom .pc-pr strong,.pc.custom .pc-pr i{color:#fff}
+/* label bagian */
+.kicker{display:flex;gap:10px;align-items:center;font:600 var(--fs-xs) var(--disp);letter-spacing:.16em;text-transform:uppercase;color:var(--steel);margin-bottom:16px}
+.kicker::before{content:attr(data-n);color:var(--ink)}
+.dark .kicker,.full .kicker,.cta .kicker{color:#8d93b3}.dark .kicker::before,.full .kicker::before,.cta .kicker::before{color:#fff}
+/* muncul saat discroll */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference){.hframe>.kick,.hero .copy>*,.hero .side{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.hero .copy>:nth-child(2){animation-delay:.08s}.hero .copy>:nth-child(3){animation-delay:.16s} .hero .side{animation-delay:.24s}.crop i{animation:rise .9s .3s both}}
+.price{font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.dark .price,.navy .price{color:#fff}
+.arrows{display:flex;gap:8px}
+.arrows button{width:46px;height:46px;border-radius:999px;border:1px solid rgba(18,19,24,.18);background:transparent;cursor:pointer;font-size:var(--fs-md);color:var(--ink);transition:background .2s,color .2s}
+.arrows button:hover{background:var(--ink);color:#fff}
+
+/* photo blocks */
+.photo{position:relative;border-radius:calc(var(--r) + 6px);overflow:hidden;background:#0e1033}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo .tag{position:absolute;left:14px;bottom:14px;background:rgba(14,16,51,.78);color:#fff;font-size:var(--fs-sm);padding:6px 10px;border-radius:999px;backdrop-filter:blur(6px)}
+.full{position:relative;min-height:clamp(460px,70vh,720px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.full>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.full::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,16,51,.1) 0%,rgba(14,16,51,.55) 55%,rgba(14,16,51,.92) 100%);z-index:1}
+.full .wrap{position:relative;z-index:2;width:100%;padding-block:clamp(40px,6vw,72px)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:40px;border-top:1px solid rgba(255,255,255,.28)}
+.kpis div{padding:18px 20px 0 0}
+.kpis div+div{padding-left:20px;border-left:1px solid rgba(255,255,255,.14)}
+.kpis b{display:block;font:600 var(--fs-h2)/1 var(--disp);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.kpis span{display:block;margin-top:8px;font-size:var(--fs-sm);color:#c3c8da}
+@media(max-width:699px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}.kpis div:nth-child(3){padding-left:0;border-left:0}}
+
+.mach{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:0 28px}
+.mach section{border-top:2px solid var(--ink);padding-top:14px}
+.mach h3{display:flex;justify-content:space-between;font:600 var(--fs-xs) var(--disp);letter-spacing:.16em;text-transform:uppercase;color:var(--ink);margin-bottom:6px}
+.mach h3 span{color:var(--steel)}
+.mach ol{list-style:none;margin:0;padding:0}
+.mach li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:2px 8px;padding:12px 0;border-bottom:1px solid var(--line)}
+.mach li i{grid-row:span 2;font:600 var(--fs-xs) var(--disp);letter-spacing:.1em;color:var(--steel);font-style:normal;padding-top:4px}
+.mach li b{font:600 var(--fs-md) var(--disp)}
+.mach li span{font-size:var(--fs-sm);color:var(--mute)}
+
+/* finishing */
+.fin{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.fin figure{margin:0;position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:#111}
+.fin img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.fin figure:hover img{transform:scale(1.05)}
+.fin figcaption{position:absolute;inset:auto 0 0 0;padding:56px 20px 20px;background:linear-gradient(transparent,rgba(10,11,30,.78));color:#fff}
+.fin figcaption em{display:block;font:600 var(--fs-xs) var(--disp);font-style:normal;letter-spacing:.16em;color:#aab0c8;margin-bottom:6px}
+.fin figcaption b{font:600 var(--fs-md) var(--disp);display:block}
+
+/* industries */
+.inds{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.inds a{position:relative;display:block;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;text-decoration:none;color:#fff;background:#111}
+.inds a img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.inds a:hover img{transform:scale(1.05)}
+.inds a div{position:absolute;inset:auto 0 0 0;padding:20px;background:linear-gradient(transparent,rgba(10,11,30,.9))}
+.inds b{font:600 var(--fs-lg) var(--disp);display:block}
+.inds a div span{display:block;color:#d5d8e6}
+.inds a div em{display:inline-flex;gap:6px;margin-top:12px;font:600 var(--fs-sm) var(--text);font-style:normal;opacity:0;transform:translateY(6px);transition:.3s}
+.inds a:hover div em,.inds a:focus-visible div em{opacity:1;transform:none}
+@media(min-width:1000px){.inds{grid-template-columns:1.25fr 1fr 1fr}.inds a:first-child{grid-row:span 2;aspect-ratio:auto}}
+
+/* process */
+.proc{display:grid;gap:0;counter-reset:s}
+.proc li{list-style:none;display:grid;grid-template-columns:54px minmax(0,1fr) auto;gap:16px;align-items:start;padding:18px 0;border-top:1px solid var(--lined)}
+.proc li::before{counter-increment:s;content:counter(s,decimal-leading-zero);font:600 var(--fs-sm) var(--disp);letter-spacing:.1em;color:#8d93b3;padding-top:4px}
+.proc b{font:600 var(--fs-md) var(--disp);display:block}
+.proc em{font-style:normal;font-size:var(--fs-sm);color:#b7bcd0;white-space:nowrap}
+.proc{padding:0;margin:0}
+
+.paym{margin:26px 0 0;border-top:1px solid var(--line)}
+.paym div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;padding:13px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.paym dt{font:600 var(--fs-xs) var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--steel)}
+.paym dd{margin:0;font-weight:600}
+
+/* cta */
+.cta{position:relative;overflow:hidden;color:#fff}
+.cta>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cta .wrap{position:relative}
+.card{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(18px,2.4vw,28px)}
+label.f{display:block;font-size:var(--fs-sm);font-weight:600;margin-bottom:12px}
+label.f>span{display:block;margin-bottom:6px}
+input,select,textarea{width:100%;font:var(--fs-base) var(--text);padding:12px 14px;border-radius:12px;border:1.5px solid #d4d6dc;background:#fff;color:var(--ink);min-height:48px}
+textarea{min-height:96px;resize:vertical}
+.fgrid{display:grid;gap:0 14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+
+footer{background:var(--ink);color:#c8cbd3}
+footer .wrap{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));padding-block:56px 28px}
+footer b{color:#fff;display:block;margin-bottom:10px;font:600 var(--fs-base) var(--disp)}
+footer a{display:block;text-decoration:none;padding:4px 0;color:#c8cbd3}
+footer a:hover{color:#fff}
+.flogo svg{height:26px;width:auto;display:block;margin-bottom:14px}
+.fpay{border-top:1px solid rgba(255,255,255,.08)}
+.fpay .wrap{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:14px 32px;padding-block:22px;align-items:center}
+.fpay p{margin:0;font-size:var(--fs-sm);color:#8a8e9a;line-height:1.45}
+.fpay p b{display:block;margin:0 0 2px;font:600 var(--fs-xs) var(--disp);letter-spacing:.14em;text-transform:uppercase;color:#c8cbd3}
+.pmg{display:flex;flex-wrap:wrap;gap:8px 18px}
+.pmg ul{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.pmg li{display:grid;place-items:center;height:36px;min-width:58px;padding:0 10px;border-radius:6px;background:#fff}
+.pmg img{display:block;height:16px;width:auto;max-width:84px}
+.pmg .sq img{height:24px}.pmg .wd img{height:22px;max-width:none}
+@media(max-width:699px){.fpay .wrap{grid-template-columns:1fr}}
+.fbar{border-top:1px solid rgba(255,255,255,.08)}
+.fbar .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-block:18px 22px;font-size:var(--fs-sm);color:#8a8e9a}
+
+/* catalog */
+.pagehead{padding-block:clamp(40px,6vw,72px) 28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:500 var(--fs-base) var(--text);cursor:pointer;color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.pill{display:inline-block;font-size:var(--fs-xs);font-weight:600;padding:3px 9px;border-radius:999px;background:var(--paper);color:var(--mute)}
+
+/* product */
+.pwrap{display:grid;gap:clamp(20px,3vw,40px);grid-template-columns:minmax(0,1fr);padding-block:28px 72px}
+@media(min-width:980px){.pwrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:start}.pstick{position:sticky;top:88px}}
+.pstage{border-radius:calc(var(--r) + 6px);background:radial-gradient(60% 55% at 50% 48%,#2a2f7c,#121543 70%);aspect-ratio:1;position:relative;overflow:hidden}
+.pstage img{position:absolute;inset:8%;width:84%;height:84%;object-fit:contain;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45));transition:opacity .35s,transform .5s}
+.pstage .g2l{position:absolute;inset:20%;border-radius:50%;background:radial-gradient(closest-side,rgba(226,85,31,.3),transparent)}
+.thumbs{display:flex;gap:10px;margin-top:12px}
+.thumbs button{width:76px;height:76px;border-radius:14px;border:2px solid transparent;background:#fff;padding:6px;cursor:pointer}
+.thumbs button[aria-pressed=true]{border-color:var(--navy)}
+.thumbs img{width:100%;height:100%;object-fit:contain}
+.opt{margin-top:22px}
+.opt>p{font-weight:600;margin-bottom:8px}
+.dims{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.dims label{font-size:var(--fs-sm);color:var(--mute)}
+.checks{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.checks label{display:flex;gap:10px;align-items:center;min-height:48px;padding:0 14px;border-radius:12px;background:#fff;border:1.5px solid var(--line);cursor:pointer;font-size:var(--fs-sm)}
+.checks input{width:20px;height:20px;min-height:0;accent-color:var(--navy)}
+.checks small{margin-left:auto;color:var(--mute)}
+input[type=range]{padding:0;border:0;min-height:44px;accent-color:var(--or)}
+.quote{background:var(--mid);color:#fff;border-radius:calc(var(--r) + 4px);padding:clamp(20px,2.6vw,30px);margin-top:24px}
+.quote .unit{font:600 var(--fs-h2) var(--disp);letter-spacing:-.03em;line-height:1}
+.quote .tot{font-size:var(--fs-md);color:#c9cde0;margin-top:6px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--lined);border-radius:14px;overflow:hidden;margin:20px 0}
+.stats div{background:#171a4a;padding:12px 14px}
+.stats b{display:block;font:600 var(--fs-md) var(--disp)}
+.stats span{font-size:var(--fs-sm);color:#aab0c8}
+.bars{display:grid;gap:6px;margin:6px 0 18px}
+.bars div{display:grid;grid-template-columns:64px minmax(0,1fr) 86px;gap:10px;align-items:center;font-size:var(--fs-sm);color:#c9cde0}
+.bars i{display:block;height:10px;border-radius:99px;background:#3a3f8e}
+.bars div.on i{background:var(--or)}
+.bars div.on{color:#fff;font-weight:600}
+details.br summary{cursor:pointer;color:#c9cde0;font-size:var(--fs-sm);padding:6px 0}
+details.br table{width:100%;font-size:var(--fs-sm);border-collapse:collapse;color:#dfe2ee}
+details.br td{padding:5px 0;border-top:1px solid var(--lined)}
+details.br td:last-child{text-align:right}
+.quote .row .btn{flex:1 1 180px}
+.msg{font-size:var(--fs-sm);margin-top:12px;color:#ffb393}
+
+/* cart / checkout */
+.layout{display:grid;gap:clamp(20px,3vw,36px);grid-template-columns:minmax(0,1fr);padding-block:24px 80px}
+@media(min-width:980px){.layout{grid-template-columns:minmax(0,1.35fr) minmax(0,.85fr);align-items:start}.layout .side{position:sticky;top:88px}}
+.citem{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:16px;align-items:center;background:#fff;border-radius:var(--r);padding:14px;margin-bottom:12px}
+.citem img{width:96px;height:96px;object-fit:contain;background:var(--soft);border-radius:12px}
+.citem button{background:none;border:0;color:var(--mute);cursor:pointer;min-height:44px;font:500 var(--fs-sm) var(--text);text-decoration:underline}
+.sum{background:var(--mid);color:#fff;border-radius:calc(var(--r) + 4px);padding:clamp(20px,2.4vw,28px)}
+.sum table{width:100%;border-collapse:collapse;font-size:var(--fs-sm)}
+.sum td{padding:8px 0;border-bottom:1px solid var(--lined)}
+.sum td:last-child{text-align:right;white-space:nowrap}
+.sum tr.tot td{font:600 var(--fs-lg) var(--disp);border:0;padding-top:14px}
+.sec{background:#fff;border-radius:var(--r);padding:clamp(18px,2.4vw,26px);margin-bottom:16px}
+.sec h3{margin-bottom:16px;display:flex;gap:10px;align-items:center}
+.sec h3 i{font-style:normal;width:30px;height:30px;border-radius:999px;background:var(--navy);color:#fff;display:grid;place-items:center;font:600 var(--fs-sm) var(--text)}
+.radios{display:grid;gap:8px}
+.radios label{display:flex;gap:12px;align-items:center;min-height:52px;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer}
+.radios label:has(input:checked){border-color:var(--navy);background:#f3f4fb}
+.radios input{width:20px;height:20px;min-height:0;accent-color:var(--navy);flex:none}
+.radios small{margin-left:auto;font-weight:600;white-space:nowrap}
+.pgroup{font-size:var(--fs-sm);color:var(--mute);margin:12px 0 6px;font-weight:600}
+.err{color:#b42318;font-size:var(--fs-sm);margin-top:8px}
+
+/* snap modal */
+.modal{position:fixed;inset:0;background:rgba(8,9,26,.6);display:none;place-items:center;z-index:80;padding:16px}
+.modal.on{display:grid}
+.snap{width:min(420px,100%);background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.4)}
+.snap .top{background:#0f1c3f;color:#fff;padding:16px 20px;display:flex;justify-content:space-between;align-items:center}
+.snap .bd{padding:20px}
+.va{font:600 var(--fs-lg) var(--disp);letter-spacing:.04em;margin:6px 0 2px}
+
+/* done / track */
+.done{max-width:760px;margin:0 auto;padding-block:56px 96px}
+.tl{list-style:none;padding:0;margin:18px 0 0}
+.tl li{position:relative;padding:0 0 22px 36px}
+.tl li::before{content:"";position:absolute;left:8px;top:6px;width:14px;height:14px;border-radius:99px;background:#d0d3db}
+.tl li::after{content:"";position:absolute;left:14px;top:24px;bottom:0;width:2px;background:#e1e3e8}
+.tl li:last-child::after{display:none}
+.tl li.ok::before{background:var(--ok)}
+.tl li.now::before{background:var(--or);box-shadow:0 0 0 5px rgba(226,85,31,.2)}
+.tl b{display:block}
+
+/* halaman info (P0) */
+.ph{padding-block:clamp(40px,6vw,80px) clamp(28px,4vw,48px)}
+.ph h1{font-size:var(--fs-h1);max-width:18ch}
+.ph .lede{margin-top:16px}
+.crumbs{font-size:var(--fs-sm);color:var(--mute);margin-bottom:18px}
+.crumbs a{color:inherit}
+.crumbs.light{color:#aab0c8}
+.cover{position:relative;aspect-ratio:21/9;border-radius:calc(var(--r) + 6px);overflow:hidden;background:var(--mid)}
+.cover img{width:100%;height:100%;object-fit:cover}
+.cover .tag{position:absolute;left:14px;bottom:14px;background:rgba(14,16,51,.78);color:#fff;font-size:var(--fs-sm);padding:6px 10px;border-radius:999px}
+@media(max-width:699px){.cover{aspect-ratio:4/3}}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
+.facts div{padding:18px 18px 0 0}
+.facts div+div{padding-left:18px;border-left:1px solid var(--line)}
+.facts b{display:block;font:600 var(--fs-h2)/1 var(--disp);letter-spacing:-.03em}
+.facts span{display:block;margin-top:8px;font-size:var(--fs-sm);color:var(--mute)}
+@media(max-width:699px){.facts{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}.facts div:nth-child(3){padding-left:0;border-left:0}}
+.rows{border-top:1px solid var(--line);margin:0}
+.rows>div{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:6px 24px;padding:15px 0;border-bottom:1px solid var(--line)}
+.rows dt{font:600 var(--fs-xs) var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--steel);padding-top:4px}
+.rows dd{margin:0}
+@media(max-width:599px){.rows>div{grid-template-columns:1fr}}
+.tline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0 24px}
+.tline li{border-top:2px solid var(--ink);padding:14px 0 20px}
+.tline b{display:block;font:600 var(--fs-xl) var(--disp);letter-spacing:-.02em;margin-bottom:6px;font-variant-numeric:tabular-nums}
+.tline span{color:var(--mute)}
+.misi{list-style:none;margin:0;padding:0;counter-reset:m}
+.misi li{display:grid;grid-template-columns:52px minmax(0,1fr);padding:18px 0;border-top:1px solid var(--lined);font-size:var(--fs-md)}
+.misi li::before{counter-increment:m;content:counter(m,decimal-leading-zero);font:600 var(--fs-sm) var(--disp);letter-spacing:.1em;color:#8d93b3;padding-top:5px}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.team div{background:#fff;border-radius:var(--r);padding:22px;border:1px solid rgba(18,19,24,.07)}
+.team b{display:block;font:600 var(--fs-md) var(--disp);margin-bottom:6px}
+.team span{font-size:var(--fs-sm);color:var(--mute)}
+/* mesin */
+.tscroll{overflow-x:auto}
+.mtable{width:100%;min-width:720px;border-collapse:collapse;font-size:var(--fs-sm)}
+.mtable th{text-align:left;font:600 var(--fs-xs) var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--steel);padding:0 16px 10px 0;border-bottom:2px solid var(--ink)}
+.mtable td{padding:14px 16px 14px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.mtable td:first-child{font:600 var(--fs-xs) var(--disp);letter-spacing:.1em;color:var(--steel);padding-top:18px;white-space:nowrap}
+.mtable td b{font:600 var(--fs-md) var(--disp)}
+.mtable td:nth-child(4),.mtable td:nth-child(5){font-variant-numeric:tabular-nums;white-space:nowrap}
+.mtable tr.grp td{padding:30px 0 8px;font:600 var(--fs-xs) var(--disp);letter-spacing:.16em;text-transform:uppercase;color:var(--ink);border-bottom:1px solid var(--ink)}
+.mtable tr.grp:first-child td{padding-top:16px}
+@media(max-width:759px){.mtable,.mtable tbody{display:block;min-width:0}.mtable thead{display:none}.mtable tr:not(.grp){display:grid;grid-template-columns:52px minmax(0,1fr);padding:12px 0;border-bottom:1px solid var(--line)}.mtable tr:not(.grp) td{border:0;padding:0 0 3px;white-space:normal}.mtable tr:not(.grp) td:first-child{grid-row:span 4;padding-top:4px}.mtable td:nth-child(n+3){font-size:var(--fs-sm);color:var(--mute)}.mtable td:nth-child(4)::before{content:"Maks. "}.mtable td:nth-child(5)::before{content:"Kapasitas "}.mtable tr.grp,.mtable tr.grp td{display:block}}
+/* layanan */
+.svc{border-top:2px solid var(--ink)}
+.svc>div{display:grid;grid-template-columns:56px minmax(0,1.1fr) minmax(0,1.3fr) minmax(0,1fr);gap:8px 24px;padding:20px 0;border-bottom:1px solid var(--line);align-items:start}
+.svc i{font:600 var(--fs-xs) var(--disp);letter-spacing:.1em;color:var(--steel);font-style:normal;padding-top:6px}
+.svc b{font:600 var(--fs-md) var(--disp)}
+.svc p{color:var(--mute)}
+.svc small{display:block;font-size:var(--fs-sm);color:var(--mute)}
+.svc small strong{display:block;font:600 var(--fs-sm) var(--text);color:var(--ink)}
+@media(max-width:799px){.svc>div{grid-template-columns:44px minmax(0,1fr)}.svc>div>:nth-child(n+3){grid-column:2}}
+/* industri & kategori */
+.ihero{display:grid;gap:clamp(24px,4vw,56px);grid-template-columns:minmax(0,1fr);align-items:end;padding-block:clamp(28px,4vw,48px) clamp(48px,6vw,88px)}
+@media(min-width:900px){.ihero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.ihero .photo{aspect-ratio:4/3}
+.needs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 28px}
+.needs div{border-top:2px solid var(--ink);padding:14px 0 22px}
+.needs i{display:block;font:600 var(--fs-xs) var(--disp);letter-spacing:.14em;color:var(--steel);font-style:normal;margin-bottom:8px}
+.needs b{display:block;font:600 var(--fs-md) var(--disp);margin-bottom:6px}
+.needs p{color:var(--mute)}
+.ksearch{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.ksearch input{flex:1 1 260px;max-width:420px}
+.ksearch select{flex:0 1 230px}
+.knote{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:16px 0 0;font-size:var(--fs-sm);color:var(--mute)}
+.knote a{font-weight:600;color:var(--ink)}
+.empty{grid-column:1/-1;padding:40px 0;color:var(--mute)}
+/* penawaran & kontak */
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.sum .proc li{border-color:var(--lined)}
+.waprev{white-space:pre-wrap;font:var(--fs-sm)/1.5 var(--text);background:#dcf8c6;color:#111;border-radius:12px 12px 12px 2px;padding:12px 14px;margin:14px 0}
+.mapbox{display:block;border-radius:calc(var(--r) + 6px);overflow:hidden;background:var(--mid);position:relative;aspect-ratio:4/3.4;text-decoration:none;color:#fff;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:32px 32px}
+.mapbox svg{position:absolute;inset:0;width:100%;height:100%}
+.mapbox .pin{position:absolute;left:52%;top:46%;width:22px;height:22px;border-radius:50% 50% 50% 0;background:var(--or);transform:translate(-50%,-100%) rotate(-45deg);box-shadow:0 0 0 8px rgba(226,85,31,.22)}
+.mapbox .mcap{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(14,16,51,.86);backdrop-filter:blur(8px);border:1px solid var(--lined);border-radius:14px;padding:14px 16px;font-size:var(--fs-sm);color:#c9cde0}
+.mapbox .mcap b{display:block;font:600 var(--fs-md) var(--disp);color:#fff;margin-bottom:2px}
+.mapbox .mcap em{display:block;margin-top:8px;font-style:normal;font-weight:600;color:#fff}
+.mapbox:hover .mcap em{text-decoration:underline}
+.qlinks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px;margin-top:28px}
+.qlinks a{display:block;background:#fff;border-radius:14px;padding:14px 16px;text-decoration:none;border:1px solid rgba(18,19,24,.07)}
+.qlinks a:hover{border-color:rgba(18,19,24,.2)}
+.qlinks b{display:block;font:600 var(--fs-base) var(--disp)}
+.qlinks span{font-size:var(--fs-sm);color:var(--mute)}
+/* legal */
+.draft{display:inline-block;margin-top:18px;background:#fde7dc;color:#8a2c07;font-size:var(--fs-sm);padding:8px 12px;border-radius:10px;max-width:72ch}
+.legal{display:grid;gap:32px;grid-template-columns:minmax(0,1fr);padding-block:12px 96px}
+@media(min-width:960px){.legal{grid-template-columns:240px minmax(0,1fr)}.toc{position:sticky;top:96px;align-self:start}}
+.toc{display:grid;gap:2px;border-left:2px solid var(--line);padding-left:4px}
+.toc button{all:unset;cursor:pointer;font-size:var(--fs-sm);color:var(--mute);padding:6px 10px;border-radius:8px;min-height:24px}
+.toc button:hover{color:var(--ink);background:rgba(18,19,24,.05)}
+.toc button.on{color:var(--ink);font-weight:600}
+.toc button:focus-visible{outline:3px solid var(--or)}
+@media(max-width:959px){.toc{display:none}}
+.legal article{max-width:72ch;background:#fff;border-radius:var(--r);padding:clamp(22px,3.4vw,44px)}
+.legal h2{font-size:var(--fs-lg);margin:34px 0 12px;scroll-margin-top:96px}
+.legal article>p:first-child+h2,.legal .tldr+h2{margin-top:24px}
+.legal p,.legal li{color:#30333b}
+.legal p+p{margin-top:10px}
+.legal ul,.legal ol{padding-left:20px;margin:0;display:grid;gap:8px}
+.legal li::marker{color:var(--steel)}
+.legal a{font-weight:500}
+.tldr{background:var(--soft);border-left:3px solid var(--navy);border-radius:0 12px 12px 0;padding:14px 18px;margin-top:18px}
+.tldr b{display:block;font:600 var(--fs-xs) var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--steel);margin-bottom:4px}
+.terms{display:flex;gap:10px;align-items:flex-start;font-size:var(--fs-sm);color:#c9cde0;margin-top:14px;cursor:pointer}
+.terms input{width:20px;height:20px;min-height:0;flex:none;accent-color:var(--or);margin-top:1px}
+.terms a{color:#fff}
+/* tombol WhatsApp melayang */
+.wafab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;gap:8px;height:54px;padding:0 18px 0 14px;border-radius:999px;background:#1f8f4e;color:#fff;text-decoration:none;font:600 var(--fs-base) var(--text);box-shadow:0 14px 30px -10px rgba(0,0,0,.45);transition:transform .2s}
+.wafab:hover{transform:translateY(-2px)}
+.wafab.away{opacity:0;pointer-events:none;transform:translateY(12px)}
+.wafab{transition:transform .2s,opacity .25s}
+.wafab svg{width:26px;height:26px;flex:none}
+@media(max-width:699px){.wafab span{display:none}.wafab{padding:0;width:54px;justify-content:center}}
+.wapop{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:84px;z-index:61;width:min(320px,calc(100vw - 32px));background:#fff;border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.3);padding:18px;display:none}
+.wapop.on{display:block}
+.wapop b{font:600 var(--fs-md) var(--disp);display:block;margin-bottom:4px}
+.wapop a{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;margin-top:8px;text-decoration:none;font-weight:600}
+.wapop a span{font-weight:400;color:var(--mute);font-size:var(--fs-sm)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="note">Mockup: semua harga, MOQ, lead time, ongkir, dan pembayaran di sini contoh. Foto suasana buatan AI, foto pabrik asli menyusul.</div>
+
+<header>
+ <div class="wrap">
+  <a class="logo" href="#beranda" aria-label="Brispack beranda">
+   <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewBox="0 0 636 120"><path fill="#FFFFFF" fill-rule="evenodd" d="M0 32L48 60V120L0 92ZM12 52V64L36 78V66ZM12 76V88L36 102V90ZM4 26L52 0L100 26L52 52ZM28 26L52 40L76 26L52 12Z"/><path fill="#FFFFFF" fill-rule="evenodd" d="M56 60L104 32V76L72 95V111L56 120ZM72 66V80L92 68V54Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M128 90V29.9H167.6Q172.4 29.9 176.3 31.8Q180.1 33.7 182.3 37Q184.5 40.3 184.5 44.7Q184.5 48.4 183.2 51.2Q181.8 54 179.6 55.8Q177.3 57.6 174.5 58.5V58.9Q177.8 59.6 180.5 61.5Q183.1 63.4 184.6 66.4Q186.1 69.5 186.1 73.6Q186.1 79 183.6 82.7Q181.2 86.3 177 88.2Q172.9 90 167.8 90H128ZM141.9 78.9H164.6Q167.8 78.9 169.8 77.2Q171.9 75.4 171.9 71.7Q171.9 69.6 171 68Q170.1 66.4 168.4 65.5Q166.7 64.7 164.1 64.7H141.9V78.9ZM141.9 54.1H163.1Q165.4 54.1 167 53.2Q168.6 52.4 169.4 50.9Q170.3 49.4 170.3 47.5Q170.3 44.2 168.4 42.5Q166.5 40.8 163.6 40.8H141.9V54.1Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M199.5 90V29.9H238.7Q245.3 29.9 249.6 32.4Q253.9 34.9 256.1 39.1Q258.2 43.4 258.2 48.8Q258.2 54.5 255.5 59.1Q252.9 63.7 247.6 66.1L260 90H244.6L233.9 68.5H213.4V90H199.5ZM213.4 57.6H235.9Q239.7 57.6 241.9 55.3Q244 53 244 49.1Q244 46.5 243.1 44.7Q242.1 43 240.3 42Q238.5 41.1 235.9 41.1H213.4V57.6Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M271.4 90V29.9H285.3V90H271.4Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M329 91Q323 91 317.7 90.1Q312.4 89.1 308.4 86.9Q304.4 84.6 302.1 80.9Q299.8 77.2 299.8 71.8Q299.8 71.5 299.9 71.1Q299.9 70.7 299.9 70.4H313.6Q313.6 70.7 313.6 71.1Q313.5 71.6 313.5 72Q313.5 74.8 315.4 76.6Q317.2 78.4 320.6 79.2Q324 80.1 328.6 80.1Q331 80.1 333.2 79.9Q335.3 79.6 337.1 79.1Q338.9 78.6 340.2 77.9Q341.6 77.1 342.3 76Q343 75 343 73.6Q343 71.3 341.2 69.9Q339.5 68.5 336.5 67.6Q333.5 66.7 329.8 65.9Q326.1 65.2 322.1 64.3Q318.2 63.5 314.5 62.1Q310.7 60.8 307.8 58.8Q304.8 56.9 303 53.8Q301.3 50.7 301.3 46.3Q301.3 41.9 303.3 38.6Q305.3 35.3 309 33.2Q312.6 31 317.7 29.9Q322.7 28.9 328.7 28.9Q334.6 28.9 339.5 30Q344.4 31.1 347.9 33.3Q351.5 35.5 353.4 38.8Q355.3 42.1 355.3 46.5V47.7H341.8V46.8Q341.8 44.7 340.2 43.1Q338.7 41.5 335.8 40.6Q332.9 39.7 329.1 39.7Q324.5 39.7 321.5 40.4Q318.5 41.1 317 42.4Q315.5 43.7 315.5 45.4Q315.5 47.4 317.2 48.7Q319 50 321.9 50.9Q324.9 51.8 328.6 52.5Q332.4 53.2 336.3 54.1Q340.3 54.9 344 56.2Q347.7 57.5 350.7 59.5Q353.7 61.5 355.4 64.5Q357.2 67.4 357.2 71.7Q357.2 78.7 353.5 82.9Q349.9 87.2 343.5 89.1Q337.2 91 329 91Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M371.2 90V29.9H408Q414.2 29.9 418.5 32.4Q422.9 34.9 425.2 39.3Q427.5 43.7 427.5 49.6Q427.5 55.5 425.1 60Q422.8 64.5 418.3 67Q413.8 69.4 407.6 69.4H385.1V90H371.2ZM385.1 58.3H404.9Q409.1 58.3 411.4 56Q413.6 53.7 413.6 49.7Q413.6 46.9 412.6 45Q411.6 43.2 409.7 42.1Q407.8 41.1 404.9 41.1H385.1V58.3Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M427.5 90 453.2 29.9H469.7L495.5 90H480.5L475.8 78.6H446.4L441.8 90H427.5ZM450.8 67.6H471.3L465.6 53.2Q465.2 52.3 464.6 50.8Q464 49.3 463.4 47.6Q462.8 45.8 462.3 44.3Q461.7 42.7 461.4 41.8H460.8Q460.2 43.5 459.4 45.7Q458.6 47.9 457.9 50Q457.1 52 456.6 53.3L450.8 67.6Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M531.7 91Q521.1 91 513.8 87.7Q506.5 84.3 502.8 77.4Q499 70.4 499 60Q499 44.6 507.5 36.7Q516 28.9 531.7 28.9Q540.4 28.9 547.2 31.6Q554 34.4 557.8 39.8Q561.7 45.1 561.7 53H547.9Q547.9 48.8 545.9 46Q543.8 43.1 540.2 41.6Q536.5 40.1 531.6 40.1Q525.6 40.1 521.5 42.3Q517.4 44.4 515.4 48.6Q513.3 52.8 513.3 58.7V61.2Q513.3 67.2 515.4 71.3Q517.5 75.5 521.5 77.7Q525.6 79.9 531.6 79.9Q536.8 79.9 540.5 78.4Q544.3 77 546.3 74.1Q548.4 71.2 548.4 67.1H561.7Q561.7 74.9 557.9 80.2Q554.1 85.6 547.4 88.3Q540.6 91 531.7 91Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M574.8 90V29.9H588.7V58.8L618.1 29.9H635.6L610.5 54.5L636 90H619.1L600.7 63.6L588.7 73.8V90H574.8Z"/></svg>
+  </a>
+  <nav class="main" aria-label="Utama">
+   <a href="#katalog">Katalog</a><a href="#industri">Industri</a><a href="#layanan">Layanan</a><a href="#fasilitas">Pabrik</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a>
+  </nav>
+  <a class="btn buy" href="#p-custom">Pesan sekarang</a>
+  <a class="cartbtn" href="#keranjang" aria-label="Keranjang"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><b id="cartN">0</b></a>
+ </div>
+</header>
+<nav class="mnav" aria-label="Menu ponsel"><a href="#katalog">Katalog</a><a href="#p-custom">Hitung harga</a><a href="#industri">Industri</a><a href="#layanan">Layanan</a><a href="#fasilitas">Pabrik</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a><a href="#lacak">Lacak</a></nav>
+
+<main>
+<!-- BERANDA -->
+<section class="view" id="v-beranda">
+ <section class="hero dark" id="hero">
+  <div class="stick">
+   <div class="hframe">
+    <p class="kick"><span><b>Brispack</b> · Pabrik kemasan, Tasikmalaya</span><span id="kickV">Contoh produk · Mailer box kraft</span></p>
+    <div class="copy">
+     <h1>Kemasan custom, <em>dicetak sesuai spek Anda.</em></h1>
+     <p class="lede">Mailer box, rigid box, folding carton, box makanan, dan paper bag. Hitung harga per pcs, bayar online, kami produksi dan kirim ke seluruh Indonesia.</p>
+     <div class="row"><a class="btn buy big" href="#p-custom">Hitung harga &amp; pesan</a><a class="btn ghost" href="#katalog">Lihat katalog</a></div>
+    </div>
+    <div class="stage" id="stage">
+     <div class="halo"></div><div class="floor"></div>
+     <div class="crop" aria-hidden="true"><i></i><i></i><i></i><i></i>
+      <svg class="reg" viewBox="0 0 22 22" fill="none" stroke="#fff" stroke-width="1"><circle cx="11" cy="11" r="6"/><path d="M11 0v22M0 11h22"/></svg>
+      <p class="dim"><span id="dimL">250 × 180 × 80 mm</span><span id="dimR">Ukuran dalam</span></p></div>
+     <img id="h1i" alt="Mailer box kraft tertutup" fetchpriority="high">
+     <img id="h2i" alt="Mailer box kraft terbuka" style="opacity:0">
+     <img id="h3i" alt="Pola dieline mailer box sebelum dilipat" style="opacity:0">
+     <canvas id="hc" role="img" aria-label="Mailer box kraft Brispack berputar, terbuka, lalu menjadi pola datar" hidden></canvas>
+    </div>
+    <aside class="side" aria-label="Spesifikasi box di gambar">
+     <p class="count" aria-hidden="true"><b id="hcN">01</b>/ 03</p>
+     <ol class="steps" id="steps"><li class="on"><b>01</b>Kotak jadi</li><li><b>02</b>Dibuka</li><li><b>03</b>Pola datar</li></ol>
+     <dl class="spec" id="spec"></dl>
+     <div class="vsw" id="vsw" role="group" aria-label="Warna box" hidden><button type="button" data-v="kraft" aria-pressed="true">Kraft</button><button type="button" data-v="navy" aria-pressed="false">Navy foil</button></div>
+    </aside>
+   </div>
+   <p class="scrollhint" aria-hidden="true">Scroll</p>
+  </div>
+ </section>
+
+ <section class="band" id="laris">
+  <div class="wrap row" style="justify-content:space-between;margin-bottom:24px">
+   <div><p class="kicker" data-n="01">Produk</p><h2>Paling sering dipesan</h2><p class="mute lede" style="margin-top:10px">Harga per pcs untuk jumlah minimum. Ukuran, bahan, dan cetak bisa diubah di halaman produk.</p></div>
+   <div class="arrows"><button type="button" id="sPrev" aria-label="Sebelumnya">←</button><button type="button" id="sNext" aria-label="Berikutnya">→</button></div>
+  </div>
+  <div class="strip" id="strip"></div>
+  <div class="wrap sbar"><div class="track"><i id="sTr"></i></div><span class="cnt" id="sCnt">01 / 10</span></div>
+ </section>
+
+ <section class="full" id="pabrik">
+  <img data-src="photo/web/press-abstract-1600.webp" alt="Lembar cetak melewati rol mesin offset" loading="lazy">
+  <div class="wrap">
+   <p class="kicker" data-n="02">Pabrik · Tasikmalaya</p>
+   <h2 style="max-width:16ch">Cetak, pond, lipat, dan kirim di satu atap.</h2>
+   <p class="lede" style="color:#d5d8e6;margin-top:14px">Tidak ada pihak ketiga di tengah jalan. Spek Anda dicek terhadap mesin yang akan dipakai sebelum harga final keluar.</p>
+   <p class="small" style="color:#9ba1bd;margin-top:14px">Foto suasana. Akan diganti foto mesin asli Brispack.</p>
+   <div class="kpis"><div><b>100 pcs</b><span>pesanan minimum (contoh)</span></div><div><b>7–14 hari</b><span>produksi standar (contoh)</span></div><div><b>12 mesin</b><span>cetak sampai rakit</span></div><div><b>34 provinsi</b><span>tujuan kirim via kurir</span></div></div>
+  </div>
+ </section>
+ <section class="band white">
+  <div class="wrap">
+   <div class="split" style="margin-bottom:36px"><div><p class="kicker" data-n="03">Mesin</p><h2>Mesin yang mengerjakan order Anda</h2></div><p class="mute lede">Setiap order dijadwalkan ke mesin yang sesuai. Itu sebabnya harga dan lead time bisa dihitung sejak awal.</p></div>
+   <div class="mach" id="mach"></div>
+   <p style="margin-top:28px"><a class="btn ghost" href="#fasilitas">Kapasitas tiap mesin</a></p>
+  </div>
+ </section>
+
+ <section class="band" id="finishing">
+  <div class="wrap">
+   <div class="split" style="margin-bottom:28px"><div><p class="kicker" data-n="04">Finishing</p><h2>Finishing yang terasa saat dipegang</h2></div><p class="mute lede">Hot stamp, emboss, spot UV, dan laminasi. Pilih di kalkulator, harganya langsung ikut berubah.</p></div>
+   <div class="fin">
+    <figure><img data-src="photo/web/finishing-foil-1200.webp" alt="Hot foil silver dan emboss pada karton navy" loading="lazy"><figcaption><em>F-01</em><b>Hot stamp &amp; emboss</b><span class="small">Foil silver atau emas, timbul tanpa tinta</span></figcaption></figure>
+    <figure><img data-src="photo/web/finishing-spotuv-1200.webp" alt="Spot UV pada karton hitam" loading="lazy"><figcaption><em>F-02</em><b>Spot UV</b><span class="small">Kilap hanya di area logo atau pola</span></figcaption></figure>
+    <figure><img data-src="photo/web/flatlay-materials-1200.webp" alt="Sampel bahan karton, kraft, dan foil" loading="lazy"><figcaption><em>F-03</em><b>Bahan</b><span class="small">Kraft, ivory, duplex, corrugated, greyboard</span></figcaption></figure>
+   </div>
+   <p style="margin-top:28px"><a class="btn ghost" href="#layanan">Semua layanan cetak &amp; finishing</a></p>
+  </div>
+ </section>
+
+ <section class="band white" id="b-industri">
+  <div class="wrap">
+   <div class="split" style="margin-bottom:28px"><div><p class="kicker" data-n="05">Industri</p><h2>Dikemas untuk usaha seperti Anda</h2></div><p class="mute lede">Pilih bidang usaha, kami tunjukkan kemasan yang paling cocok beserta harganya.</p></div>
+   <div class="inds" id="inds"></div>
+  </div>
+ </section>
+
+ <section class="band dark" id="proses">
+  <div class="wrap split rev">
+   <div class="photo" style="aspect-ratio:4/5"><img data-src="photo/web/die-cut-abstract-m-1080.webp" alt="Pisau pond memotong karton kraft" loading="lazy"><span class="tag">Pisau pond dibuat sesuai ukuran Anda</span></div>
+   <div>
+    <p class="kicker" data-n="06">Alur produksi</p>
+    <h2>Dari file desain sampai di depan pintu</h2>
+    <p class="mute lede" style="margin:14px 0 24px">Status setiap tahap bisa dilihat di halaman lacak pesanan, tanpa perlu akun.</p>
+    <ol class="proc" id="proc"></ol>
+   </div>
+  </div>
+ </section>
+
+ <section class="band" id="kirim">
+  <div class="wrap split">
+   <div>
+    <p class="kicker" data-n="07">Pembayaran &amp; kirim</p>
+    <h2>Bayar online, ongkir dihitung otomatis</h2>
+    <p class="mute lede" style="margin-top:14px">Ongkir dihitung dari berat dan alamat sampai kecamatan. Pembayaran dikonfirmasi otomatis, lalu order langsung masuk antrean produksi.</p>
+    <dl class="paym"><div><dt>QRIS</dt><dd>Semua aplikasi bank dan e-wallet</dd></div><div><dt>Virtual account</dt><dd>BCA · BNI · BRI · Mandiri</dd></div><div><dt>E-wallet</dt><dd>GoPay · ShopeePay</dd></div><div><dt>Kartu &amp; paylater</dt><dd>Kartu kredit · Akulaku · Kredivo</dd></div></dl>
+    <div class="row" style="margin-top:28px"><a class="btn buy" href="#katalog">Mulai belanja</a><a class="btn ghost" href="#lacak">Lacak pesanan</a></div>
+   </div>
+   <div class="photo" style="aspect-ratio:16/11"><img data-src="photo/web/warehouse-abstract-1200.webp" alt="Tumpukan karton di atas palet" loading="lazy"><span class="tag">JNE · J&amp;T · SiCepat · kargo untuk order besar</span></div>
+  </div>
+ </section>
+
+ <section class="cta band" id="order-besar">
+  <img data-src="photo/web/cta-bg-1600.webp" alt="" loading="lazy">
+  <div class="wrap split">
+   <div>
+    <p class="kicker" data-n="08">Order besar</p>
+    <h2>Butuh lebih dari 20.000 pcs atau bentuk khusus?</h2>
+    <p class="lede" style="color:#d5d8e6;margin-top:14px">Kirim kebutuhan Anda. Tim marketing membalas lewat WhatsApp dengan penawaran dan jadwal produksi.</p>
+   </div>
+   <form class="card" id="rf">
+    <div class="fgrid"><label class="f"><span>Nama</span><input id="rfNama" autocomplete="name" required></label><label class="f"><span>WhatsApp</span><input id="rfWa" inputmode="tel" autocomplete="tel" required></label></div>
+    <label class="f"><span>Kebutuhan</span><textarea id="rfNeed" placeholder="Contoh: 30.000 mailer box 25×18×8 cm, cetak 2 warna, kirim ke Surabaya"></textarea></label>
+    <button class="btn buy" style="width:100%">Kirim permintaan penawaran</button>
+    <div id="rfOut"></div>
+    <p class="small mute" style="margin-top:12px;text-align:center">Punya ukuran dan file? <a href="#penawaran">Pakai form lengkap</a></p>
+   </form>
+  </div>
+ </section>
+</section>
+
+<!-- KATALOG -->
+<section class="view" id="v-katalog">
+ <div class="wrap pagehead">
+  <h1 style="font-size:var(--fs-h1)">Katalog kemasan</h1>
+  <p class="mute lede" style="margin:12px 0 22px">Semua produk bisa dipesan online. Harga mengikuti ukuran, bahan, cetak, dan jumlah.</p>
+  <div class="ksearch"><input id="kq" type="search" placeholder="Cari produk, mis. mailer, pouch, hampers" aria-label="Cari produk"><select id="kind" aria-label="Filter industri"><option value="">Semua industri</option></select></div>
+  <div class="chips" id="cats"></div>
+  <p class="knote" id="knote"></p>
+ </div>
+ <div class="wrap"><div class="grid g4" id="grid" style="padding-bottom:80px"></div></div>
+</section>
+
+<!-- PRODUK -->
+<section class="view" id="v-produk">
+ <div class="wrap">
+  <p class="small mute" style="padding-top:22px"><a href="#katalog">Katalog</a> / <span id="crumb"></span></p>
+  <div class="pwrap">
+   <div class="pstick">
+    <div class="pstage"><div class="g2l"></div><img id="pImg" alt=""></div>
+    <div class="thumbs" id="thumbs"></div>
+    <p class="small mute" style="margin-top:14px" id="pDesc"></p>
+   </div>
+   <div>
+    <p class="pill" id="pCat"></p>
+    <h1 style="font-size:var(--fs-h1);margin-top:10px" id="pName"></h1>
+    <div class="opt" id="optModel"><p>Model</p><div class="chips" id="models"></div></div>
+    <div class="opt"><p>Ukuran dalam (cm)</p><div class="dims"><label>Panjang<input id="dP" type="number" inputmode="decimal" min="3" max="80"></label><label>Lebar<input id="dL" type="number" inputmode="decimal" min="3" max="80"></label><label id="tWrap">Tinggi<input id="dT" type="number" inputmode="decimal" min="1" max="60"></label></div></div>
+    <div class="opt"><p>Bahan</p><div class="chips" id="mats"></div></div>
+    <div class="opt"><p>Cetak</p><div class="chips" id="prints"></div></div>
+    <div class="opt"><p>Finishing</p><div class="checks" id="fins"></div></div>
+    <div class="opt"><p>Jumlah <span class="mute" id="moqTx" style="font-weight:400"></span></p><input type="range" id="qR" min="0" max="1000" aria-label="Jumlah"><input id="qN" type="number" inputmode="numeric" aria-label="Jumlah pcs"></div>
+    <div class="opt"><p>File desain <span class="mute" style="font-weight:400">(opsional, bisa menyusul)</span></p><input type="file" id="fileUp" accept=".pdf,.ai,.cdr,.png,.jpg"></div>
+    <div class="quote">
+     <p class="small" style="color:#aab0c8">Harga per pcs</p>
+     <p class="unit" id="qUnit"></p>
+     <p class="tot" id="qTot"></p>
+     <div class="stats"><div><b id="qLead"></b><span>produksi</span></div><div><b id="qKg"></b><span>berat kirim</span></div><div><b id="qDisc"></b><span>potongan</span></div></div>
+     <p class="small" style="color:#aab0c8">Harga per pcs di setiap jumlah</p>
+     <div class="bars" id="qBars"></div>
+     <details class="br"><summary>Rincian harga</summary><table id="qBr"></table></details>
+     <div class="row" style="margin-top:16px"><button class="btn buy big" id="addCart" type="button">Masukkan keranjang</button><a class="btn ghost" href="#penawaran" data-rfq>Minta penawaran</a></div>
+     <p class="msg" id="qMsg" role="status"></p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- KERANJANG -->
+<section class="view" id="v-keranjang">
+ <div class="wrap pagehead" style="padding-bottom:0"><h1 style="font-size:var(--fs-h1)">Keranjang</h1></div>
+ <div class="wrap layout">
+  <div id="cartList"></div>
+  <aside class="side"><div class="sum"><table id="cartSum"></table><a class="btn buy big" href="#checkout" id="toCo" style="width:100%;margin-top:18px">Lanjut ke checkout</a><p class="small" style="color:#aab0c8;margin-top:12px">Tanpa akun. Ongkir dihitung di langkah berikutnya.</p></div></aside>
+ </div>
+</section>
+
+<!-- CHECKOUT -->
+<section class="view" id="v-checkout">
+ <div class="wrap pagehead" style="padding-bottom:0"><h1 style="font-size:var(--fs-h1)">Checkout</h1><p class="mute" style="margin-top:8px">Belanja sebagai tamu. Invoice dan link lacak dikirim ke email Anda.</p></div>
+ <form class="wrap layout" id="co" novalidate>
+  <div>
+   <div class="sec"><h3><i>1</i>Kontak</h3>
+    <div class="fgrid"><label class="f"><span>Nama lengkap</span><input id="coNama" autocomplete="name" required></label><label class="f"><span>Email</span><input id="coEmail" type="email" autocomplete="email" required></label><label class="f"><span>WhatsApp</span><input id="coWa" inputmode="tel" autocomplete="tel" required></label><label class="f"><span>Nama usaha (opsional)</span><input id="coUsaha" autocomplete="organization"></label></div>
+   </div>
+   <div class="sec"><h3><i>2</i>Pengiriman</h3>
+    <div class="radios" style="margin-bottom:14px"><label><input type="radio" name="mode" value="kirim" checked id="mKirim">Kirim ke alamat</label><label><input type="radio" name="mode" value="ambil" id="mAmbil">Ambil sendiri di pabrik <small>Gratis</small></label></div>
+    <div id="addr">
+     <div class="fgrid"><label class="f"><span>Provinsi</span><select id="prov"></select></label><label class="f"><span>Kota/kabupaten</span><select id="kota"></select></label><label class="f"><span>Kecamatan</span><select id="kec"></select></label><label class="f"><span>Kode pos</span><input id="coPos" inputmode="numeric" autocomplete="postal-code"></label></div>
+     <label class="f"><span>Alamat lengkap</span><textarea id="coAlamat" autocomplete="street-address" required style="min-height:72px"></textarea></label>
+     <p class="pgroup">Kurir (ongkir dari RajaOngkir, contoh)</p>
+     <div class="radios" id="couriers"></div>
+    </div>
+   </div>
+   <div class="sec"><h3><i>3</i>Pembayaran</h3><div id="pays"></div></div>
+  </div>
+  <aside class="side"><div class="sum">
+   <div id="coItems" class="small" style="color:#c9cde0;margin-bottom:10px"></div>
+   <table id="coSum"></table>
+   <div class="row" style="margin-top:14px;flex-wrap:nowrap"><input id="vcode" placeholder="Kode voucher" style="background:#171a4a;border-color:#3a3f8e;color:#fff"><button class="btn ghost" type="button" id="vApply" style="color:#fff">Pakai</button></div>
+   <p class="small" id="vMsg" style="color:#aab0c8;margin-top:6px">Coba BOXBARU untuk potongan 5% (contoh).</p>
+   <label class="terms"><input type="checkbox" id="coTerms">Saya setuju dengan <a href="#syarat" target="_blank">syarat &amp; ketentuan</a> dan <a href="#pengembalian" target="_blank">kebijakan pengembalian</a>.</label>
+   <button class="btn buy big" style="width:100%;margin-top:16px" id="payBtn">Bayar sekarang</button>
+   <p class="err" id="coErr" role="alert"></p>
+  </div></aside>
+ </form>
+</section>
+
+<!-- SELESAI -->
+<section class="view" id="v-selesai"><div class="wrap done" id="doneBox"></div></section>
+
+<!-- LACAK -->
+<section class="view" id="v-lacak">
+ <div class="wrap done">
+  <h1 style="font-size:var(--fs-h1)">Lacak pesanan</h1>
+  <p class="mute" style="margin:10px 0 20px">Masukkan nomor order dan email yang dipakai saat checkout.</p>
+  <form class="card" id="tr"><div class="fgrid"><label class="f"><span>Nomor order</span><input id="trNo" value="BP-2026-01873"></label><label class="f"><span>Email</span><input id="trEm" type="email" value="contoh@usaha.id"></label></div><button class="btn ink" style="width:100%">Cek status</button></form>
+  <div id="trOut"></div>
+ </div>
+</section>
+
+<!-- TENTANG -->
+<section class="view" id="v-tentang">
+ <div class="wrap ph">
+  <p class="crumbs"><a href="#beranda">Beranda</a> / Tentang kami</p>
+  <p class="kicker" data-n="—">PT Bris Pack Indonesia</p>
+  <h1>Pabrik kemasan di Rajapolah, Tasikmalaya.</h1>
+  <p class="mute lede">Kami membuat corrugated box, folding carton, rigid box, paper bag, dan cetak offset untuk usaha kecil sampai pabrik. Semua dikerjakan di satu lokasi, dari cetak sampai kirim.</p>
+ </div>
+ <div class="wrap"><div class="cover"><img data-src="photo/web/press-abstract-1600.webp" alt="Lembar cetak melewati rol mesin offset" loading="lazy"><span class="tag">Foto suasana. Foto pabrik asli menyusul.</span></div></div>
+ <section class="band">
+  <div class="wrap">
+   <div class="facts"><div><b>5+ tahun</b><span>memproduksi kemasan</span></div><div><b>12 mesin</b><span>cetak, finishing, potong, rakit</span></div><div><b>5 kategori</b><span>corrugated sampai layanan cetak</span></div><div><b>34 provinsi</b><span>tujuan kirim via kurir</span></div></div>
+  </div>
+ </section>
+ <section class="band white">
+  <div class="wrap split">
+   <div><p class="kicker" data-n="01">Profil</p><h2>Satu atap, dari file sampai kirim</h2></div>
+   <div class="mute lede" style="display:grid;gap:14px"><p>Brispack berawal sebagai percetakan offset, lalu menambah mesin flexo dan pond untuk corrugated box. Sekarang hampir semua tahap kemasan dikerjakan sendiri: cetak, laminasi, foil, pond, lipat, dan rakit.</p><p>Karena mesinnya milik sendiri, harga dan jadwal produksi bisa dihitung sejak awal. Itu yang membuat toko online ini bisa menampilkan harga per pcs tanpa menunggu chat.</p></div>
+  </div>
+ </section>
+ <section class="band">
+  <div class="wrap">
+   <div class="split" style="margin-bottom:28px"><div><p class="kicker" data-n="02">Perjalanan</p><h2>Dari percetakan ke pabrik kemasan</h2></div><p class="mute lede">Tahun dan peristiwa di bawah contoh. Isi final dari Brispack.</p></div>
+   <ol class="tline"><li><b>2019</b><span>Mulai sebagai percetakan offset di Rajapolah.</span></li><li><b>2021</b><span>Menambah flexo dan slotter untuk corrugated box.</span></li><li><b>2023</b><span>Finishing premium: hot stamp, emboss, spot UV.</span></li><li><b>2026</b><span>Toko online dengan harga otomatis dan bayar lewat Midtrans.</span></li></ol>
+  </div>
+ </section>
+ <section class="band dark">
+  <div class="wrap split" style="align-items:start">
+   <div><p class="kicker" data-n="03">Visi &amp; misi</p><h2>Kemasan bagus tidak harus mahal atau lama.</h2><p class="mute small" style="margin-top:14px">Teks contoh. Ganti dengan visi dan misi resmi Brispack.</p></div>
+   <ol class="misi"><li>Memberi harga yang jelas sejak awal, tanpa harus menunggu penawaran.</li><li>Mengerjakan setiap order dengan proof yang disetujui pembeli sebelum cetak.</li><li>Merawat mesin dan bahan supaya kualitas sama dari order pertama sampai order ulang.</li><li>Membuka lapangan kerja di Tasikmalaya dan sekitarnya.</li></ol>
+  </div>
+ </section>
+ <section class="band white">
+  <div class="wrap split" style="align-items:start">
+   <div><p class="kicker" data-n="04">Legalitas</p><h2>Data perusahaan</h2><p class="mute lede" style="margin-top:14px">Untuk procurement dan vendor registration. Dokumen lengkap dikirim atas permintaan.</p></div>
+   <dl class="rows"><div><dt>Nama badan</dt><dd>PT Bris Pack Indonesia</dd></div><div><dt>Alamat</dt><dd>Jl. Raya Jamanis, Rajapolah, Kab. Tasikmalaya, Jawa Barat</dd></div><div><dt>NIB</dt><dd class="mute">Diisi saat rilis</dd></div><div><dt>NPWP</dt><dd class="mute">Diisi saat rilis</dd></div><div><dt>Faktur pajak</dt><dd>Tersedia, PPN 11%</dd></div><div><dt>Email</dt><dd>marketing@brispack.com</dd></div></dl>
+  </div>
+ </section>
+ <section class="band">
+  <div class="wrap">
+   <div class="split" style="margin-bottom:28px"><div><p class="kicker" data-n="05">Tim</p><h2>Yang mengerjakan order Anda</h2></div><p class="mute lede">Foto dan nama tim menyusul.</p></div>
+   <div class="team"><div><b>Marketing</b><span>Menjawab penawaran dan pertanyaan lewat WhatsApp.</span></div><div><b>Desain &amp; prepress</b><span>Mengecek file dan membuat proof sebelum cetak.</span></div><div><b>Produksi</b><span>Operator cetak, finishing, pond, dan rakit.</span></div><div><b>QC &amp; gudang</b><span>Cek warna, potong, jumlah, lalu kemas dan kirim.</span></div></div>
+   <div class="row" style="margin-top:36px"><a class="btn buy" href="#katalog">Lihat katalog</a><a class="btn ghost" href="#fasilitas">Lihat mesin</a></div>
+  </div>
+ </section>
+</section>
+
+<!-- FASILITAS -->
+<section class="view" id="v-fasilitas">
+ <section class="full">
+  <img data-src="photo/web/die-cut-abstract-1600.webp" alt="Pisau pond memotong karton kraft" loading="lazy">
+  <div class="wrap">
+   <p class="crumbs light"><a href="#beranda">Beranda</a> / Mesin &amp; fasilitas</p>
+   <h1 style="font-size:var(--fs-h1);max-width:16ch">12 mesin, satu lokasi.</h1>
+   <p class="lede" style="color:#d5d8e6;margin-top:14px">Setiap order dijadwalkan ke mesin yang sesuai. Kapasitas di bawah contoh dan akan diganti data asli pabrik.</p>
+   <div class="kpis"><div><b>4</b><span>tahap: cetak, finishing, potong, rakit</span></div><div><b>52 × 74 cm</b><span>lembar cetak offset maks.</span></div><div><b>±40.000</b><span>box per hari, semua mesin (contoh)</span></div><div><b>1 lokasi</b><span>Rajapolah, Tasikmalaya</span></div></div>
+  </div>
+ </section>
+ <section class="band white">
+  <div class="wrap">
+   <div class="split" style="margin-bottom:28px"><div><p class="kicker" data-n="01">Daftar mesin</p><h2>Fungsi dan kapasitas</h2></div><p class="mute lede">Ukuran dan kecepatan menentukan apakah spek Anda bisa dikerjakan, dan berapa lama.</p></div>
+   <div class="tscroll"><table class="mtable" id="mtable"><thead><tr><th>Kode</th><th>Mesin</th><th>Fungsi</th><th>Ukuran maks.</th><th>Kapasitas (contoh)</th></tr></thead><tbody></tbody></table></div>
+  </div>
+ </section>
+ <section class="band">
+  <div class="wrap split">
+   <div class="photo" style="aspect-ratio:16/11"><img data-src="photo/web/warehouse-abstract-1200.webp" alt="Tumpukan karton di atas palet" loading="lazy"><span class="tag">Gudang bahan dan barang jadi</span></div>
+   <div><p class="kicker" data-n="02">Fasilitas lain</p><h2>Gudang, QC, dan area ambil</h2>
+    <dl class="rows" style="margin-top:24px"><div><dt>Gudang bahan</dt><dd>Stok kraft, duplex, ivory, dan corrugated untuk order rutin.</dd></div><div><dt>Meja QC</dt><dd>Cek warna terhadap proof, ukuran potong, dan jumlah sebelum dikemas.</dd></div><div><dt>Simpan pisau pond</dt><dd>Pisau dari order pertama disimpan, order ulang tanpa biaya pisau.</dd></div><div><dt>Area ambil</dt><dd>Pesanan bisa diambil sendiri di pabrik, Senin–Sabtu 08.00–16.00.</dd></div></dl>
+   </div>
+  </div>
+ </section>
+</section>
+
+<!-- LAYANAN -->
+<section class="view" id="v-layanan">
+ <div class="wrap ph">
+  <p class="crumbs"><a href="#beranda">Beranda</a> / Layanan cetak &amp; finishing</p>
+  <p class="kicker" data-n="—">Layanan</p>
+  <h1>Cetak dan finishing, dipilih langsung di kalkulator.</h1>
+  <p class="mute lede">Setiap pilihan di bawah ada di halaman produk. Harga dan lama produksi ikut berubah saat Anda memilihnya.</p>
+ </div>
+ <section class="band white" style="padding-top:clamp(40px,5vw,64px)">
+  <div class="wrap">
+   <div class="split" style="margin-bottom:28px"><div><p class="kicker" data-n="01">Cetak</p><h2>Tiga cara cetak</h2></div><p class="mute lede">Mesin dipilih dari bahan dan jumlah. Anda cukup memilih jumlah warna.</p></div>
+   <div class="svc" id="svcPrint"></div>
+  </div>
+ </section>
+ <section class="band">
+  <div class="wrap">
+   <div class="split" style="margin-bottom:28px"><div><p class="kicker" data-n="02">Finishing</p><h2>Yang terasa saat dipegang</h2></div><p class="mute lede">Biaya alat (plat, klise, pisau) dibayar sekali dan disimpan untuk order ulang.</p></div>
+   <div class="fin" style="margin-bottom:28px">
+    <figure><img data-src="photo/web/finishing-foil-1200.webp" alt="Hot foil silver dan emboss pada karton navy" loading="lazy"><figcaption><em>F-01</em><b>Hot stamp &amp; emboss</b></figcaption></figure>
+    <figure><img data-src="photo/web/finishing-spotuv-1200.webp" alt="Spot UV pada karton hitam" loading="lazy"><figcaption><em>F-02</em><b>Spot UV</b></figcaption></figure>
+    <figure><img data-src="photo/web/flatlay-materials-1200.webp" alt="Sampel bahan karton, kraft, dan foil" loading="lazy"><figcaption><em>F-03</em><b>Laminasi &amp; bahan</b></figcaption></figure>
+   </div>
+   <div class="svc" id="svcFin"></div>
+   <div class="row" style="margin-top:32px"><a class="btn buy" href="#p-custom">Coba di kalkulator</a><a class="btn ghost" href="#penawaran">Minta penawaran</a></div>
+  </div>
+ </section>
+</section>
+
+<!-- INDUSTRI -->
+<section class="view" id="v-industri">
+ <div class="wrap ph">
+  <p class="crumbs"><a href="#beranda">Beranda</a> / Industri</p>
+  <p class="kicker" data-n="—">Industri</p>
+  <h1>Kemasan per bidang usaha.</h1>
+  <p class="mute lede">Setiap bidang punya kebutuhan sendiri. Pilih yang paling dekat dengan usaha Anda.</p>
+ </div>
+ <div class="wrap" style="padding-bottom:88px"><div class="inds" id="indsAll"></div></div>
+</section>
+<section class="view" id="v-ind"><div id="indBox"></div></section>
+
+<!-- KATEGORI -->
+<section class="view" id="v-kat"><div id="katBox"></div></section>
+
+<!-- PENAWARAN -->
+<section class="view" id="v-penawaran">
+ <div class="wrap ph" style="padding-bottom:20px">
+  <p class="crumbs"><a href="#beranda">Beranda</a> / Minta penawaran</p>
+  <h1>Minta penawaran</h1>
+  <p class="mute lede">Untuk jumlah besar, bentuk di luar pilihan kalkulator, atau bila ingin negosiasi. Dibalas lewat WhatsApp pada jam kerja.</p>
+ </div>
+ <div class="wrap layout" style="padding-top:12px">
+  <form id="rq" novalidate>
+   <div class="sec"><h3><i>1</i>Kontak</h3>
+    <div class="fgrid"><label class="f"><span>Nama</span><input id="rqNama" autocomplete="name" required></label><label class="f"><span>Perusahaan (opsional)</span><input id="rqPt" autocomplete="organization"></label><label class="f"><span>WhatsApp</span><input id="rqWa" inputmode="tel" autocomplete="tel" required></label><label class="f"><span>Email</span><input id="rqEm" type="email" autocomplete="email" required></label></div>
+    <label class="hp" aria-hidden="true">Website<input id="rqHp" tabindex="-1" autocomplete="off"></label>
+   </div>
+   <div class="sec"><h3><i>2</i>Produk</h3>
+    <div class="fgrid"><label class="f"><span>Kategori</span><select id="rqCat"></select></label><label class="f"><span>Produk</span><select id="rqProd"></select></label></div>
+    <p class="pgroup" style="margin-top:0">Ukuran dalam (cm)</p>
+    <div class="dims" style="margin-bottom:12px"><label>Panjang<input id="rqP" type="number" inputmode="decimal" min="1"></label><label>Lebar<input id="rqL" type="number" inputmode="decimal" min="1"></label><label>Tinggi<input id="rqT" type="number" inputmode="decimal" min="0"></label></div>
+    <div class="fgrid"><label class="f"><span>Bahan</span><input id="rqMat" list="rqMats" placeholder="Contoh: Kraft E-flute"><datalist id="rqMats"></datalist></label><label class="f"><span>Jumlah (pcs)</span><input id="rqQty" type="number" inputmode="numeric" min="1" required></label><label class="f"><span>Warna cetak</span><select id="rqW"></select></label><label class="f"><span>Dibutuhkan tanggal</span><input id="rqDate" type="date"></label></div>
+    <p class="pgroup" style="margin-top:0">Finishing</p>
+    <div class="checks" id="rqFin" style="margin-bottom:14px"></div>
+    <label class="f"><span>File desain atau referensi <span class="mute" style="font-weight:400">(PDF, AI, CDR, JPG, PNG, maks. 20 MB)</span></span><input type="file" id="rqFile" accept=".pdf,.ai,.cdr,.jpg,.jpeg,.png"></label>
+    <label class="f"><span>Catatan</span><textarea id="rqNote" placeholder="Contoh: box untuk 2 botol 100 ml, perlu sekat, kirim ke Surabaya"></textarea></label>
+   </div>
+   <p class="err" id="rqErr" role="alert"></p>
+   <button class="btn buy big" style="width:100%">Kirim permintaan penawaran</button>
+  </form>
+  <aside class="side">
+   <div class="sum" id="rqSide">
+    <p class="kicker" data-n="—" style="color:#8d93b3">Setelah dikirim</p>
+    <ol class="proc" style="margin-top:4px"><li><div><b>Tercatat sebagai lead</b><span class="small mute">Anda dapat nomor lead, mis. LD-2026-0042.</span></div><em>langsung</em></li><li><div><b>Lanjut ke WhatsApp</b><span class="small mute">Pesan berisi nomor lead dan ringkasan sudah terisi.</span></div><em>1 klik</em></li><li><div><b>Penawaran dikirim</b><span class="small mute">Harga, jadwal, dan contoh bahan bila perlu.</span></div><em>1 hari kerja</em></li></ol>
+    <p class="small" style="color:#aab0c8;margin-top:16px">Jumlah kecil dengan spek standar lebih cepat lewat <a href="#p-custom" style="color:#fff">kalkulator harga</a>.</p>
+   </div>
+  </aside>
+ </div>
+</section>
+
+<!-- KONTAK -->
+<section class="view" id="v-kontak">
+ <div class="wrap ph" style="padding-bottom:24px">
+  <p class="crumbs"><a href="#beranda">Beranda</a> / Kontak</p>
+  <h1>Kontak &amp; lokasi</h1>
+  <p class="mute lede">Datang ke pabrik, telepon, atau chat. Nomor di bawah contoh sampai situs rilis.</p>
+ </div>
+ <div class="wrap split" style="align-items:start;padding-bottom:88px">
+  <div>
+   <dl class="rows"><div><dt>Alamat</dt><dd>PT Bris Pack Indonesia<br>Jl. Raya Jamanis, Rajapolah<br>Kab. Tasikmalaya, Jawa Barat</dd></div><div><dt>WhatsApp</dt><dd>Marketing 1 · 0812-0000-0000<br>Marketing 2 · 0812-0000-0001</dd></div><div><dt>Email</dt><dd><a href="mailto:marketing@brispack.com">marketing@brispack.com</a></dd></div><div><dt>Jam kerja</dt><dd>Senin–Sabtu 08.00–16.00 WIB<br><span class="mute">Minggu dan hari libur nasional tutup</span></dd></div><div><dt>Ambil pesanan</dt><dd>Di pabrik pada jam kerja. Bawa nomor order.</dd></div></dl>
+   <div class="row" style="margin-top:24px"><a class="btn ink" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.+Raya+Jamanis+Rajapolah+Tasikmalaya" target="_blank" rel="noopener">Buka di Google Maps</a><a class="btn ghost" href="#penawaran">Minta penawaran</a></div>
+   <div class="qlinks"><a href="#katalog"><b>Mau pesan?</b><span>Hitung harga dan bayar online</span></a><a href="#lacak"><b>Sudah pesan?</b><span>Lacak status dan resi</span></a><a href="#pengembalian"><b>Ada masalah?</b><span>Kebijakan pengembalian</span></a></div>
+  </div>
+  <a class="mapbox" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.+Raya+Jamanis+Rajapolah+Tasikmalaya" target="_blank" rel="noopener" aria-label="Buka lokasi pabrik di Google Maps">
+   <svg viewBox="0 0 400 340" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><path d="M-10 250C80 230 120 180 210 175S330 120 420 60" fill="none" stroke="#3a3f8e" stroke-width="14"/><path d="M-10 250C80 230 120 180 210 175S330 120 420 60" fill="none" stroke="#e8ebf5" stroke-width="2" stroke-dasharray="10 8" opacity=".5"/><path d="M150 -10L190 360M300 -10L250 360M-10 90L420 130" stroke="#262c7a" stroke-width="6" fill="none"/></svg>
+   <span class="pin" aria-hidden="true"></span>
+   <span class="mcap"><b>PT Bris Pack Indonesia</b>Jl. Raya Jamanis, Rajapolah, Kab. Tasikmalaya<em>Buka di Google Maps ↗</em></span>
+  </a>
+ </div>
+</section>
+
+<!-- LEGAL: SYARAT -->
+<section class="view" id="v-syarat">
+ <div class="wrap ph" style="padding-bottom:20px">
+  <p class="crumbs"><a href="#beranda">Beranda</a> / Syarat &amp; ketentuan</p>
+  <h1>Syarat &amp; ketentuan</h1>
+  <p class="draft">Draf contoh untuk mockup. Isi final perlu ditinjau Brispack dan konsultan hukum sebelum dipakai.</p>
+ </div>
+ <div class="wrap legal">
+  <nav class="toc" aria-label="Isi halaman"></nav>
+  <article>
+   <p class="mute">Berlaku sejak: diisi saat rilis</p>
+   <h2 id="sk-1">1. Tentang ketentuan ini</h2>
+   <p>Ketentuan ini mengatur pembelian di brispack.com dari PT Bris Pack Indonesia ("Brispack", "kami"). Dengan menyelesaikan checkout atau mengirim permintaan penawaran, Anda ("pembeli") menyetujui ketentuan ini, <a href="#pengembalian">kebijakan pengembalian</a>, dan <a href="#privasi">kebijakan privasi</a>.</p>
+   <h2 id="sk-2">2. Pesanan dan harga</h2>
+   <ul><li>Harga di halaman produk dihitung dari spek yang Anda pilih. Harga final dihitung ulang oleh sistem saat checkout dan tercantum di invoice.</li><li>Harga belum termasuk PPN 11% dan ongkos kirim. Keduanya ditampilkan terpisah sebelum Anda membayar.</li><li>Pesanan di atas 20.000 pcs atau bentuk di luar pilihan kalkulator diproses lewat penawaran, bukan checkout.</li></ul>
+   <h2 id="sk-3">3. Pembayaran</h2>
+   <ul><li>Pembayaran diproses oleh Midtrans: virtual account, QRIS, e-wallet, kartu kredit, dan paylater.</li><li>Batas waktu bayar 24 jam. Pesanan yang belum dibayar setelah itu batal otomatis.</li><li>Pesanan dianggap lunas setelah kami menerima konfirmasi dari Midtrans, bukan dari bukti transfer atau tangkapan layar.</li></ul>
+   <h2 id="sk-4">4. File desain dan proof</h2>
+   <ul><li>Anda menjamin berhak memakai semua logo, gambar, dan teks di file desain.</li><li>Untuk produk bercetak, kami mengirim proof digital. Produksi dimulai setelah proof Anda setujui.</li><li>Revisi proof gratis 2 kali (contoh). Revisi berikutnya atau desain dari nol bisa dikenai biaya.</li><li>Kesalahan di file yang sudah disetujui di proof menjadi tanggung jawab pembeli.</li></ul>
+   <h2 id="sk-5">5. Produksi dan toleransi</h2>
+   <ul><li>Waktu produksi dihitung dalam hari kerja sejak proof disetujui dan pembayaran lunas.</li><li>Toleransi cetak kemasan: jumlah ±3%, ukuran ±2 mm, dan sedikit beda warna antara layar dan hasil cetak. Kelebihan atau kekurangan dalam toleransi tidak ditagih atau dikembalikan.</li><li>Warna kraft dan serat kertas bisa sedikit berbeda antar produksi.</li></ul>
+   <h2 id="sk-6">6. Pengiriman dan pengambilan</h2>
+   <ul><li>Pengiriman memakai kurir yang Anda pilih saat checkout. Estimasi tiba berasal dari kurir.</li><li>Nomor resi dikirim lewat email dan muncul di halaman <a href="#lacak">lacak pesanan</a>.</li><li>Pesanan ambil sendiri bisa diambil di pabrik pada jam kerja dengan menunjukkan nomor order.</li><li>Kerusakan dalam pengiriman diklaim lewat <a href="#pengembalian">kebijakan pengembalian</a>.</li></ul>
+   <h2 id="sk-7">7. Pembatalan</h2>
+   <ul><li>Sebelum dibayar: batal kapan saja, tanpa biaya.</li><li>Sudah dibayar, proof belum disetujui: dana dikembalikan setelah dipotong biaya yang sudah keluar, misalnya desain atau pisau pond.</li><li>Sudah masuk produksi: tidak bisa dibatalkan.</li></ul>
+   <h2 id="sk-8">8. Hak atas desain</h2>
+   <p>Desain tetap milik pembeli. Kami tidak memakai desain atau foto produk Anda untuk promosi tanpa izin tertulis.</p>
+   <h2 id="sk-9">9. Batas tanggung jawab</h2>
+   <p>Tanggung jawab kami atas satu pesanan paling besar senilai pesanan itu. Kami tidak bertanggung jawab atas kerugian tidak langsung, misalnya kehilangan penjualan karena keterlambatan kurir.</p>
+   <h2 id="sk-10">10. Hukum dan sengketa</h2>
+   <p>Ketentuan ini tunduk pada hukum Republik Indonesia. Sengketa diselesaikan dengan musyawarah dulu. Bila tidak selesai, melalui Pengadilan Negeri di wilayah Kabupaten Tasikmalaya.</p>
+   <h2 id="sk-11">11. Kontak</h2>
+   <p>Pertanyaan tentang ketentuan ini: <a href="mailto:marketing@brispack.com">marketing@brispack.com</a> atau halaman <a href="#kontak">kontak</a>.</p>
+  </article>
+ </div>
+</section>
+
+<!-- LEGAL: PENGEMBALIAN -->
+<section class="view" id="v-pengembalian">
+ <div class="wrap ph" style="padding-bottom:20px">
+  <p class="crumbs"><a href="#beranda">Beranda</a> / Kebijakan pengembalian</p>
+  <h1>Kebijakan pengembalian</h1>
+  <p class="draft">Draf contoh untuk mockup. Isi final perlu ditinjau Brispack dan konsultan hukum sebelum dipakai.</p>
+ </div>
+ <div class="wrap legal">
+  <nav class="toc" aria-label="Isi halaman"></nav>
+  <article>
+   <p class="mute">Berlaku sejak: diisi saat rilis</p>
+   <div class="tldr"><b>Singkatnya</b><p>Kemasan dibuat khusus untuk Anda, jadi tidak bisa dikembalikan karena berubah pikiran. Bila ada cacat produksi, salah kirim, atau rusak di jalan, kami cetak ulang atau kembalikan dana.</p></div>
+   <h2 id="rt-1">1. Yang bisa diklaim</h2>
+   <ul><li>Ukuran di luar toleransi ±2 mm.</li><li>Hasil cetak berbeda dari proof yang Anda setujui, misalnya teks hilang atau posisi bergeser.</li><li>Potongan, lipatan, atau lem rusak.</li><li>Jumlah kurang lebih dari 3% dari pesanan.</li><li>Produk salah kirim atau rusak dalam pengiriman.</li></ul>
+   <h2 id="rt-2">2. Yang tidak bisa diklaim</h2>
+   <ul><li>Berubah pikiran, salah pilih ukuran, atau desain sudah tidak dipakai.</li><li>Kesalahan di file yang sudah disetujui saat proof.</li><li>Beda warna kecil antara layar dan cetakan, dan variasi alami warna kraft.</li><li>Kerusakan karena penyimpanan yang lembap atau pemakaian di luar fungsi.</li></ul>
+   <h2 id="rt-3">3. Cara klaim</h2>
+   <ol><li>Hubungi kami paling lambat 3 × 24 jam setelah barang diterima (contoh) lewat WhatsApp atau email.</li><li>Sertakan nomor order, foto atau video saat membuka paket, dan jumlah yang bermasalah.</li><li>Simpan barang yang cacat sampai klaim selesai. Bila perlu dikirim balik, ongkirnya kami tanggung.</li><li>Kami cek dan memberi jawaban paling lambat 2 hari kerja.</li></ol>
+   <h2 id="rt-4">4. Penyelesaian</h2>
+   <ul><li><b>Cetak ulang</b> bagian yang cacat, dikirim tanpa biaya tambahan. Ini pilihan utama.</li><li><b>Refund sebagian</b> senilai jumlah yang cacat, bila Anda tidak butuh cetak ulang.</li><li><b>Refund penuh</b> bila seluruh pesanan tidak bisa dipakai.</li></ul>
+   <h2 id="rt-5">5. Cara dan lama refund</h2>
+   <ul><li>Kartu kredit dan e-wallet: dikembalikan ke metode bayar asal lewat Midtrans.</li><li>Virtual account, QRIS, dan paylater: transfer bank ke rekening atas nama pembeli atau perusahaan pembeli.</li><li>Diproses 7–14 hari kerja setelah klaim disetujui. Lama dana masuk juga tergantung bank atau penyedia pembayaran.</li></ul>
+   <h2 id="rt-6">6. Pembatalan sebelum produksi</h2>
+   <p>Lihat <a href="#syarat">syarat &amp; ketentuan</a> bagian 7.</p>
+   <h2 id="rt-7">7. Kontak</h2>
+   <p>WhatsApp marketing atau <a href="mailto:marketing@brispack.com">marketing@brispack.com</a>. Cantumkan nomor order di setiap pesan.</p>
+  </article>
+ </div>
+</section>
+
+<!-- LEGAL: PRIVASI -->
+<section class="view" id="v-privasi">
+ <div class="wrap ph" style="padding-bottom:20px">
+  <p class="crumbs"><a href="#beranda">Beranda</a> / Kebijakan privasi</p>
+  <h1>Kebijakan privasi</h1>
+  <p class="draft">Draf contoh untuk mockup, disusun mengikuti UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi. Perlu ditinjau konsultan hukum sebelum dipakai.</p>
+ </div>
+ <div class="wrap legal">
+  <nav class="toc" aria-label="Isi halaman"></nav>
+  <article>
+   <p class="mute">Berlaku sejak: diisi saat rilis</p>
+   <h2 id="pv-1">1. Siapa kami</h2>
+   <p>PT Bris Pack Indonesia, Jl. Raya Jamanis, Rajapolah, Kab. Tasikmalaya, adalah pengendali data pribadi yang Anda berikan di brispack.com.</p>
+   <h2 id="pv-2">2. Data yang kami kumpulkan</h2>
+   <ul><li><b>Kontak:</b> nama, email, nomor WhatsApp, nama usaha.</li><li><b>Pengiriman:</b> alamat sampai kecamatan dan kode pos.</li><li><b>Pesanan:</b> produk, spek, file desain, riwayat order dan penawaran.</li><li><b>Pembayaran:</b> status dan metode bayar. Nomor kartu diproses Midtrans dan tidak kami simpan.</li><li><b>Teknis:</b> isi keranjang di penyimpanan browser Anda, dan data kunjungan bila Anda menyetujui analitik.</li></ul>
+   <h2 id="pv-3">3. Untuk apa data dipakai</h2>
+   <ul><li>Memproses, memproduksi, dan mengirim pesanan.</li><li>Mengirim proof, invoice, status, dan nomor resi.</li><li>Menjawab permintaan penawaran.</li><li>Memenuhi kewajiban pajak dan pembukuan.</li><li>Memperbaiki situs, hanya bila Anda menyetujui analitik.</li></ul>
+   <p>Kami tidak menjual data Anda dan tidak mengirim promosi tanpa persetujuan.</p>
+   <h2 id="pv-4">4. Pihak yang menerima data</h2>
+   <ul><li>Midtrans, untuk memproses pembayaran.</li><li>RajaOngkir dan kurir, untuk ongkir dan pengiriman.</li><li>Penyedia email, WhatsApp, dan hosting yang bekerja untuk kami.</li></ul>
+   <p>Mereka hanya menerima data yang dibutuhkan untuk tugasnya.</p>
+   <h2 id="pv-5">5. Berapa lama disimpan</h2>
+   <ul><li>Data order dan invoice: 10 tahun, untuk kewajiban pajak dan dokumen perusahaan.</li><li>File desain: 1 tahun setelah order selesai, supaya order ulang tidak perlu kirim file lagi (contoh).</li><li>Penawaran yang tidak jadi order: dihapus setelah 2 tahun (contoh).</li></ul>
+   <h2 id="pv-6">6. Keamanan</h2>
+   <p>Situs memakai HTTPS. Akses data di sistem internal dibatasi sesuai peran dan setiap perubahan tercatat. Bila terjadi kegagalan pelindungan data, kami memberi tahu Anda secara tertulis paling lambat 3 × 24 jam.</p>
+   <h2 id="pv-7">7. Hak Anda</h2>
+   <ul><li>Meminta salinan data Anda.</li><li>Memperbaiki data yang salah.</li><li>Meminta data dihapus, kecuali yang wajib kami simpan menurut hukum.</li><li>Menarik persetujuan analitik atau promosi kapan saja.</li></ul>
+   <p>Kirim permintaan ke <a href="mailto:marketing@brispack.com">marketing@brispack.com</a> dengan judul "Data pribadi".</p>
+   <h2 id="pv-8">8. Perubahan kebijakan</h2>
+   <p>Perubahan penting diumumkan di halaman ini dan lewat email bila Anda punya pesanan aktif.</p>
+  </article>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div><span class="flogo"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewBox="0 0 636 120"><path fill="#FFFFFF" fill-rule="evenodd" d="M0 32L48 60V120L0 92ZM12 52V64L36 78V66ZM12 76V88L36 102V90ZM4 26L52 0L100 26L52 52ZM28 26L52 40L76 26L52 12Z"/><path fill="#FFFFFF" fill-rule="evenodd" d="M56 60L104 32V76L72 95V111L56 120ZM72 66V80L92 68V54Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M128 90V29.9H167.6Q172.4 29.9 176.3 31.8Q180.1 33.7 182.3 37Q184.5 40.3 184.5 44.7Q184.5 48.4 183.2 51.2Q181.8 54 179.6 55.8Q177.3 57.6 174.5 58.5V58.9Q177.8 59.6 180.5 61.5Q183.1 63.4 184.6 66.4Q186.1 69.5 186.1 73.6Q186.1 79 183.6 82.7Q181.2 86.3 177 88.2Q172.9 90 167.8 90H128ZM141.9 78.9H164.6Q167.8 78.9 169.8 77.2Q171.9 75.4 171.9 71.7Q171.9 69.6 171 68Q170.1 66.4 168.4 65.5Q166.7 64.7 164.1 64.7H141.9V78.9ZM141.9 54.1H163.1Q165.4 54.1 167 53.2Q168.6 52.4 169.4 50.9Q170.3 49.4 170.3 47.5Q170.3 44.2 168.4 42.5Q166.5 40.8 163.6 40.8H141.9V54.1Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M199.5 90V29.9H238.7Q245.3 29.9 249.6 32.4Q253.9 34.9 256.1 39.1Q258.2 43.4 258.2 48.8Q258.2 54.5 255.5 59.1Q252.9 63.7 247.6 66.1L260 90H244.6L233.9 68.5H213.4V90H199.5ZM213.4 57.6H235.9Q239.7 57.6 241.9 55.3Q244 53 244 49.1Q244 46.5 243.1 44.7Q242.1 43 240.3 42Q238.5 41.1 235.9 41.1H213.4V57.6Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M271.4 90V29.9H285.3V90H271.4Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M329 91Q323 91 317.7 90.1Q312.4 89.1 308.4 86.9Q304.4 84.6 302.1 80.9Q299.8 77.2 299.8 71.8Q299.8 71.5 299.9 71.1Q299.9 70.7 299.9 70.4H313.6Q313.6 70.7 313.6 71.1Q313.5 71.6 313.5 72Q313.5 74.8 315.4 76.6Q317.2 78.4 320.6 79.2Q324 80.1 328.6 80.1Q331 80.1 333.2 79.9Q335.3 79.6 337.1 79.1Q338.9 78.6 340.2 77.9Q341.6 77.1 342.3 76Q343 75 343 73.6Q343 71.3 341.2 69.9Q339.5 68.5 336.5 67.6Q333.5 66.7 329.8 65.9Q326.1 65.2 322.1 64.3Q318.2 63.5 314.5 62.1Q310.7 60.8 307.8 58.8Q304.8 56.9 303 53.8Q301.3 50.7 301.3 46.3Q301.3 41.9 303.3 38.6Q305.3 35.3 309 33.2Q312.6 31 317.7 29.9Q322.7 28.9 328.7 28.9Q334.6 28.9 339.5 30Q344.4 31.1 347.9 33.3Q351.5 35.5 353.4 38.8Q355.3 42.1 355.3 46.5V47.7H341.8V46.8Q341.8 44.7 340.2 43.1Q338.7 41.5 335.8 40.6Q332.9 39.7 329.1 39.7Q324.5 39.7 321.5 40.4Q318.5 41.1 317 42.4Q315.5 43.7 315.5 45.4Q315.5 47.4 317.2 48.7Q319 50 321.9 50.9Q324.9 51.8 328.6 52.5Q332.4 53.2 336.3 54.1Q340.3 54.9 344 56.2Q347.7 57.5 350.7 59.5Q353.7 61.5 355.4 64.5Q357.2 67.4 357.2 71.7Q357.2 78.7 353.5 82.9Q349.9 87.2 343.5 89.1Q337.2 91 329 91Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M371.2 90V29.9H408Q414.2 29.9 418.5 32.4Q422.9 34.9 425.2 39.3Q427.5 43.7 427.5 49.6Q427.5 55.5 425.1 60Q422.8 64.5 418.3 67Q413.8 69.4 407.6 69.4H385.1V90H371.2ZM385.1 58.3H404.9Q409.1 58.3 411.4 56Q413.6 53.7 413.6 49.7Q413.6 46.9 412.6 45Q411.6 43.2 409.7 42.1Q407.8 41.1 404.9 41.1H385.1V58.3Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M427.5 90 453.2 29.9H469.7L495.5 90H480.5L475.8 78.6H446.4L441.8 90H427.5ZM450.8 67.6H471.3L465.6 53.2Q465.2 52.3 464.6 50.8Q464 49.3 463.4 47.6Q462.8 45.8 462.3 44.3Q461.7 42.7 461.4 41.8H460.8Q460.2 43.5 459.4 45.7Q458.6 47.9 457.9 50Q457.1 52 456.6 53.3L450.8 67.6Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M531.7 91Q521.1 91 513.8 87.7Q506.5 84.3 502.8 77.4Q499 70.4 499 60Q499 44.6 507.5 36.7Q516 28.9 531.7 28.9Q540.4 28.9 547.2 31.6Q554 34.4 557.8 39.8Q561.7 45.1 561.7 53H547.9Q547.9 48.8 545.9 46Q543.8 43.1 540.2 41.6Q536.5 40.1 531.6 40.1Q525.6 40.1 521.5 42.3Q517.4 44.4 515.4 48.6Q513.3 52.8 513.3 58.7V61.2Q513.3 67.2 515.4 71.3Q517.5 75.5 521.5 77.7Q525.6 79.9 531.6 79.9Q536.8 79.9 540.5 78.4Q544.3 77 546.3 74.1Q548.4 71.2 548.4 67.1H561.7Q561.7 74.9 557.9 80.2Q554.1 85.6 547.4 88.3Q540.6 91 531.7 91Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M574.8 90V29.9H588.7V58.8L618.1 29.9H635.6L610.5 54.5L636 90H619.1L600.7 63.6L588.7 73.8V90H574.8Z"/></svg></span><p class="small">Produsen kemasan custom. Pesan dan bayar online, produksi di pabrik sendiri.</p></div>
+  <div><b>Belanja</b><a href="#katalog">Katalog</a><a href="#p-custom">Hitung harga</a><a href="#keranjang">Keranjang</a><a href="#lacak">Lacak pesanan</a><a href="#penawaran">Minta penawaran</a></div>
+  <div><b>Perusahaan</b><a href="#tentang">Tentang kami</a><a href="#fasilitas">Mesin &amp; fasilitas</a><a href="#layanan">Layanan cetak</a><a href="#industri">Industri</a><a href="#kontak">Kontak</a></div>
+  <div><b>Bantuan</b><a href="#syarat">Syarat &amp; ketentuan</a><a href="#pengembalian">Kebijakan pengembalian</a><a href="#privasi">Kebijakan privasi</a><p class="small" style="margin-top:10px">WhatsApp 0812-0000-0000 (contoh)<br>Senin–Sabtu 08.00–16.00</p></div>
+ </div>
+ <div class="fpay"><div class="wrap">
+  <p><b>Metode pembayaran</b>Diproses otomatis oleh Midtrans</p>
+  <div class="pmg" aria-label="Metode pembayaran yang diterima">
+   <ul aria-label="QRIS"><li class="wd"><img src="../assets/payment/qris.webp" alt="QRIS" loading="lazy" decoding="async"></li></ul>
+   <ul aria-label="Virtual account"><li><img src="../assets/payment/bca.webp" alt="BCA" loading="lazy" decoding="async"></li><li><img src="../assets/payment/bni.webp" alt="BNI" loading="lazy" decoding="async"></li><li><img src="../assets/payment/bri.webp" alt="BRI" loading="lazy" decoding="async"></li><li class="sq"><img src="../assets/payment/mandiri.webp" alt="Mandiri" loading="lazy" decoding="async"></li></ul>
+   <ul aria-label="E-wallet"><li class="sq"><img src="../assets/payment/gopay.webp" alt="GoPay" loading="lazy" decoding="async"></li><li><img src="../assets/payment/shopeepay.webp" alt="ShopeePay" loading="lazy" decoding="async"></li></ul>
+   <ul aria-label="Kartu kredit"><li><img src="../assets/payment/visa.webp" alt="Visa" loading="lazy" decoding="async"></li><li class="sq"><img src="../assets/payment/mastercard.webp" alt="Mastercard" loading="lazy" decoding="async"></li><li class="sq"><img src="../assets/payment/jcb.webp" alt="JCB" loading="lazy" decoding="async"></li></ul>
+   <ul aria-label="Paylater"><li><img src="../assets/payment/akulaku_paylater.svg" alt="Akulaku PayLater" loading="lazy" decoding="async"></li><li><img src="../assets/payment/kredivo.svg" alt="Kredivo" loading="lazy" decoding="async"></li></ul>
+  </div>
+ </div></div>
+ <div class="fbar"><div class="wrap"><span>© 2026 PT Bris Pack Indonesia</span><span>Jl. Raya Jamanis, Rajapolah, Kab. Tasikmalaya, Jawa Barat</span><span>Mockup, bukan situs resmi</span></div></div>
+</footer>
+
+<a class="wafab" id="wafab" href="#kontak" aria-expanded="false" aria-controls="wapop"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg><span>Chat marketing</span></a>
+<div class="wapop" id="wapop" role="dialog" aria-label="Chat WhatsApp"><b>Chat dengan marketing</b><p class="small mute">Senin–Sabtu 08.00–16.00. Nomor contoh.</p><a href="#kontak" data-wa="Marketing 1">Marketing 1<span>0812-0000-0000</span></a><a href="#kontak" data-wa="Marketing 2">Marketing 2<span>0812-0000-0001</span></a><p class="small mute" id="waNote" style="margin-top:10px"></p></div>
+<div class="modal" id="snap" role="dialog" aria-modal="true" aria-labelledby="snapT">
+ <div class="snap"><div class="top"><b id="snapT">Midtrans · simulasi</b><button type="button" id="snapX" aria-label="Tutup" style="background:none;border:0;color:#fff;font-size:var(--fs-lg);cursor:pointer;min-width:44px;min-height:44px">×</button></div><div class="bd" id="snapBd"></div></div>
+</div>
+
+<script>
+{
+const A='../assets/';
+const $=id=>document.getElementById(id);
+const rp=n=>'Rp '+Math.round(n).toLocaleString('id-ID');
+const nf=n=>Math.round(n).toLocaleString('id-ID');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const img=(n,s='')=>A+'png/web/'+n+s+'.webp';
+document.querySelectorAll('img[data-src]').forEach(i=>i.src=A+i.dataset.src);
+
+/* ---------- data (contoh) ---------- */
+const MAT={
+ corr:[['Kraft E-flute',0.9,.45],['Putih E-flute',1.05,.45],['Kraft B-flute',1.0,.6]],
+ rigid:[['Greyboard 2 mm + art paper',6,1.4],['Greyboard 2 mm + kertas fancy',7.2,1.4]],
+ card:[['Ivory 350 gsm',0.55,.35],['Duplex 310 gsm',0.45,.31],['Art carton 350 gsm',0.6,.35]],
+ food:[['Kraft food grade 300 gsm',0.6,.3],['Ivory food grade 300 gsm',0.65,.3]],
+ bag:[['Kraft 120 gsm',0.5,.12],['Art paper 190 gsm + laminasi',0.75,.19]],
+ pouch:[['Kraft + PET/PE',0.9,.12]]
+};
+const MODELS={
+ mailer:{n:'Mailer box',fam:'corr',pond:350000},
+ rsc:{n:'Master box RSC',fam:'corr',pond:250000},
+ rigid:{n:'Rigid box tutup-alas',fam:'rigid',pond:600000},
+ tuck:{n:'Folding carton',fam:'card',pond:350000},
+ food:{n:'Box makanan',fam:'food',pond:300000},
+ bag:{n:'Paper bag',fam:'bag',pond:400000},
+ pouch:{n:'Standing pouch',fam:'pouch',pond:500000},
+ sleeve:{n:'Sleeve & hang tag',fam:'card',pond:250000},
+ insert:{n:'Sekat / insert',fam:'corr',pond:300000}
+};
+const PRINT=[['Polos',0],['1 warna',1],['2 warna',2],['Full color',4]];
+const FIN=[['Laminasi doff',0.35,0,0,1],['Spot UV',0,250,400000,2],['Hot stamp',0,300,550000,2],['Emboss',0,220,450000,2],['Jendela mika',0,250,300000,1]];
+const TIERS=[100,500,1000,2000,5000,10000,20000];
+const CATS=['Semua','Corrugated','Rigid box','Folding carton','Makanan','Tas & pouch','Pelengkap'];
+const P=[
+ {s:'mailer-kraft',n:'Mailer box kraft',c:'Corrugated',m:'mailer',im:['mailer-kraft-closed','mailer-kraft-open','flat-dieline-sheet'],d:[25,18,8],mat:0,w:0,moq:100,t:'Untuk kirim produk online. Kokoh, bisa dikunci tanpa lakban.'},
+ {s:'mailer-navy',n:'Mailer box cetak',c:'Corrugated',m:'mailer',im:['mailer-navy-closed','mailer-kraft-open'],d:[25,18,8],mat:1,w:3,moq:200,t:'Mailer dengan cetak warna penuh di luar, kraft di dalam.'},
+ {s:'master-box',n:'Master box RSC',c:'Corrugated',m:'rsc',im:['master-box-rsc'],d:[40,30,30],mat:2,w:1,moq:100,t:'Karton luar untuk gudang dan pengiriman. B-flute lebih kuat ditumpuk.'},
+ {s:'rigid-navy',n:'Rigid box tutup-alas',c:'Rigid box',m:'rigid',im:['rigid-navy-lid','box-stack'],d:[20,20,9],mat:0,w:3,fin:[2],moq:100,t:'Box hadiah kaku. Cocok untuk hampers, parfum, dan produk premium.'},
+ {s:'rigid-hampers',n:'Rigid box hampers',c:'Rigid box',m:'rigid',im:['rigid-white-ribbon'],d:[30,25,10],mat:1,w:0,fin:[2],moq:50,t:'Box hampers putih dengan pita. Bisa ditambah sekat.'},
+ {s:'carton-kosmetik',n:'Folding carton kosmetik',c:'Folding carton',m:'tuck',im:['carton-white-tuck'],d:[6,6,16],mat:0,w:3,fin:[0],moq:500,t:'Box lipat untuk serum, parfum, dan obat. Dikirim datar.'},
+ {s:'box-makanan',n:'Box makanan jendela',c:'Makanan',m:'food',im:['food-box-window'],d:[20,20,6],mat:0,w:1,fin:[4],moq:200,t:'Bahan food grade, jendela mika untuk kue dan pastry.'},
+ {s:'box-martabak',n:'Box martabak',c:'Makanan',m:'food',im:['martabak-box'],d:[30,30,6],mat:0,w:1,moq:500,t:'Ukuran standar martabak. Tahan panas dan minyak.'},
+ {s:'bag-kraft',n:'Paper bag kraft',c:'Tas & pouch',m:'bag',im:['paper-bag-kraft'],d:[25,12,30],mat:0,w:1,moq:200,t:'Tali kertas pilin. Untuk toko, kafe, dan event.'},
+ {s:'bag-navy',n:'Paper bag premium',c:'Tas & pouch',m:'bag',im:['paper-bag-navy'],d:[30,12,35],mat:1,w:3,fin:[0],moq:200,t:'Laminasi doff dengan tali kur. Untuk butik dan korporat.'},
+ {s:'pouch-kraft',n:'Standing pouch kraft',c:'Tas & pouch',m:'pouch',im:['pouch-kraft'],d:[14,8,22],mat:0,w:1,moq:500,t:'Zipper dan jendela. Untuk kopi, snack, dan teh.'},
+ {s:'sleeve',n:'Sleeve & hang tag',c:'Pelengkap',m:'sleeve',im:['sleeve-hangtag'],d:[22,16,8],mat:0,w:1,moq:200,t:'Pembungkus luar yang membuat box polos terlihat bermerek.'},
+ {s:'sekat',n:'Sekat / insert karton',c:'Pelengkap',m:'insert',im:['insert-divider'],d:[30,20,8],mat:0,w:0,moq:200,t:'Penahan botol dan produk pecah belah di dalam box.'}
+];
+const CUSTOM={s:'custom',n:'Kemasan custom',c:'Semua model',m:'mailer',im:['mailer-kraft-closed','mailer-navy-closed','rigid-navy-lid','carton-white-tuck'],d:[25,18,8],mat:0,w:1,moq:100,t:'Pilih model, ukuran, bahan, dan cetak. Harga per pcs langsung keluar.',custom:true};
+const MACH=[['Offset SM52','Cetak','Folding carton, sleeve, label full color'],['Flexo','Cetak','Cetak langsung di karton gelombang'],['Digital A3+','Cetak','Sampel dan order kecil'],['Laminating','Finishing','Laminasi doff dan glossy'],['Spot UV','Finishing','Kilap di area logo'],['Hot stamp / emboss','Finishing','Foil dan timbul'],['Pond die cut','Potong','Potong bentuk dengan pisau custom'],['Rotary slitter','Potong','Belah lembaran karton'],['Eccentric slotter','Potong','Slot dan lipatan box corrugated'],['Paper folding','Lipat','Lipat leaflet dan insert'],['Stitching','Rakit','Jahit kawat sambungan box'],['Tying','Kemas','Ikat bundel untuk kirim']];
+const INDS=[['Kuliner','food-martabak-m-1080','box-martabak','Box martabak, pastry, nasi'],['Kopi & F&B','food-coffee-1200','pouch-kraft','Pouch, paper bag, cup sleeve'],['Kosmetik & skincare','cosmetic-carton-1200','carton-kosmetik','Folding carton, rigid box'],['Toko online','ecommerce-shipping-1200','mailer-kraft','Mailer box, sekat, master box'],['Fashion & butik','fashion-bag-1200','bag-navy','Paper bag, box hadiah, hang tag']];
+const PROC=[['Cek spek & file','Ukuran, bahan, dan file dicek terhadap mesin yang dipakai.','1 hari'],['Proof digital','Anda setujui atau minta revisi sebelum cetak.','1–2 hari'],['Cetak','Offset untuk karton, flexo untuk corrugated.','1–3 hari'],['Finishing & pond','Laminasi, foil, lalu dipotong dengan pisau custom.','1–3 hari'],['QC & kirim','Warna, potong, dan jumlah dicek, lalu dikirim dengan resi.','1 hari']];
+
+/* ---------- pricing (contoh) ---------- */
+function calc(s){
+ const M=MODELS[s.m],mt=MAT[M.fam][s.mat]||MAT[M.fam][0],[p,l,t]=s.d.map(Number);
+ const area=2*(p*l+p*t+l*t)*1.25; // cm2 incl. flaps
+ const cols=PRINT[s.w][1];
+ let unit=area*mt[1]+(cols?area*(0.25+0.1*cols):0),setup=M.pond+cols*250000,days=0,lines=[['Bahan · '+mt[0],area*mt[1]*s.q]];
+ if(cols)lines.push(['Cetak '+PRINT[s.w][0],area*(0.25+0.1*cols)*s.q],['Plat cetak '+cols+' warna',cols*250000]);
+ lines.push(['Pisau pond / tooling',M.pond]);
+ s.f.forEach(i=>{const[f,a,b,c,dd]=FIN[i];const u=a*area+b;unit+=u;setup+=c;days=Math.max(days,dd);lines.push([f,u*s.q+c])});
+ const disc=s.q>=10000?.15:s.q>=5000?.12:s.q>=2000?.08:s.q>=1000?.05:0;
+ const sub=unit*s.q*(1-disc);
+ if(disc)lines.push(['Potongan jumlah '+disc*100+'%',-unit*s.q*disc]);
+ const total=sub+setup;
+ return{total,unit:total/s.q,disc,kg:area/1e4*mt[2]*s.q,lead:7+days+Math.ceil(s.q/5000),lines};
+}
+
+/* ---------- cart ---------- */
+let cart=[];try{cart=JSON.parse(localStorage.getItem('bp-cart3')||'[]')}catch(e){}
+const save=()=>{try{localStorage.setItem('bp-cart3',JSON.stringify(cart))}catch(e){}$('cartN').textContent=cart.length};
+save();
+const byS=s=>P.find(p=>p.s===s)||CUSTOM;
+const spec=s=>{const M=MODELS[s.m];return `${M.n} · ${s.d.join('×')} cm · ${(MAT[M.fam][s.mat]||MAT[M.fam][0])[0]} · ${PRINT[s.w][0]}${s.f.length?' · '+s.f.map(i=>FIN[i][0]).join(', '):''}`};
+const totals=()=>cart.reduce((a,c)=>{const r=calc(c.st);a.sub+=r.total;a.kg+=r.kg;a.lead=Math.max(a.lead,r.lead);return a},{sub:0,kg:0,lead:0});
+const fromPrice=p=>calc({m:p.m,d:p.d,mat:p.mat,w:p.w,f:p.fin||[],q:Math.max(p.moq,500)}).unit;
+
+/* ---------- beranda ---------- */
+$('h1i').src=img('mailer-kraft-closed');$('h2i').src=img('mailer-kraft-open');$('h3i').src=img('flat-dieline-sheet');
+/* kartu produk dipakai di strip beranda dan grid katalog */
+function pcard(p,i,full){
+ const dim=p.d.join(' × ')+' cm',no=String(i+1).padStart(2,'0'),im=p.custom?'flat-dieline-sheet':p.im[0];
+ return `<a class="pc${p.custom?' custom':''}" href="#p-${p.s}"><div class="pc-im"><span class="pc-no">${no}</span><img src="${img(im,'-600')}" alt="${esc(p.n)}" loading="lazy" width="600" height="600"></div><div class="pc-tx"><p class="pc-cat">${esc(p.custom?'Semua model':p.c)}</p><b>${esc(p.n)}</b><p class="pc-dim">${p.custom?'Ukuran bebas':dim} · min ${nf(p.moq)} pcs</p>${full?`<p class="pc-t">${esc(p.t)}</p>`:''}</div><p class="pc-pr"><span>${p.custom?'hitung dari':'mulai'}</span><strong>${rp(fromPrice(p))}</strong><span>/pcs</span><i aria-hidden="true">→</i></p></a>`;
+}
+$('strip').innerHTML=P.slice(0,10).map((p,i)=>pcard(p,i)).join('');
+const strip=$('strip');
+$('sPrev').onclick=()=>strip.scrollBy({left:-strip.clientWidth*.8,behavior:'smooth'});
+$('sNext').onclick=()=>strip.scrollBy({left:strip.clientWidth*.8,behavior:'smooth'});
+function stripBar(){const max=strip.scrollWidth-strip.clientWidth,f=max>0?strip.scrollLeft/max:0,w=strip.clientWidth/strip.scrollWidth,tr=$('sTr');
+ tr.style.setProperty('--w',(w*100)+'%');tr.style.setProperty('--x',(f*(1/w-1)*100)+'%');
+ const n=strip.children.length,vis=Math.max(1,Math.round(n*w)),last=Math.min(n,Math.round(f*(n-vis))+vis);$('sCnt').textContent=String(last).padStart(2,'0')+' / '+String(n).padStart(2,'0')}
+strip.addEventListener('scroll',stripBar,{passive:true});addEventListener('resize',stripBar);stripBar();
+{const G=[['Cetak',['Cetak']],['Finishing',['Finishing']],['Potong',['Potong']],['Lipat & rakit',['Lipat','Rakit','Kemas']]];let k=0;
+ $('mach').innerHTML=G.map(([g,ks])=>{const ms=MACH.filter(m=>ks.includes(m[1]));return `<section><h3>${esc(g)}<span>${String(ms.length).padStart(2,'0')}</span></h3><ol>${ms.map(([n,,d])=>`<li><i>M-${String(++k).padStart(2,'0')}</i><b>${esc(n)}</b><span>${esc(d)}</span></li>`).join('')}</ol></section>`}).join('');}
+$('proc').innerHTML=PROC.map(([n,d,t])=>`<li><div><b>${n}</b><span class="small mute">${d}</span></div><em>${t}</em></li>`).join('');
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const hero=$('hero'),hs=[$('h1i'),$('h2i'),$('h3i')],stepEls=[...$('steps').children];
+/* urutan frame 3D dari Blender (assets/3d/seq, varian navy di assets/3d/seq-navy). Kalau manifest belum ada, hero tetap memakai 3 PNG di atas. */
+const seq={on:false,n:0,v:'kraft',sets:{},seg:[1,50,100,150],cv:$('hc'),last:-1,p:0};
+const SEQV={kraft:{dir:'seq',lbl:'Mailer box kraft Brispack berputar, terbuka, lalu menjadi pola datar'},navy:{dir:'seq-navy',lbl:'Mailer box navy dengan logo foil perak berputar, terbuka, lalu menjadi pola datar'}};
+function seqSet(v){
+ if(seq.sets[v])return seq.sets[v];
+ const mob=innerWidth<900&&(v==='kraft'||(seq.mv||[]).includes(v)),dir=SEQV[v].dir+(mob?'-m':''),s={imgs:new Array(seq.n)};
+ s.load=i=>new Promise(res=>{if(s.imgs[i])return res();const im=new Image();im.onload=()=>{s.imgs[i]=im;res()};im.onerror=()=>res();im.src=`${A}3d/${dir}/box_${String(i+1).padStart(3,'0')}.webp`});
+ s.all=async from=>{const o=[];for(let i=0;i<seq.n;i+=5)o.push(i);for(let i=0;i<seq.n;i++)if(i%5)o.push(i);
+  o.sort((a,b)=>(a%5?1:0)-(b%5?1:0)||Math.abs(a-from)-Math.abs(b-from));
+  for(let k=0;k<o.length;k+=6){await Promise.all(o.slice(k,k+6).map(s.load));if(seq.v===v){seq.last=-1;heroTick()}}};
+ return seq.sets[v]=s;
+}
+(async()=>{try{
+ const r=await fetch(A+'3d/seq/manifest.json',{cache:'no-cache'});if(!r.ok)return;
+ const m=await r.json();
+ seq.n=m.frames;seq.mv=m.mobileVariants||[]; /* varian yang punya frame versi HP; tanpa itu HP memakai frame desktop */
+ const sg=m.segments||{};seq.seg=[1,(sg.closed||[1,50])[1],(sg.open||[0,100])[1],m.frames];
+ const k=seqSet('kraft');
+ await k.load(0);if(!k.imgs[0])return;
+ seq.cv.width=k.imgs[0].naturalWidth;seq.cv.height=k.imgs[0].naturalHeight;
+ seq.on=true;seq.cv.hidden=false;hs.forEach(h=>h.style.display='none');
+ if((m.variants||[]).includes('navy'))$('vsw').hidden=false;
+ if(reduce){await k.load(24);seq.p=24/(m.frames-1);drawSeq(seq.p);return}
+ heroTick();await k.all(0);
+}catch(e){}})();
+$('vsw').addEventListener('click',async e=>{
+ const b=e.target.closest('button[data-v]');if(!b||b.dataset.v===seq.v)return;
+ const v=b.dataset.v,s=seqSet(v),cur=Math.round(seq.p*(seq.n-1));
+ [...$('vsw').children].forEach(x=>x.setAttribute('aria-pressed',x===b));
+ await s.load(cur);seq.v=v;$('kickV').textContent='Contoh produk · Mailer box '+(v==='navy'?'navy foil':'kraft');seq.last=-1;seq.cv.setAttribute('aria-label',SEQV[v].lbl);drawSeq(seq.p);
+ if(!reduce)s.all(cur);
+});
+function drawSeq(p){
+ seq.p=p;const imgs=seq.sets[seq.v].imgs;
+ const want=Math.round(p*(seq.n-1));let i=want,j=want;
+ while(i>=0&&!imgs[i])i--;while(j<seq.n&&!imgs[j])j++;
+ if(i<0)i=j<seq.n?j:0;else if(j<seq.n&&j-want<want-i)i=j;
+ if(!imgs[i]||i===seq.last)return;seq.last=i;
+ const c=seq.cv.getContext('2d');c.clearRect(0,0,seq.cv.width,seq.cv.height);c.drawImage(imgs[i],0,0);
+ const f=want+1;heroStage(f<seq.seg[1]?0:f<seq.seg[2]?1:2,p);
+}
+function heroTick(){
+ if(!$('v-beranda').classList.contains('on'))return;
+ if(reduce){return}
+ const r=hero.getBoundingClientRect(),span=hero.offsetHeight-innerHeight;
+ const p=Math.min(1,Math.max(0,-r.top/span));
+ if(seq.on){drawSeq(p);return}
+ const seg=p<.36?0:p<.7?1:2;
+ const rot=-10+p*26, sc=0.9+Math.sin(p*Math.PI)*0.12, y=Math.sin(p*Math.PI*2)*-12;
+ const op=[1-sm(.26,.42,p), sm(.26,.42,p)*(1-sm(.6,.76,p)), sm(.6,.76,p)];
+ hs.forEach((h,i)=>{h.style.opacity=op[i];h.style.transform=`translateY(${y}px) rotate(${i===2?rot*.3:rot}deg) scale(${i===2?sc*.96:sc})`});
+ heroStage(seg,p);
+}
+/* spek di samping box mengikuti tahap animasi dan warna box */
+const SPEC=[
+ [['Model','Mailer box FEFCO 0427'],['Ukuran dalam','250 × 180 × 80 mm'],['Bahan','Corrugated, tebal 3 mm']],
+ [['Cetak luar',v=>v==='navy'?'Navy penuh, logo foil perak':'Logo 1 warna navy'],['Cetak dalam','Pola penuh 1 warna'],['Tutup','Tuck-in, tanpa lem']],
+ [['Pola','1 lembar, 16 panel'],['Lembar datar','577 × 631 mm'],['Produksi','Pisau pond, lipat manual']]];
+const DIM=[['250 × 180 × 80 mm','Ukuran dalam'],['Tutup tuck-in','Dibuka'],['577 × 631 mm','Lembar datar']];
+let hsKey='';
+function heroStage(k,p){
+ $('steps').style.setProperty('--p',p.toFixed(3));
+ const key=k+(seq.v||'kraft');if(key===hsKey)return;hsKey=key;
+ stepEls.forEach((e,i)=>e.classList.toggle('on',i===k));
+ $('hcN').textContent='0'+(k+1);$('dimL').textContent=DIM[k][0];$('dimR').textContent=DIM[k][1];
+ $('spec').innerHTML=SPEC[k].map(([t,d])=>`<div><dt>${t}</dt><dd>${typeof d==='function'?d(seq.v):d}</dd></div>`).join('');
+}
+heroStage(0,0);
+function sm(a,b,x){x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)}
+let raf=0;addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;heroTick()})},{passive:true});
+
+/* ---------- muncul saat discroll (dimatikan bila pengguna memilih kurangi gerak) ---------- */
+function revealAll(){
+ if(reduce)return;
+ const sel='.band .kicker,.band h2,.band .split>p,.band .split>div>p.lede,.full .wrap>*,#strip,.sbar,.mach section,.fin figure,.inds a,.proc li,.paym,.cta form,.grid .pc';
+ document.querySelectorAll(sel).forEach(el=>{if(el.classList.contains('rv'))return;const sib=[...el.parentElement.children].indexOf(el);el.style.transitionDelay=Math.min(sib,5)*70+'ms';el.classList.add('rv')});
+ rvCheck();
+}
+/* dicek saat scroll, bukan IntersectionObserver, supaya konten tidak pernah tertahan tersembunyi */
+function rvCheck(){document.querySelectorAll('.rv:not(.in)').forEach(el=>{const r=el.getBoundingClientRect();if(r.width&&r.top<innerHeight*.94&&r.bottom>0)el.classList.add('in')})}
+let rvT=0;addEventListener('scroll',()=>{clearTimeout(rvT);rvT=setTimeout(rvCheck,40)},{passive:true});
+addEventListener('resize',rvCheck);addEventListener('hashchange',()=>setTimeout(rvCheck,60));
+revealAll();
+
+/* ---------- katalog ---------- */
+let cat='Semua';
+function drawGrid(){
+ $('cats').innerHTML=CATS.map(c=>`<button class="chip" type="button" aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join('');
+ const q=$('kq').value.trim().toLowerCase(),ind=$('kind').value;
+ const list=P.filter(p=>(cat==='Semua'||p.c===cat)&&(!q||(p.n+' '+p.c+' '+p.t+' '+MODELS[p.m].n).toLowerCase().includes(q))&&(!ind||IND_OF(p.s).includes(ind)));
+ const all=cat==='Semua'&&!ind&&(!q||'custom kemasan'.includes(q)||'custom'.startsWith(q))?[CUSTOM,...list]:list;
+ $('grid').innerHTML=all.length?all.map((p,i)=>pcard(p,i,true)).join(''):`<p class="empty">Tidak ada produk yang cocok. Coba kata lain, atau <a href="#penawaran">minta penawaran</a> untuk bentuk khusus.</p>`;
+ $('knote').innerHTML=`<span>${list.length} produk${q?` untuk “${esc(q)}”`:''}</span>${cat!=='Semua'?`<a href="#k-${slug(cat)}">Tentang kategori ${esc(cat)} →</a>`:''}`;
+ revealAll();
+}
+$('kq').addEventListener('input',drawGrid);$('kind').addEventListener('change',drawGrid);
+$('cats').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b){cat=b.dataset.c;drawGrid()}});
+
+/* ---------- produk / configurator ---------- */
+let prod=null,st=null,view=0;
+const qMin=()=>prod.moq,QMAX=20000;
+const toR=q=>Math.round(Math.log(q/qMin())/Math.log(QMAX/qMin())*1000);
+const fromR=r=>{let q=qMin()*Math.pow(QMAX/qMin(),r/1000);const st=q<1000?50:q<5000?100:500;return Math.max(qMin(),Math.round(q/st)*st)};
+function openProduct(s){
+ prod=s==='custom'?CUSTOM:P.find(p=>p.s===s);if(!prod){location.hash='katalog';return}
+ st={m:prod.m,d:[...prod.d],mat:prod.mat,w:prod.w,f:[...(prod.fin||[])],q:Math.max(prod.moq,500)};view=0;
+ $('crumb').textContent=prod.n;$('pName').textContent=prod.n;$('pCat').textContent=prod.c;$('pDesc').textContent=prod.t;
+ $('optModel').style.display=prod.custom?'':'none';
+ $('qMsg').textContent='';
+ drawOpts();sync();
+}
+function drawOpts(){
+ const M=MODELS[st.m];
+ $('models').innerHTML=Object.entries(MODELS).map(([k,v])=>`<button class="chip" type="button" data-m="${k}" aria-pressed="${k===st.m}">${v.n}</button>`).join('');
+ $('mats').innerHTML=MAT[M.fam].map((m,i)=>`<button class="chip" type="button" data-mat="${i}" aria-pressed="${i===st.mat}">${m[0]}</button>`).join('');
+ $('prints').innerHTML=PRINT.map((p,i)=>`<button class="chip" type="button" data-w="${i}" aria-pressed="${i===st.w}">${p[0]}</button>`).join('');
+ $('fins').innerHTML=FIN.map((f,i)=>`<label><input type="checkbox" id="fin${i}" data-f="${i}" ${st.f.includes(i)?'checked':''}>${f[0]}<small>${f[4]?'+'+f[4]+' hr':''}</small></label>`).join('');
+ [$('dP').value,$('dL').value,$('dT').value]=st.d;
+ $('moqTx').textContent='(minimum '+nf(qMin())+' pcs)';
+ $('qR').value=toR(st.q);$('qN').value=st.q;$('qN').min=qMin();
+ const ims=prod.custom?{mailer:['mailer-kraft-closed','mailer-kraft-open'],rsc:['master-box-rsc'],rigid:['rigid-navy-lid','rigid-white-ribbon'],tuck:['carton-white-tuck'],food:['food-box-window','martabak-box'],bag:['paper-bag-kraft','paper-bag-navy'],pouch:['pouch-kraft'],sleeve:['sleeve-hangtag'],insert:['insert-divider']}[st.m]:prod.im;
+ prod._ims=ims;if(view>=ims.length)view=0;
+ $('thumbs').innerHTML=ims.map((n,i)=>`<button type="button" data-v="${i}" aria-pressed="${i===view}" aria-label="Tampilan ${i+1}"><img src="${img(n,'-600')}" alt=""></button>`).join('');
+ $('pImg').src=img(ims[view]);$('pImg').alt=prod.n;
+}
+function sync(){
+ const r=calc(st);
+ $('qUnit').textContent=rp(r.unit);
+ $('qTot').textContent=`Total ${rp(r.total)} untuk ${nf(st.q)} pcs`;
+ $('qLead').textContent=r.lead+' hari';$('qKg').textContent=nf(Math.max(1,r.kg))+' kg';$('qDisc').textContent=r.disc?r.disc*100+'%':'–';
+ const tiers=TIERS.filter(t=>t>=qMin());const us=tiers.map(t=>calc({...st,q:t}).unit),mx=Math.max(...us);
+ $('qBars').innerHTML=tiers.map((t,i)=>`<div class="${st.q>=t&&(i===tiers.length-1||st.q<tiers[i+1])?'on':''}"><span>${nf(t)}</span><i style="width:${(us[i]/mx*100).toFixed(1)}%"></i><span style="text-align:right">${rp(us[i])}</span></div>`).join('');
+ $('qBr').innerHTML=r.lines.map(([n,v])=>`<tr><td>${esc(n)}</td><td>${rp(v)}</td></tr>`).join('')+`<tr><td><b>Total</b></td><td><b>${rp(r.total)}</b></td></tr>`;
+}
+$('v-produk').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.m){st.m=b.dataset.m;st.mat=0;st.d=[...{mailer:[25,18,8],rsc:[40,30,30],rigid:[20,20,9],tuck:[6,6,16],food:[20,20,6],bag:[25,12,30],pouch:[14,8,22],sleeve:[22,16,8],insert:[30,20,8]}[st.m]];view=0;drawOpts();sync()}
+ else if(b.dataset.mat){st.mat=+b.dataset.mat;drawOpts();sync()}
+ else if(b.dataset.w){st.w=+b.dataset.w;drawOpts();sync()}
+ else if(b.dataset.v){view=+b.dataset.v;drawOpts()}
+});
+$('fins').addEventListener('change',e=>{const i=+e.target.dataset.f;st.f=e.target.checked?[...st.f,i].sort():st.f.filter(x=>x!==i);sync()});
+['dP','dL','dT'].forEach((id,i)=>$(id).addEventListener('input',e=>{const v=parseFloat(e.target.value);if(v>0){st.d[i]=v;sync()}}));
+$('qR').addEventListener('input',e=>{st.q=fromR(+e.target.value);$('qN').value=st.q;sync()});
+$('qN').addEventListener('change',e=>{let v=Math.round(+e.target.value||0);if(v<qMin())v=qMin();if(v>QMAX){$('qMsg').textContent='Di atas 20.000 pcs, minta penawaran khusus agar harga dan jadwal disesuaikan.';v=QMAX}else $('qMsg').textContent='';st.q=v;e.target.value=v;$('qR').value=toR(v);sync()});
+$('addCart').onclick=()=>{cart.push({s:prod.s,im:prod._ims[view],st:JSON.parse(JSON.stringify(st)),file:$('fileUp').files[0]?.name||''});save();$('qMsg').innerHTML=`Masuk keranjang. <a href="#keranjang" style="color:#fff;font-weight:600">Lihat keranjang (${cart.length})</a>`};
+
+/* ---------- keranjang ---------- */
+function drawCart(){
+ if(!cart.length){$('cartList').innerHTML=`<div class="sec" style="text-align:center;padding:48px 20px"><img src="${img('mailer-kraft-open','-600')}" alt="" style="width:180px;margin:0 auto 10px"><h3>Keranjang masih kosong</h3><p class="mute" style="margin:8px 0 18px">Pilih kemasan dari katalog atau hitung harga custom.</p><a class="btn buy" href="#katalog">Buka katalog</a></div>`;$('cartSum').innerHTML='';$('toCo').style.display='none';return}
+ $('toCo').style.display='';
+ $('cartList').innerHTML=cart.map((c,i)=>{const p=byS(c.s),r=calc(c.st);return `<div class="citem"><img src="${img(c.im||p.im[0],'-600')}" alt=""><div><b style="font:600 var(--fs-md) var(--disp)">${esc(p.n)}</b><p class="small mute">${esc(spec(c.st))}</p><p class="small">${nf(c.st.q)} pcs × ${rp(r.unit)}${c.file?' · file: '+esc(c.file):''}</p><button type="button" data-del="${i}">Hapus</button></div><b>${rp(r.total)}</b></div>`}).join('');
+ const t=totals();
+ $('cartSum').innerHTML=`<tr><td>Subtotal</td><td>${rp(t.sub)}</td></tr><tr><td>Berat kirim</td><td>${nf(Math.max(1,t.kg))} kg</td></tr><tr><td>Selesai produksi</td><td>±${t.lead} hari</td></tr><tr class="tot"><td>Total</td><td>${rp(t.sub)}</td></tr>`;
+}
+$('cartList').addEventListener('click',e=>{const b=e.target.closest('[data-del]');if(b){cart.splice(+b.dataset.del,1);save();drawCart()}});
+
+/* ---------- checkout ---------- */
+const AREA={'Jawa Barat':{'Kota Bandung':['Coblong','Sukajadi','Lengkong'],'Kab. Tasikmalaya':['Rajapolah','Singaparna'],'Kota Bekasi':['Bekasi Barat','Rawalumbu']},'DKI Jakarta':{'Jakarta Selatan':['Kebayoran Baru','Tebet'],'Jakarta Barat':['Grogol','Kebon Jeruk']},'Jawa Timur':{'Kota Surabaya':['Gubeng','Wonokromo']},'Sumatera Utara':{'Kota Medan':['Medan Baru','Medan Kota']}};
+const ZONE={'Jawa Barat':1,'DKI Jakarta':1.4,'Jawa Timur':2.1,'Sumatera Utara':4.2};
+const PAYS=[['Virtual account',[['va-bca','BCA'],['va-bni','BNI'],['va-bri','BRI'],['va-mandiri','Mandiri']]],['QRIS',[['qris','QRIS · semua e-wallet dan m-banking']]],['E-wallet',[['gopay','GoPay'],['shopeepay','ShopeePay']]],['Kartu kredit / debit',[['cc','Visa, Mastercard, JCB']]],['Paylater',[['akulaku','Akulaku'],['kredivo','Kredivo']]]];
+let mode='kirim',courier=0,pay='qris',voucher=0,coInit=false;
+const opts=(el,a)=>el.innerHTML=a.map(x=>`<option>${esc(x)}</option>`).join('');
+function couriers(){const t=totals(),z=ZONE[$('prov').value]||1,kg=Math.max(1,Math.ceil(t.kg));return[['JNE REG','2–3 hari',9000],['J&T EZ','2–3 hari',8500],['SiCepat REG','2–4 hari',8000],['JNE JTR (kargo, min 10 kg)','4–6 hari',4200]].map(([n,e,r])=>[n,e,Math.round((kg<10&&n.includes('JTR')?10:kg)*r*z/500)*500])}
+function drawCo(){
+ if(!cart.length){location.hash='keranjang';return}
+ $('addr').style.display=mode==='kirim'?'':'none';
+ const cs=couriers();
+ $('couriers').innerHTML=cs.map(([n,e,v],i)=>`<label><input type="radio" name="kurir" value="${i}" ${i===courier?'checked':''}>${esc(n)} <span class="small mute">${e}${i===3&&totals().kg>=30?' · disarankan untuk order berat':''}</span><small>${rp(v)}</small></label>`).join('');
+ $('pays').innerHTML=PAYS.map(([g,a])=>`<p class="pgroup">${g}</p><div class="radios">${a.map(([k,n])=>`<label><input type="radio" name="pay" value="${k}" ${k===pay?'checked':''}>${n}</label>`).join('')}</div>`).join('');
+ const t=totals(),ship=mode==='kirim'?cs[courier][2]:0,disc=t.sub*voucher,ppn=(t.sub-disc)*.11,tot=t.sub-disc+ppn+ship;
+ $('coItems').innerHTML=cart.map(c=>`${esc(byS(c.s).n)} × ${nf(c.st.q)}`).join('<br>');
+ $('coSum').innerHTML=`<tr><td>Subtotal</td><td>${rp(t.sub)}</td></tr>${disc?`<tr><td>Voucher BOXBARU</td><td>−${rp(disc)}</td></tr>`:''}<tr><td>PPN 11%</td><td>${rp(ppn)}</td></tr><tr><td>Ongkir ${mode==='kirim'?'('+nf(Math.max(1,t.kg))+' kg)':''}</td><td>${mode==='kirim'?rp(ship):'Gratis'}</td></tr><tr class="tot"><td>Total</td><td>${rp(tot)}</td></tr>`;
+ $('co').dataset.tot=tot;
+}
+function initCo(){if(!coInit){opts($('prov'),Object.keys(AREA));fillKota();coInit=true}courier=totals().kg>=30?3:0;drawCo()}
+function fillKota(){opts($('kota'),Object.keys(AREA[$('prov').value]));fillKec()}
+function fillKec(){opts($('kec'),AREA[$('prov').value][$('kota').value])}
+$('prov').addEventListener('change',()=>{fillKota();drawCo()});$('kota').addEventListener('change',fillKec);
+$('co').addEventListener('change',e=>{const n=e.target.name;if(n==='mode'){mode=e.target.value;drawCo()}if(n==='kurir'){courier=+e.target.value;drawCo()}if(n==='pay')pay=e.target.value});
+$('vApply').onclick=()=>{const ok=$('vcode').value.trim().toUpperCase()==='BOXBARU';voucher=ok?.05:0;$('vMsg').textContent=ok?'Voucher dipakai: potongan 5%.':'Kode tidak dikenal.';drawCo()};
+let order=null;
+$('co').addEventListener('submit',e=>{
+ e.preventDefault();
+ const need=['coNama','coEmail','coWa',...(mode==='kirim'?['coAlamat']:[])],bad=need.filter(id=>!$(id).value.trim()||($(id).type==='email'&&!$(id).checkValidity()));
+ if(bad.length){$('coErr').textContent='Lengkapi: '+bad.map(id=>$(id).closest('label').firstElementChild.textContent).join(', ')+'.';$(bad[0]).focus();return}
+ if(!$('coTerms').checked){$('coErr').textContent='Centang persetujuan syarat & ketentuan dulu.';$('coTerms').focus();return}
+ $('coErr').textContent='';
+ order={no:'BP-2026-0'+(1800+Math.floor(Math.random()*199)),tot:+$('co').dataset.tot,pay,email:$('coEmail').value,lead:totals().lead,items:cart.map(c=>byS(c.s).n+' × '+nf(c.st.q))};
+ const label=PAYS.flatMap(g=>g[1]).find(x=>x[0]===pay)[1];
+ let body;
+ if(pay.startsWith('va-'))body=`<p class="small mute">Virtual account ${label}</p><p class="va">8808 ${Math.floor(1000+Math.random()*8999)} 0187 3</p><p class="small mute">Bayar sebelum 24 jam.</p>`;
+ else if(pay==='qris')body=`<p class="small mute">Scan dengan aplikasi apa pun</p><svg viewBox="0 0 21 21" width="170" height="170" style="display:block;margin:10px auto;shape-rendering:crispEdges">${Array.from({length:441},(_,i)=>{const x=i%21,y=i/21|0,f=(x<7&&y<7)||(x>13&&y<7)||(x<7&&y>13);const on=f?((x%14<7&&y%14<7)&&!(x%14===1||x%14===5||y%14===1||y%14===5)||((x%14===0||x%14===6||y%14===0||y%14===6)&&(x%14<7)&&(y%14<7))):((x*7+y*13+x*y)%3===0);return on?`<rect x="${x}" y="${y}" width="1" height="1"/>`:''}).join('')}</svg>`;
+ else body=`<p class="small mute">${label}</p><p style="margin:10px 0">Di versi asli, halaman ${pay==='cc'?'3D Secure bank':'aplikasi '+label} terbuka di sini.</p>`;
+ $('snapBd').innerHTML=`<p class="small mute">${order.no}</p><p style="font:600 var(--fs-xl) var(--disp);margin:2px 0 14px">${rp(order.tot)}</p>${body}<div class="row" style="margin-top:18px"><button class="btn buy" type="button" id="sPaid" style="flex:1">Simulasikan bayar berhasil</button><button class="btn ghost" type="button" id="sLater" style="flex:1">Bayar nanti</button></div>`;
+ $('snap').classList.add('on');$('sPaid').focus();
+ $('sPaid').onclick=()=>finish(true);$('sLater').onclick=()=>finish(false);
+});
+const closeSnap=()=>$('snap').classList.remove('on');
+$('snapX').onclick=closeSnap;addEventListener('keydown',e=>{if(e.key==='Escape')closeSnap()});
+function finish(paid){closeSnap();order.paid=paid;if(paid){cart=[];save()}location.hash='selesai'}
+function drawDone(){
+ if(!order){location.hash='beranda';return}
+ const o=order;
+ $('doneBox').innerHTML=`<p class="pill" style="background:${o.paid?'#dcf3e6':'#fde7dc'};color:${o.paid?'var(--ok)':'var(--or2)'}">${o.paid?'Pembayaran diterima':'Menunggu pembayaran'}</p><h1 style="font-size:var(--fs-h1);margin-top:12px">${o.paid?'Terima kasih, pesanan masuk antrean produksi.':'Pesanan dibuat. Selesaikan pembayaran.'}</h1><p class="mute lede" style="margin:12px 0 24px">Nomor order <b>${o.no}</b>. Invoice dan link lacak dikirim ke ${esc(o.email)}.</p><div class="card"><p class="small mute">${o.items.map(esc).join(' · ')}</p><p style="font:600 var(--fs-lg) var(--disp);margin-top:6px">${rp(o.tot)}</p><ul class="tl">${tl(o.paid?1:0,o.lead)}</ul></div><div class="row" style="margin-top:20px"><a class="btn buy" href="#lacak">Lacak pesanan</a><a class="btn ghost" href="#katalog">Belanja lagi</a></div>`;
+}
+function tl(done,lead){const s=[['Pesanan dibuat','Hari ini'],['Pembayaran terkonfirmasi','Otomatis lewat Midtrans'],['Proof desain dikirim','1–2 hari'],['Produksi','Estimasi '+lead+' hari'],['Dikirim','Nomor resi via email & WhatsApp']];return s.map(([n,d],i)=>`<li class="${i<=done?'ok':i===done+1?'now':''}"><b>${n}</b><span class="small mute">${d}</span></li>`).join('')}
+$('tr').addEventListener('submit',e=>{e.preventDefault();$('trOut').innerHTML=`<div class="card" style="margin-top:16px"><p class="small mute">${esc($('trNo').value)} · contoh</p><p style="font:600 var(--fs-lg) var(--disp);margin-top:4px">Sedang produksi: finishing</p><ul class="tl">${tl(3,12).replace('class="now"','class="ok"')}</ul></div>`});
+$('rf').addEventListener('submit',e=>{e.preventDefault();$('rfOut').innerHTML=`<p style="margin-top:12px;color:var(--ok);font-weight:600">Tercatat sebagai lead LD-2026-0042. Di versi asli Anda diarahkan ke WhatsApp marketing.</p>`;$('rf').reset()});
+
+/* ---------- routing ---------- */
+document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(a){e.preventDefault();const id=a.dataset.go;jump=location.hash!=='#beranda'&&location.hash!=='';if(location.hash!=='#beranda')location.hash='beranda';setTimeout(()=>$(id)?.scrollIntoView({behavior:reduce?'auto':'smooth'}),60)}});
+let lastV='',jump=false;
+
+/* ---------- halaman P0: industri, kategori, mesin, layanan, penawaran, legal ---------- */
+const slug=s=>s.toLowerCase().replace(/&/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const KATD={
+ 'Corrugated':['Box karton gelombang untuk kirim dan simpan barang.','Mailer box untuk toko online, master box untuk gudang. E-flute tipis untuk cetak rapi, B-flute lebih kuat ditumpuk.'],
+ 'Rigid box':['Box kaku dari greyboard 2 mm untuk produk premium.','Dilapis art paper atau kertas fancy, bisa diberi foil, emboss, pita, dan sekat. Untuk hampers, parfum, dan hadiah korporat.'],
+ 'Folding carton':['Box lipat dari karton ivory atau duplex.','Dicetak offset full color dengan detail halus, cocok untuk kosmetik, obat, dan makanan ringan. Dikirim datar, hemat ruang gudang.'],
+ 'Makanan':['Box makanan berbahan food grade.','Tahan panas dan minyak untuk martabak, kue, nasi, dan pastry. Bisa diberi jendela mika.'],
+ 'Tas & pouch':['Paper bag dan standing pouch.','Paper bag kraft atau laminasi untuk toko dan butik. Pouch dengan zipper untuk kopi, teh, dan snack.'],
+ 'Pelengkap':['Sleeve, hang tag, sekat, dan insert.','Pelengkap yang membuat box polos terlihat bermerek dan menjaga produk tidak bergeser.']
+};
+const INDD={
+ kuliner:{lede:'Box yang tahan panas dan minyak, cepat dilipat di dapur, dan tetap rapi saat diantar ojek online.',p:['box-martabak','box-makanan','bag-kraft','sekat'],needs:[['Tahan panas dan minyak','Bahan food grade, aman bersentuhan langsung dengan makanan.'],['Cepat dirakit','Dikirim datar, dilipat tanpa lem dalam beberapa detik.'],['Logo terlihat saat diantar','Cetak 1 warna di tutup sudah cukup terbaca.']],spec:[['Bahan','Kraft food grade 300 gsm'],['Cetak','1 warna di tutup'],['Jumlah awal','500 pcs']]},
+ 'kopi-fb':{lede:'Pouch yang menjaga aroma, paper bag untuk take away, dan sleeve yang membuat produk tampil di rak.',p:['pouch-kraft','bag-kraft','sleeve','box-makanan'],needs:[['Aroma terjaga','Pouch dengan lapisan PET/PE dan zipper bisa ditutup ulang.'],['Tampil di rak','Kraft dengan cetak 1–2 warna terlihat natural dan rapi.'],['Take away','Paper bag tali pilin kuat untuk 2–4 cup.']],spec:[['Bahan','Kraft + PET/PE'],['Cetak','2 warna'],['Jumlah awal','500 pcs']]},
+ 'kosmetik-skincare':{lede:'Folding carton dengan detail cetak halus untuk info BPOM, dan rigid box untuk lini premium.',p:['carton-kosmetik','rigid-navy','sleeve','sekat'],needs:[['Teks kecil tetap tajam','Offset full color untuk komposisi, nomor BPOM, dan barcode.'],['Terlihat premium','Hot stamp, emboss, dan spot UV di logo.'],['Botol kaca aman','Sekat karton menahan botol agar tidak bergeser.']],spec:[['Bahan','Ivory 350 gsm'],['Cetak','Full color + laminasi doff'],['Jumlah awal','500 pcs']]},
+ 'toko-online':{lede:'Mailer box yang tahan banting kurir, enak direkam saat unboxing, dan ukurannya pas supaya ongkir hemat.',p:['mailer-kraft','mailer-navy','master-box','sekat'],needs:[['Tahan banting kurir','Corrugated E-flute dengan kunci tuck-in, tanpa lakban.'],['Unboxing yang direkam','Cetak di dalam tutup memberi kejutan kecil saat dibuka.'],['Ongkir lebih hemat','Ukuran pas produk menekan berat volumetrik.']],spec:[['Bahan','Kraft E-flute'],['Cetak','1 warna luar'],['Jumlah awal','100 pcs']]},
+ 'fashion-butik':{lede:'Paper bag yang dibawa pelanggan keluar toko, box hadiah, dan hang tag yang menyatu dengan merek.',p:['bag-navy','bag-kraft','rigid-hampers','sleeve'],needs:[['Dibawa keliling mal','Laminasi doff dan tali kur tahan sampai belanjaan berikutnya.'],['Hadiah dan hampers','Rigid box putih dengan pita untuk musim lebaran dan natal.'],['Hang tag seragam','Dicetak bersama paper bag supaya warnanya sama.']],spec:[['Bahan','Art paper 190 gsm + laminasi'],['Cetak','Full color'],['Jumlah awal','200 pcs']]}
+};
+const indSlug=n=>slug(n);
+const indCard=([n,ph,,d])=>`<a href="#i-${indSlug(n)}"><img src="${A}photo/web/${ph}.webp" alt="${esc(n)}" loading="lazy"><div><b>${esc(n)}</b><span class="small">${esc(d)}</span><em>Lihat kemasan <span aria-hidden="true">→</span></em></div></a>`;
+$('inds').innerHTML=INDS.map(indCard).join('');
+$('indsAll').innerHTML=INDS.map(indCard).join('');
+function openInd(s){
+ const I=INDS.find(x=>indSlug(x[0])===s),D=INDD[s];if(!I||!D){location.hash='industri';return}
+ const ps=D.p.map(k=>P.find(p=>p.s===k)).filter(Boolean);
+ document.title=I[0]+' · Kemasan · Brispack';
+ $('indBox').innerHTML=`<div class="wrap ihero"><div><p class="crumbs"><a href="#beranda">Beranda</a> / <a href="#industri">Industri</a> / ${esc(I[0])}</p><p class="kicker" data-n="—">Kemasan untuk</p><h1 style="font-size:var(--fs-h1)">${esc(I[0])}</h1><p class="mute lede" style="margin-top:16px">${esc(D.lede)}</p><div class="row" style="margin-top:24px"><a class="btn buy" href="#p-${ps[0].s}">Hitung harga ${esc(ps[0].n.toLowerCase())}</a><a class="btn ghost" href="#penawaran" data-rfq-ind="${esc(I[0])}">Minta penawaran</a></div></div><div class="photo"><img src="${A}photo/web/${I[1]}.webp" alt="Kemasan untuk ${esc(I[0])}"></div></div>
+ <section class="band white"><div class="wrap"><p class="kicker" data-n="01">Kebutuhan</p><h2 style="margin-bottom:28px">Yang biasanya dicari</h2><div class="needs">${D.needs.map(([b,t],i)=>`<div><i>0${i+1}</i><b>${esc(b)}</b><p>${esc(t)}</p></div>`).join('')}</div></div></section>
+ <section class="band"><div class="wrap"><div class="split" style="margin-bottom:28px"><div><p class="kicker" data-n="02">Produk</p><h2>Kemasan yang cocok</h2></div><dl class="rows">${D.spec.map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl></div><div class="grid g4">${ps.map((p,i)=>pcard(p,i,true)).join('')}</div></div></section>
+ <section class="band white"><div class="wrap"><p class="kicker" data-n="03">Bidang lain</p><div class="qlinks">${INDS.filter(x=>x!==I).map(x=>`<a href="#i-${indSlug(x[0])}"><b>${esc(x[0])}</b><span>${esc(x[3])}</span></a>`).join('')}</div></div></section>`;
+}
+function openKat(s){
+ const c=CATS.find(x=>x!=='Semua'&&slug(x)===s);if(!c){location.hash='katalog';return}
+ const ps=P.filter(p=>p.c===c),min=Math.min(...ps.map(fromPrice)),moq=Math.min(...ps.map(p=>p.moq)),D=KATD[c];
+ const mats=[...new Set(ps.flatMap(p=>MAT[MODELS[p.m].fam].map(m=>m[0])))];
+ document.title=c+' · Katalog · Brispack';
+ $('katBox').innerHTML=`<div class="wrap ph"><p class="crumbs"><a href="#beranda">Beranda</a> / <a href="#katalog">Katalog</a> / ${esc(c)}</p><p class="kicker" data-n="—">Kategori</p><h1>${esc(c)}</h1><p class="lede" style="margin-top:16px">${esc(D[0])}</p><p class="mute" style="margin-top:8px;max-width:64ch">${esc(D[1])}</p></div>
+ <div class="wrap"><div class="facts" style="margin-bottom:40px"><div><b>${ps.length}</b><span>produk</span></div><div><b>${nf(moq)} pcs</b><span>pesanan minimum mulai</span></div><div><b>${rp(min)}</b><span>per pcs mulai (contoh)</span></div><div><b>${mats.length}</b><span>pilihan bahan</span></div></div>
+ <div class="grid g4">${ps.map((p,i)=>pcard(p,i,true)).join('')}</div>
+ <div class="split" style="padding-block:56px 88px;align-items:start"><div><p class="kicker" data-n="01">Bahan</p><h2>Bahan yang tersedia</h2></div><dl class="rows">${mats.map(m=>`<div><dt>Bahan</dt><dd>${esc(m)}</dd></div>`).join('')}<div><dt>Ukuran lain</dt><dd>Atur sendiri di <a href="#p-custom">kalkulator</a> atau <a href="#penawaran">minta penawaran</a>.</dd></div></dl></div></div>`;
+ revealAll();
+}
+/* mesin */
+const MSPEC={'Offset SM52':['52 × 74 cm','8.000 lbr/jam'],'Flexo':['120 × 250 cm','3.000 lbr/jam'],'Digital A3+':['33 × 48 cm','40 lbr/menit'],'Laminating':['72 × 102 cm','2.000 lbr/jam'],'Spot UV':['52 × 74 cm','2.500 lbr/jam'],'Hot stamp / emboss':['40 × 55 cm','1.200 lbr/jam'],'Pond die cut':['75 × 105 cm','2.000 lbr/jam'],'Rotary slitter':['lebar 250 cm','80 m/menit'],'Eccentric slotter':['250 cm','1.500 lbr/jam'],'Paper folding':['50 × 70 cm','6.000 lbr/jam'],'Stitching':['tinggi 120 cm','600 box/jam'],'Tying':['—','300 bundel/jam']};
+{const G=[['Cetak',['Cetak']],['Finishing',['Finishing']],['Potong',['Potong']],['Lipat & rakit',['Lipat','Rakit','Kemas']]];let k=0;
+ $('mtable').tBodies[0].innerHTML=G.map(([g,ks])=>`<tr class="grp"><td colspan="5">${esc(g)}</td></tr>`+MACH.filter(m=>ks.includes(m[1])).map(([n,,d])=>`<tr><td>M-${String(++k).padStart(2,'0')}</td><td><b>${esc(n)}</b></td><td>${esc(d)}</td><td>${esc(MSPEC[n][0])}</td><td>${esc(MSPEC[n][1])}</td></tr>`).join('')).join('')}
+/* layanan */
+const SVCP=[['Offset SM52','Cetak lembaran full color dengan detail tajam sampai teks 5 pt.','Folding carton, sleeve, hang tag, rigid box','Full color · min. 500 pcs'],['Flexo','Cetak langsung di karton gelombang dengan tinta berbasis air.','Mailer box, master box','1–2 warna · min. 100 pcs'],['Digital A3+','Tanpa plat, cocok untuk sampel dan order kecil.','Sampel, order di bawah 200 pcs','Full color · mulai 1 pcs']];
+$('svcPrint').innerHTML=SVCP.map(([n,d,c,m],i)=>`<div><i>C-0${i+1}</i><b>${esc(n)}</b><p>${esc(d)}</p><small><strong>${esc(m)}</strong>${esc(c)}</small></div>`).join('');
+const SVCF={'Laminasi doff':['Lapisan tipis yang membuat warna lebih dalam dan tahan gores.','Paper bag, folding carton'],'Spot UV':['Kilap hanya di area logo atau pola, kontras dengan laminasi doff.','Rigid box, folding carton'],'Hot stamp':['Foil emas, perak, atau warna lain yang dipres panas.','Logo di tutup box, hang tag'],'Emboss':['Logo timbul tanpa tinta, terasa saat diraba.','Rigid box, kartu ucapan'],'Jendela mika':['Lubang berlapis mika supaya isi terlihat.','Box kue, box makanan']};
+$('svcFin').innerHTML=FIN.map(([n,,,tool,days],i)=>`<div><i>F-0${i+1}</i><b>${esc(n)}</b><p>${esc(SVCF[n][0])}</p><small><strong>${tool?'Alat '+rp(tool)+' sekali':'Tanpa biaya alat'} · +${days} hari</strong>${esc(SVCF[n][1])}</small></div>`).join('');
+/* daftar isi halaman legal: tombol, bukan link hash, supaya router tidak berpindah halaman */
+document.querySelectorAll('.legal').forEach(L=>{const toc=L.querySelector('.toc'),hs=[...L.querySelectorAll('article h2')];
+ toc.innerHTML=hs.map(h=>`<button type="button" data-t="${h.id}">${esc(h.textContent)}</button>`).join('');
+ toc.addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b)$(b.dataset.t).scrollIntoView({behavior:reduce?'auto':'smooth'})});
+ addEventListener('scroll',()=>{if(!L.offsetParent)return;let cur=hs[0];hs.forEach(h=>{if(h.getBoundingClientRect().top<140)cur=h});toc.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.t===cur.id))},{passive:true});});
+/* penawaran (RFQ) */
+let rfqPre=null;
+$('rqCat').innerHTML='<option value="">Belum tahu</option>'+CATS.filter(c=>c!=='Semua').map(c=>`<option>${esc(c)}</option>`).join('');
+function rqProds(){const c=$('rqCat').value;$('rqProd').innerHTML='<option value="">Custom / belum tahu</option>'+P.filter(p=>!c||p.c===c).map(p=>`<option value="${p.s}">${esc(p.n)}</option>`).join('')}
+$('rqCat').addEventListener('change',rqProds);rqProds();
+$('rqProd').addEventListener('change',()=>{const p=P.find(x=>x.s===$('rqProd').value);if(!p)return;[$('rqP').value,$('rqL').value,$('rqT').value]=p.d;$('rqMat').value=MAT[MODELS[p.m].fam][p.mat][0];$('rqW').value=p.w;if(!$('rqQty').value)$('rqQty').value=p.moq});
+$('rqMats').innerHTML=[...new Set(Object.values(MAT).flat().map(m=>m[0]))].map(m=>`<option value="${esc(m)}">`).join('');
+$('rqW').innerHTML=PRINT.map((p,i)=>`<option value="${i}">${p[0]}</option>`).join('');
+$('rqFin').innerHTML=FIN.map((f,i)=>`<label><input type="checkbox" data-f="${i}">${f[0]}</label>`).join('');
+$('rqDate').min=new Date(Date.now()+7*864e5).toISOString().slice(0,10);
+function initRq(){
+ if(!rfqPre)return;const r=rfqPre;rfqPre=null;
+ if(r.c){$('rqCat').value=r.c;rqProds()}
+ if(r.s){$('rqProd').value=r.s}
+ if(r.d)[$('rqP').value,$('rqL').value,$('rqT').value]=r.d;
+ if(r.mat)$('rqMat').value=r.mat;if(r.w!=null)$('rqW').value=r.w;if(r.q)$('rqQty').value=r.q;
+ $('rqFin').querySelectorAll('input').forEach(x=>x.checked=(r.f||[]).includes(+x.dataset.f));
+ if(r.note)$('rqNote').value=r.note;
+}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-rfq],[data-rfq-ind]');if(!a)return;
+ if(a.dataset.rfqInd){rfqPre={note:'Kemasan untuk usaha '+a.dataset.rfqInd+'. '}}
+ else if(prod&&st){rfqPre={c:prod.custom?'':prod.c,s:prod.custom?'':prod.s,d:st.d,mat:(MAT[MODELS[st.m].fam][st.mat]||[])[0],w:st.w,q:st.q,f:st.f,note:prod.custom?MODELS[st.m].n+'. ':''}}});
+$('rqFile').addEventListener('change',()=>{const f=$('rqFile').files[0];$('rqErr').textContent='';if(!f)return;
+ const ok=/\.(pdf|ai|cdr|jpe?g|png)$/i.test(f.name);if(!ok||f.size>20*1024*1024){$('rqErr').textContent=ok?'File lebih dari 20 MB. Kirim lewat WhatsApp atau Google Drive.':'Format file belum didukung. Pakai PDF, AI, CDR, JPG, atau PNG.';$('rqFile').value=''}});
+$('rq').addEventListener('submit',e=>{e.preventDefault();
+ if($('rqHp').value)return; /* honeypot */
+ const need=['rqNama','rqWa','rqEm','rqQty'],bad=need.filter(id=>!$(id).value.trim()||!$(id).checkValidity());
+ if(bad.length){$('rqErr').textContent='Lengkapi: '+bad.map(id=>$(id).closest('label').firstElementChild.textContent).join(', ')+'.';$(bad[0]).focus();return}
+ $('rqErr').textContent='';
+ const no='LD-2026-0'+(40+Math.floor(Math.random()*60)),p=P.find(x=>x.s===$('rqProd').value),fin=[...$('rqFin').querySelectorAll('input:checked')].map(x=>FIN[x.dataset.f][0]);
+ const dim=[$('rqP').value,$('rqL').value,$('rqT').value].filter(Boolean).join('×');
+ const msg=`Halo Brispack, saya ${$('rqNama').value.trim()}${$('rqPt').value.trim()?' dari '+$('rqPt').value.trim():''}.\nNomor lead: ${no}\nProduk: ${p?p.n:($('rqCat').value||'Custom')}${dim?'\nUkuran: '+dim+' cm':''}${$('rqMat').value?'\nBahan: '+$('rqMat').value:''}\nJumlah: ${nf($('rqQty').value)} pcs\nCetak: ${PRINT[$('rqW').value][0]}${fin.length?'\nFinishing: '+fin.join(', '):''}${$('rqDate').value?'\nDibutuhkan: '+new Date($('rqDate').value).toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'}):''}`;
+ $('rqSide').innerHTML=`<p class="pill" style="background:#dcf3e6;color:var(--ok)">Tercatat</p><h3 style="margin-top:12px;font-size:var(--fs-lg)">Nomor lead ${no}</h3><p class="small" style="color:#c9cde0;margin-top:8px">Konfirmasi dikirim ke ${esc($('rqEm').value)}. Lanjutkan ke WhatsApp supaya marketing bisa langsung membalas.</p><div class="waprev">${esc(msg)}</div><button type="button" class="btn buy" style="width:100%" id="rqWaBtn">Lanjut ke WhatsApp</button><p class="small" id="rqWaNote" style="color:#aab0c8;margin-top:10px"></p>`;
+ $('rqWaBtn').onclick=()=>{$('rqWaNote').textContent='Mockup: di versi asli tombol ini membuka WhatsApp marketing dengan pesan di atas.'};
+ $('rqSide').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
+});
+/* katalog: pencarian dan filter industri */
+const IND_OF=s=>Object.entries(INDD).filter(([,d])=>d.p.includes(s)).map(([k])=>k);
+$('kind').innerHTML+=INDS.map(i=>`<option value="${indSlug(i[0])}">${esc(i[0])}</option>`).join('');
+/* tombol WhatsApp melayang: disembunyikan selama hero 3D aktif supaya tidak menutup tombol warna box */
+function fabTick(){const on=$('v-beranda').classList.contains('on')&&scrollY<hero.offsetHeight-innerHeight*1.1;$('wafab').classList.toggle('away',on);if(on)$('wapop').classList.remove('on')}
+addEventListener('scroll',fabTick,{passive:true});addEventListener('hashchange',()=>setTimeout(fabTick,50));fabTick();
+$('wafab').addEventListener('click',e=>{e.preventDefault();const on=$('wapop').classList.toggle('on');$('wafab').setAttribute('aria-expanded',on)});
+document.addEventListener('click',e=>{if(!e.target.closest('#wafab,#wapop'))$('wapop').classList.remove('on')});
+$('wapop').addEventListener('click',e=>{const a=e.target.closest('a[data-wa]');if(!a)return;e.preventDefault();$('waNote').textContent='Mockup: di versi asli membuka chat dengan '+a.dataset.wa+'.'});
+
+function route(){
+ const h=location.hash.slice(1)||'beranda';
+ let v=h.startsWith('p-')?'produk':h.startsWith('i-')?'ind':h.startsWith('k-')?'kat':h;
+ document.title='Mockup toko online Brispack';
+ if(!$('v-'+v))v='beranda';
+ document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+v));
+ document.querySelectorAll('nav.main a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+h&&!a.dataset.go));
+ if(v==='katalog')drawGrid();
+ if(v==='produk')openProduct(h.slice(2));
+ if(v==='keranjang')drawCart();
+ if(v==='checkout')initCo();
+ if(v==='selesai')drawDone();
+ if(v==='ind')openInd(h.slice(2));
+ if(v==='kat')openKat(h.slice(2));
+ if(v==='penawaran')initRq();
+ if(v!==lastV&&!jump)scrollTo(0,0);lastV=v;jump=false;
+ heroTick();
+}
+addEventListener('hashchange',route);route();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#co input,#co textarea,#rf input,#rf textarea,#trNo,#trEm').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

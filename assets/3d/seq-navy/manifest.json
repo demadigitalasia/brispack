@@ -1,0 +1,28 @@
+{
+ "frames": 150,
+ "width": 1200,
+ "height": 1200,
+ "widthMobile": 720,
+ "heightMobile": 720,
+ "pattern": "seq-navy/box_{###}.webp",
+ "patternMobile": "seq-navy-m/box_{###}.webp",
+ "totalBytesDesktop": 4813192,
+ "totalBytesMobile": 2121398,
+ "qualityDesktop": 88,
+ "qualityMobile": 82,
+ "segments": {
+  "closed": [
+   1,
+   50
+  ],
+  "open": [
+   50,
+   100
+  ],
+  "flat": [
+   100,
+   150
+  ]
+ },
+ "stills": {}
+}

@@ -1,0 +1,618 @@
+[
+ {
+  "id": "box-stack",
+  "path": "assets/png/web/box-stack.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 108100,
+  "alt": "Tumpukan rigid box, carton, dan mailer"
+ },
+ {
+  "id": "box-stack-600",
+  "path": "assets/png/web/box-stack-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 30118,
+  "alt": "Tumpukan rigid box, carton, dan mailer"
+ },
+ {
+  "id": "carton-white-tuck",
+  "path": "assets/png/web/carton-white-tuck.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 46920,
+  "alt": "Folding carton putih tuck-end"
+ },
+ {
+  "id": "carton-white-tuck-600",
+  "path": "assets/png/web/carton-white-tuck-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 14814,
+  "alt": "Folding carton putih tuck-end"
+ },
+ {
+  "id": "flat-dieline-sheet",
+  "path": "assets/png/web/flat-dieline-sheet.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 147926,
+  "alt": "Pola dieline mailer box yang belum dilipat"
+ },
+ {
+  "id": "flat-dieline-sheet-600",
+  "path": "assets/png/web/flat-dieline-sheet-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 37734,
+  "alt": "Pola dieline mailer box yang belum dilipat"
+ },
+ {
+  "id": "food-box-window",
+  "path": "assets/png/web/food-box-window.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 120186,
+  "alt": "Box makanan kraft dengan jendela"
+ },
+ {
+  "id": "food-box-window-600",
+  "path": "assets/png/web/food-box-window-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 31334,
+  "alt": "Box makanan kraft dengan jendela"
+ },
+ {
+  "id": "insert-divider",
+  "path": "assets/png/web/insert-divider.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 120814,
+  "alt": "Sekat karton 6 ruang"
+ },
+ {
+  "id": "insert-divider-600",
+  "path": "assets/png/web/insert-divider-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 35322,
+  "alt": "Sekat karton 6 ruang"
+ },
+ {
+  "id": "mailer-kraft-closed",
+  "path": "assets/png/web/mailer-kraft-closed.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 119266,
+  "alt": "Mailer box kraft tertutup"
+ },
+ {
+  "id": "mailer-kraft-closed-600",
+  "path": "assets/png/web/mailer-kraft-closed-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 29786,
+  "alt": "Mailer box kraft tertutup"
+ },
+ {
+  "id": "mailer-kraft-open",
+  "path": "assets/png/web/mailer-kraft-open.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 136218,
+  "alt": "Mailer box kraft terbuka"
+ },
+ {
+  "id": "mailer-kraft-open-600",
+  "path": "assets/png/web/mailer-kraft-open-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 32824,
+  "alt": "Mailer box kraft terbuka"
+ },
+ {
+  "id": "mailer-navy-closed",
+  "path": "assets/png/web/mailer-navy-closed.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 68380,
+  "alt": "Mailer box navy tertutup"
+ },
+ {
+  "id": "mailer-navy-closed-600",
+  "path": "assets/png/web/mailer-navy-closed-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 21426,
+  "alt": "Mailer box navy tertutup"
+ },
+ {
+  "id": "martabak-box",
+  "path": "assets/png/web/martabak-box.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 120814,
+  "alt": "Box martabak kraft"
+ },
+ {
+  "id": "martabak-box-600",
+  "path": "assets/png/web/martabak-box-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 30206,
+  "alt": "Box martabak kraft"
+ },
+ {
+  "id": "master-box-rsc",
+  "path": "assets/png/web/master-box-rsc.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 133170,
+  "alt": "Master box karton RSC dengan lakban"
+ },
+ {
+  "id": "master-box-rsc-600",
+  "path": "assets/png/web/master-box-rsc-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 32770,
+  "alt": "Master box karton RSC dengan lakban"
+ },
+ {
+  "id": "paper-bag-kraft",
+  "path": "assets/png/web/paper-bag-kraft.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 124134,
+  "alt": "Paper bag kraft"
+ },
+ {
+  "id": "paper-bag-kraft-600",
+  "path": "assets/png/web/paper-bag-kraft-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 32828,
+  "alt": "Paper bag kraft"
+ },
+ {
+  "id": "paper-bag-navy",
+  "path": "assets/png/web/paper-bag-navy.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 69092,
+  "alt": "Paper bag navy dengan tali"
+ },
+ {
+  "id": "paper-bag-navy-600",
+  "path": "assets/png/web/paper-bag-navy-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 22892,
+  "alt": "Paper bag navy dengan tali"
+ },
+ {
+  "id": "pouch-kraft",
+  "path": "assets/png/web/pouch-kraft.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 127876,
+  "alt": "Standing pouch kraft dengan jendela"
+ },
+ {
+  "id": "pouch-kraft-600",
+  "path": "assets/png/web/pouch-kraft-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 30616,
+  "alt": "Standing pouch kraft dengan jendela"
+ },
+ {
+  "id": "rigid-navy-lid",
+  "path": "assets/png/web/rigid-navy-lid.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 66832,
+  "alt": "Rigid box navy dengan tutup terangkat"
+ },
+ {
+  "id": "rigid-navy-lid-600",
+  "path": "assets/png/web/rigid-navy-lid-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 22000,
+  "alt": "Rigid box navy dengan tutup terangkat"
+ },
+ {
+  "id": "rigid-white-ribbon",
+  "path": "assets/png/web/rigid-white-ribbon.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 94680,
+  "alt": "Rigid box putih dengan pita silver"
+ },
+ {
+  "id": "rigid-white-ribbon-600",
+  "path": "assets/png/web/rigid-white-ribbon-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 28328,
+  "alt": "Rigid box putih dengan pita silver"
+ },
+ {
+  "id": "sleeve-hangtag",
+  "path": "assets/png/web/sleeve-hangtag.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 128664,
+  "alt": "Box putih dengan sleeve kraft dan hang tag"
+ },
+ {
+  "id": "sleeve-hangtag-600",
+  "path": "assets/png/web/sleeve-hangtag-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 32688,
+  "alt": "Box putih dengan sleeve kraft dan hang tag"
+ },
+ {
+  "id": "cosmetic-carton-m-1080",
+  "path": "assets/photo/web/cosmetic-carton-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 80464,
+  "alt": "Folding carton putih dan botol serum"
+ },
+ {
+  "id": "cosmetic-carton-1600",
+  "path": "assets/photo/web/cosmetic-carton-1600.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 99322,
+  "alt": "Folding carton putih dan botol serum"
+ },
+ {
+  "id": "cosmetic-carton-1200",
+  "path": "assets/photo/web/cosmetic-carton-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 62898,
+  "alt": "Folding carton putih dan botol serum"
+ },
+ {
+  "id": "cta-bg-m-1080",
+  "path": "assets/photo/web/cta-bg-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 41614,
+  "alt": "Sudut box kraft di atas latar kertas navy"
+ },
+ {
+  "id": "cta-bg-1600",
+  "path": "assets/photo/web/cta-bg-1600.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 48238,
+  "alt": "Sudut box kraft di atas latar kertas navy"
+ },
+ {
+  "id": "cta-bg-1200",
+  "path": "assets/photo/web/cta-bg-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 24434,
+  "alt": "Sudut box kraft di atas latar kertas navy"
+ },
+ {
+  "id": "die-cut-abstract-m-1080",
+  "path": "assets/photo/web/die-cut-abstract-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 69320,
+  "alt": "Pisau pond memotong karton kraft"
+ },
+ {
+  "id": "die-cut-abstract-1600",
+  "path": "assets/photo/web/die-cut-abstract-1600.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 84840,
+  "alt": "Pisau pond memotong karton kraft"
+ },
+ {
+  "id": "die-cut-abstract-1200",
+  "path": "assets/photo/web/die-cut-abstract-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 52484,
+  "alt": "Pisau pond memotong karton kraft"
+ },
+ {
+  "id": "ecommerce-shipping-m-1080",
+  "path": "assets/photo/web/ecommerce-shipping-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 102738,
+  "alt": "Tumpukan mailer box siap kirim"
+ },
+ {
+  "id": "ecommerce-shipping-1600",
+  "path": "assets/photo/web/ecommerce-shipping-1600.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 101232,
+  "alt": "Tumpukan mailer box siap kirim"
+ },
+ {
+  "id": "ecommerce-shipping-1200",
+  "path": "assets/photo/web/ecommerce-shipping-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 60864,
+  "alt": "Tumpukan mailer box siap kirim"
+ },
+ {
+  "id": "fashion-bag-m-1080",
+  "path": "assets/photo/web/fashion-bag-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 107484,
+  "alt": "Paper bag navy dan pakaian terlipat"
+ },
+ {
+  "id": "fashion-bag-1600",
+  "path": "assets/photo/web/fashion-bag-1600.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 103826,
+  "alt": "Paper bag navy dan pakaian terlipat"
+ },
+ {
+  "id": "fashion-bag-1200",
+  "path": "assets/photo/web/fashion-bag-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 57368,
+  "alt": "Paper bag navy dan pakaian terlipat"
+ },
+ {
+  "id": "finishing-foil-m-1080",
+  "path": "assets/photo/web/finishing-foil-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 113296,
+  "alt": "Detail hot foil silver dan emboss pada karton navy"
+ },
+ {
+  "id": "finishing-foil-1600",
+  "path": "assets/photo/web/finishing-foil-1600.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 105520,
+  "alt": "Detail hot foil silver dan emboss pada karton navy"
+ },
+ {
+  "id": "finishing-foil-1200",
+  "path": "assets/photo/web/finishing-foil-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 64416,
+  "alt": "Detail hot foil silver dan emboss pada karton navy"
+ },
+ {
+  "id": "finishing-spotuv-m-1080",
+  "path": "assets/photo/web/finishing-spotuv-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 65928,
+  "alt": "Detail spot UV pada karton hitam"
+ },
+ {
+  "id": "finishing-spotuv-1600",
+  "path": "assets/photo/web/finishing-spotuv-1600.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 79500,
+  "alt": "Detail spot UV pada karton hitam"
+ },
+ {
+  "id": "finishing-spotuv-1200",
+  "path": "assets/photo/web/finishing-spotuv-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 45484,
+  "alt": "Detail spot UV pada karton hitam"
+ },
+ {
+  "id": "flatlay-materials-m-1080",
+  "path": "assets/photo/web/flatlay-materials-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 135152,
+  "alt": "Sampel bahan dan finishing kemasan"
+ },
+ {
+  "id": "flatlay-materials-1600",
+  "path": "assets/photo/web/flatlay-materials-1600.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 131066,
+  "alt": "Sampel bahan dan finishing kemasan"
+ },
+ {
+  "id": "flatlay-materials-1200",
+  "path": "assets/photo/web/flatlay-materials-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 69214,
+  "alt": "Sampel bahan dan finishing kemasan"
+ },
+ {
+  "id": "food-coffee-m-1080",
+  "path": "assets/photo/web/food-coffee-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 98672,
+  "alt": "Cup kopi dan paper bag kraft berisi pastry"
+ },
+ {
+  "id": "food-coffee-1600",
+  "path": "assets/photo/web/food-coffee-1600.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 98320,
+  "alt": "Cup kopi dan paper bag kraft berisi pastry"
+ },
+ {
+  "id": "food-coffee-1200",
+  "path": "assets/photo/web/food-coffee-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 62168,
+  "alt": "Cup kopi dan paper bag kraft berisi pastry"
+ },
+ {
+  "id": "food-martabak-m-1080",
+  "path": "assets/photo/web/food-martabak-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 118974,
+  "alt": "Martabak manis dalam box kraft"
+ },
+ {
+  "id": "food-martabak-1600",
+  "path": "assets/photo/web/food-martabak-1600.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 122190,
+  "alt": "Martabak manis dalam box kraft"
+ },
+ {
+  "id": "food-martabak-1200",
+  "path": "assets/photo/web/food-martabak-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 73998,
+  "alt": "Martabak manis dalam box kraft"
+ },
+ {
+  "id": "hero-dark-m-1080",
+  "path": "assets/photo/web/hero-dark-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 32568,
+  "alt": "Mailer box kraft di atas podium dengan latar navy gelap"
+ },
+ {
+  "id": "hero-dark-1600",
+  "path": "assets/photo/web/hero-dark-1600.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 32014,
+  "alt": "Mailer box kraft di atas podium dengan latar navy gelap"
+ },
+ {
+  "id": "hero-dark-1200",
+  "path": "assets/photo/web/hero-dark-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 15778,
+  "alt": "Mailer box kraft di atas podium dengan latar navy gelap"
+ },
+ {
+  "id": "hero-lineup-m-1080",
+  "path": "assets/photo/web/hero-lineup-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 21318,
+  "alt": "Deretan enam jenis kemasan custom"
+ },
+ {
+  "id": "hero-lineup-1600",
+  "path": "assets/photo/web/hero-lineup-1600.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 38176,
+  "alt": "Deretan enam jenis kemasan custom"
+ },
+ {
+  "id": "hero-lineup-1200",
+  "path": "assets/photo/web/hero-lineup-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 20622,
+  "alt": "Deretan enam jenis kemasan custom"
+ },
+ {
+  "id": "press-abstract-m-1080",
+  "path": "assets/photo/web/press-abstract-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 56502,
+  "alt": "Lembar cetak melewati rol mesin offset"
+ },
+ {
+  "id": "press-abstract-1600",
+  "path": "assets/photo/web/press-abstract-1600.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 73046,
+  "alt": "Lembar cetak melewati rol mesin offset"
+ },
+ {
+  "id": "press-abstract-1200",
+  "path": "assets/photo/web/press-abstract-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 47594,
+  "alt": "Lembar cetak melewati rol mesin offset"
+ },
+ {
+  "id": "unboxing-hands-m-1080",
+  "path": "assets/photo/web/unboxing-hands-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 83072,
+  "alt": "Tangan membuka rigid box navy berisi botol skincare"
+ },
+ {
+  "id": "unboxing-hands-1600",
+  "path": "assets/photo/web/unboxing-hands-1600.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 93478,
+  "alt": "Tangan membuka rigid box navy berisi botol skincare"
+ },
+ {
+  "id": "unboxing-hands-1200",
+  "path": "assets/photo/web/unboxing-hands-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 57116,
+  "alt": "Tangan membuka rigid box navy berisi botol skincare"
+ },
+ {
+  "id": "warehouse-abstract-m-1080",
+  "path": "assets/photo/web/warehouse-abstract-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 70726,
+  "alt": "Tumpukan karton di atas palet di gudang"
+ },
+ {
+  "id": "warehouse-abstract-1600",
+  "path": "assets/photo/web/warehouse-abstract-1600.webp",
+  "width": 1672,
+  "height": 941,
+  "bytes": 104764,
+  "alt": "Tumpukan karton di atas palet di gudang"
+ },
+ {
+  "id": "warehouse-abstract-1200",
+  "path": "assets/photo/web/warehouse-abstract-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 61994,
+  "alt": "Tumpukan karton di atas palet di gudang"
+ }
+]

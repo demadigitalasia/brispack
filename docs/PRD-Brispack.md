@@ -4,13 +4,14 @@
 
 ## Ringkasan produk
 
-Brispack membangun dua produk yang saling terhubung: website company profile + katalog untuk menghasilkan prospek (brispack.com), dan Monitoring Management System internal untuk mengelola order sampai pengiriman (app.brispack.com).
+Brispack membangun dua produk yang saling terhubung: website company profile + toko online (brispack.com) tempat pembeli bisa langsung mengatur produk (termasuk custom), menghitung harga dan ongkir, lalu membayar online lewat Midtrans; dan Monitoring Management System internal untuk mengelola order sampai pengiriman (app.brispack.com). Order dari toko online masuk otomatis ke sistem sebagai sales order.
 
 **Perusahaan.** PT Bris Pack Indonesia adalah produsen custom packaging, corrugated box, folding carton, dan percetakan offset di Jl. Raya Jamanis Rajapolah, Kab. Tasikmalaya, Jawa Barat. Pengalaman 5+ tahun, didukung 12 jenis mesin cetak dan finishing (flexo, offset SM52, die cut, laminating, spot UV, hot stamp, dll).
 
 **Masalah yang diselesaikan.**
 
-- Calon pembeli (brand lokal, UMKM F&B, korporat) butuh cara cepat melihat model box dan minta penawaran.
+- Calon pembeli (brand lokal, UMKM F&B, korporat) butuh cara cepat melihat model box, mengetahui harga, dan langsung memesan tanpa bolak-balik chat.
+- Belum ada cara membayar online; pembayaran dan konfirmasi transfer dilakukan manual.
 - Tim marketing menerima permintaan lewat WhatsApp tanpa pencatatan terpusat, sehingga prospek mudah hilang.
 - Produksi custom (ukuran, bahan, finishing berbeda tiap order) sulit dipantau tanpa sistem: status order, jadwal mesin, stok bahan, dan pengiriman tersebar.
 
@@ -18,11 +19,14 @@ Brispack membangun dua produk yang saling terhubung: website company profile + k
 
 ## Tujuan & metrik keberhasilan
 
-Tujuan utama: menaikkan jumlah penawaran yang masuk dan mempercepat order dari penawaran sampai pengiriman. Target angka di bawah adalah usulan awal; baseline perlu diukur dulu setelah analytics terpasang.
+Tujuan utama: menaikkan jumlah order (langsung dari toko online maupun lewat penawaran) dan mempercepat order sampai pengiriman. Target angka di bawah adalah usulan awal; baseline perlu diukur dulu setelah analytics terpasang.
 
 | Tujuan | Metrik | Target usulan (6 bulan setelah rilis) |
 | --- | --- | --- |
 | Lebih banyak prospek dari website | Jumlah permintaan penawaran (form + klik WhatsApp) per bulan | +50% dari baseline |
+| Penjualan online | Jumlah & nilai order terbayar lewat toko online per bulan | Ditetapkan setelah 1 bulan berjalan |
+| Checkout lancar | % keranjang yang berakhir terbayar (checkout conversion) | ≥ 30% |
+| Pembayaran otomatis | % order online yang statusnya terbayar tanpa konfirmasi manual | 100% |
 | Prospek tidak hilang | % permintaan yang tercatat di sistem (lead) | 100% |
 | Respons cepat | Median waktu balasan pertama ke prospek | < 2 jam kerja |
 | Konversi | % lead menjadi sales order | baseline + 10 poin |
@@ -31,7 +35,9 @@ Tujuan utama: menaikkan jumlah penawaran yang masuk dan mempercepat order dari p
 | Website ditemukan | Peringkat Google untuk "custom box Tasikmalaya", "corrugated box Jawa Barat" | Halaman 1 |
 | Performa | Lighthouse Performance & SEO (mobile) | ≥ 90 |
 
-**Di luar lingkup rilis pertama:** pembayaran online, e-commerce checkout dengan harga tetap, aplikasi mobile native.
+**Masuk lingkup rilis pertama (MVP 1):** toko online untuk semua produk termasuk custom, checkout tanpa akun (guest), ongkir otomatis via RajaOngkir, dan pembayaran online via Midtrans (VA, QRIS, e-wallet, kartu kredit, paylater).
+
+**Di luar lingkup rilis pertama:** aplikasi mobile native, marketplace (Tokopedia/Shopee), multi-gudang.
 
 ## Persona & pengguna
 
@@ -39,7 +45,7 @@ Ada dua kelompok pengguna: pembeli eksternal di website, dan staf internal di si
 
 | Persona | Produk | Kebutuhan utama | Hambatan saat ini |
 | --- | --- | --- | --- |
-| Pemilik UMKM F&B (martabak, snack, pastry) | Website | Lihat contoh box, harga kisaran, minimum order, minta penawaran cepat | Tidak ada info MOQ/harga, harus tanya via WA |
+| Pemilik UMKM F&B (martabak, snack, pastry) | Website | Lihat contoh box, harga pasti, minimum order, langsung beli & bayar via QRIS/VA tanpa daftar akun | Tidak ada info MOQ/harga, harus tanya via WA, transfer manual |
 | Brand owner (skincare, parfum, fashion) | Website | Box premium (rigid, finishing spot UV/hot stamp), contoh portofolio | Belum ada galeri portofolio/klien |
 | Procurement korporat / pabrik | Website | Box master corrugated volume besar, spesifikasi teknis (flute, gramatur), profil perusahaan resmi | Tidak ada halaman spesifikasi & dokumen legal |
 | Admin / Super Admin | Sistem | Kelola user, hak akses, data master | — |
@@ -55,7 +61,7 @@ Persona sistem di atas masih asumsi dari jenis usaha; perlu dicocokkan dengan mo
 
 ## Website publik brispack.com
 
-Website baru dipecah dari satu halaman menjadi multi-halaman agar setiap produk bisa ditemukan di Google, dan setiap permintaan penawaran tercatat di sistem sebelum diteruskan ke WhatsApp.
+Website baru dipecah dari satu halaman menjadi multi-halaman agar setiap produk bisa ditemukan di Google. Website juga menjadi toko online: setiap produk (standar maupun custom) bisa diatur spesifikasinya, dihitung harganya otomatis, dimasukkan ke keranjang, dan dibayar lewat Midtrans. Form penawaran (RFQ) tetap ada untuk kebutuhan yang tidak bisa dihitung otomatis (volume sangat besar, bentuk/bahan di luar pilihan), dan setiap RFQ tercatat di sistem sebelum diteruskan ke WhatsApp.
 
 ### Isi website saat ini (acuan konten)
 
@@ -78,9 +84,14 @@ Kategori katalog: Corrugated Box (5), Custom Box (7), Folding Carton (5), Layana
 | --- | --- | --- |
 | Beranda | `/` | Hero, keunggulan, kategori unggulan, mesin, logo klien, testimoni, CTA penawaran |
 | Tentang Kami | `/tentang` | Profil, sejarah, visi-misi, legalitas, foto pabrik, tim |
-| Katalog | `/produk` | Grid produk, filter kategori & industri, pencarian |
+| Katalog / Shop | `/produk` | Grid produk dengan harga mulai dari, filter kategori & industri, pencarian |
 | Kategori | `/produk/{kategori}` | Deskripsi kategori (SEO), daftar produk |
-| Detail produk | `/produk/{kategori}/{slug}` | Galeri foto, deskripsi, spesifikasi (bahan, flute, gramatur, ukuran, finishing), MOQ, estimasi waktu produksi, produk terkait, tombol penawaran |
+| Detail produk | `/produk/{kategori}/{slug}` | Galeri foto, deskripsi, spesifikasi, **konfigurator** (ukuran P×L×T, bahan, flute/gramatur, warna cetak, finishing, qty ≥ MOQ), harga total & harga satuan langsung terhitung, estimasi waktu produksi, unggah desain, tombol **Tambah ke Keranjang** dan **Minta Penawaran** |
+| Keranjang | `/keranjang` | Daftar item beserta spesifikasi, ubah qty, hapus, subtotal; tersimpan di browser |
+| Checkout | `/checkout` | Data pembeli (guest atau login), alamat kirim (provinsi → kota → kecamatan), pilih kurir & layanan dengan ongkir dari RajaOngkir, ringkasan + PPN, persetujuan syarat, tombol Bayar → Midtrans Snap |
+| Status pembayaran | `/checkout/selesai/{kode}` | Hasil pembayaran (berhasil, menunggu, gagal/kedaluwarsa), instruksi VA/QRIS bila masih menunggu |
+| Lacak pesanan | `/pesanan` | Cek status order dengan nomor order + email/no. WA (untuk guest), status produksi & nomor resi |
+| Akun pembeli (opsional) | `/akun` | Daftar/masuk, riwayat pesanan, alamat tersimpan, pesan ulang |
 | Layanan Cetak & Finishing | `/layanan` | Offset, digital, finishing premium dengan contoh hasil |
 | Mesin & Fasilitas | `/fasilitas` | 12 mesin dengan foto, fungsi, kapasitas |
 | Portofolio | `/portofolio` | Studi kasus per klien/industri, foto sebelum-sesudah |
@@ -90,6 +101,8 @@ Kategori katalog: Corrugated Box (5), Custom Box (7), Folding Carton (5), Layana
 | Minta Penawaran | `/penawaran` | Form RFQ lengkap (lihat di bawah) |
 | Kontak | `/kontak` | Alamat, Google Maps, jam operasional, WA, email |
 | Kebijakan Privasi | `/privasi` | Wajib karena mengumpulkan data pribadi (UU PDP) |
+| Syarat & Ketentuan | `/syarat-ketentuan` | Ketentuan pembelian, produksi custom, pengiriman; diperlukan untuk aktivasi akun Midtrans |
+| Kebijakan Pengembalian | `/pengembalian` | Aturan refund/retur (produk custom umumnya tidak bisa dikembalikan kecuali cacat produksi); diperlukan untuk aktivasi Midtrans |
 
 Semua halaman tersedia dalam ID (default) dan EN dengan URL terpisah (`/en/...`).
 
@@ -99,11 +112,19 @@ Semua halaman tersedia dalam ID (default) dan EN dengan URL terpisah (`/en/...`)
     1. Data disimpan sebagai **lead** di app.brispack.com melalui API, lalu pengguna diarahkan ke WhatsApp dengan pesan terisi otomatis berisi nomor lead.
     2. Email notifikasi ke marketing@brispack.com dan konfirmasi ke pembeli.
     3. Proteksi spam: honeypot + rate limit (tanpa CAPTCHA yang mengganggu).
-2. **Keranjang penawaran** — pengunjung bisa menambah beberapa produk lalu mengirim satu RFQ.
-3. **Katalog dikelola dari CMS** — admin menambah/mengubah produk, foto, kategori tanpa developer.
-4. **Kalkulator estimasi (fase 2)** — kisaran harga berdasarkan ukuran, bahan, jumlah.
+2. **Toko online (shop)**
+    1. **Konfigurator & harga otomatis** — semua produk, termasuk custom, punya pilihan spesifikasi; harga dihitung server dari aturan harga yang diatur admin (bahan × luas lembar, jumlah warna, finishing, biaya plat/pisau pond, potongan per jenjang qty). Harga di browser hanya tampilan; harga final selalu dihitung ulang di server saat checkout.
+    2. **Keranjang** — banyak produk dalam satu order; bisa juga dikirim sebagai satu RFQ bila pembeli ingin negosiasi.
+    3. **Checkout guest** — cukup nama, email, no. WA, alamat; akun opsional (bisa dibuat setelah bayar dengan satu klik).
+    4. **Ongkir otomatis (RajaOngkir)** — alamat sampai kecamatan; berat dihitung dari berat & dimensi item (berat volumetrik untuk box); pilihan kurir & layanan dengan tarif dan estimasi hari; opsi **ambil sendiri** di pabrik Tasikmalaya (ongkir Rp 0).
+    5. **Pembayaran Midtrans (Snap)** — VA (BCA, BNI, BRI, Mandiri, Permata, dll.), QRIS, e-wallet (GoPay, ShopeePay), kartu kredit (3DS), paylater (Akulaku, Kredivo), dan gerai retail bila diaktifkan. Batas waktu bayar 24 jam.
+    6. **Konfirmasi otomatis** — status order berubah lewat webhook Midtrans (bukan dari redirect browser); email & WhatsApp konfirmasi berisi invoice PDF.
+    7. **Order masuk ke sistem** — order terbayar otomatis menjadi Sales Order di app.brispack.com; untuk produk custom, alur lanjut ke proof desain sebelum produksi.
+    8. **Voucher/kode diskon** — persen atau nominal, batas pakai & masa berlaku.
+3. **Katalog & harga dikelola dari CMS** — admin menambah/mengubah produk, foto, kategori, pilihan spesifikasi, aturan harga, berat/dimensi, dan stok produk standar tanpa developer.
+4. **Kalkulator harga** — kini bagian dari konfigurator shop (lihat 2.1), bukan fitur terpisah.
 5. **SEO** — meta title/description per halaman, schema.org (Organization, LocalBusiness, Product, FAQ), sitemap.xml, robots.txt, hreflang ID/EN, Open Graph, URL ramah.
-6. **Analytics** — GA4 + event: klik WA, kirim RFQ, lihat produk, unduh katalog; Google Search Console; Meta Pixel opsional.
+6. **Analytics** — GA4 + event e-commerce (view_item, add_to_cart, begin_checkout, add_shipping_info, add_payment_info, purchase) dan event klik WA, kirim RFQ, unduh katalog; Google Search Console; Meta Pixel opsional.
 7. **Unduh katalog PDF** — opsional dengan meminta nama + WA (lead).
 8. **Tombol WhatsApp melayang** — rotasi antar 2 nomor marketing.
 9. **Lightbox galeri** — zoom gambar produk seperti sekarang.
@@ -113,6 +134,7 @@ Semua halaman tersedia dalam ID (default) dan EN dengan URL terpisah (`/en/...`)
 
 - Bug JS `renderClients` (elemen daftar klien tidak ada) — tambahkan section klien atau hapus skripnya.
 - Form tidak menyimpan data; hanya membuka WhatsApp.
+- Tidak ada harga dan cara membeli langsung; semua transaksi lewat chat dan transfer manual.
 - Tidak ada alamat lengkap dan peta (alamat lengkap hanya muncul di halaman login app).
 - Ikon emoji di blok kontak diganti ikon SVG.
 
@@ -164,7 +186,9 @@ Sistem sudah berjalan sebagai aplikasi Django bernama "Inventory Online". Untuk 
 | 16 | Keuangan | Invoice, pembayaran, piutang | Keuangan | Perlu dicek |
 | 17 | Laporan | Penjualan, produksi, stok, piutang; Excel/PDF | Owner, Keuangan | Export Excel ada di Designs |
 | 18 | CMS website | Produk, kategori, portofolio, artikel untuk brispack.com | Admin, Marketing | Baru |
-| 19 | Notifikasi | Lead baru, proof disetujui, order terlambat, stok kritis | Semua | Baru |
+| 19 | Notifikasi | Lead baru, order online terbayar, proof disetujui, order terlambat, stok kritis | Semua | Baru |
+| 20 | Order online & pembayaran | Daftar order dari shop, status bayar (Midtrans), refund, rekonsiliasi settlement, voucher | Marketing, Keuangan | Baru |
+| 21 | Aturan harga & ongkir | Matriks harga bahan, warna, finishing, biaya setup, jenjang qty; berat & dimensi produk; alamat asal pengiriman | Admin, Owner | Baru |
 
 Modul berstatus "perlu dicek" harus diaudit dengan akun Admin atau role terkait sebelum desain detail dimulai.
 
@@ -183,11 +207,30 @@ flowchart LR
 
 Penawaran yang ditolak kembali direvisi, dan hasil yang gagal QC kembali ke produksi; setiap langkah mengubah status order sehingga terlihat di dashboard.
 
+Alur pembelian langsung dari toko online:
+
+```mermaid
+flowchart LR
+    A[Pilih produk + atur spesifikasi] --> B[Harga dihitung server] --> C[Keranjang] --> D[Checkout guest: data + alamat]
+    D --> E[Ongkir RajaOngkir, pilih kurir] --> F[Bayar via Midtrans Snap] --> G{Webhook: settlement?}
+    G -- pending --> H[Menunggu bayar, maks. 24 jam] --> G
+    G -- expire/deny --> X[Order batal]
+    G -- ya --> I[Sales order otomatis + email/WA konfirmasi]
+    I --> J{Produk custom?}
+    J -- ya --> K[Proof desain disetujui pembeli] --> L[SPK dan produksi]
+    J -- tidak --> L
+    L --> M[QC] --> N[Kirim + nomor resi] --> O[Order selesai]
+```
+
+Pembayaran hanya dianggap sah dari notifikasi (webhook) Midtrans yang tanda tangannya terverifikasi; halaman redirect hanya menampilkan informasi.
+
 **Flow pendukung:**
 
 1. **Login** — buka `/accounts/` → isi username & password → Masuk → dashboard sesuai role; gagal 5 kali → akun dikunci 15 menit.
 2. **Operator** — scan QR di SPK → pilih tahap → Mulai → Selesai + input qty hasil & reject.
-3. **Admin CMS** — tambah produk → isi ID & EN, foto, spesifikasi → Publish → tampil di katalog website.
+3. **Admin CMS** — tambah produk → isi ID & EN, foto, spesifikasi, pilihan konfigurator, aturan harga, berat & dimensi → Publish → tampil dan bisa dibeli di toko online.
+4. **Lacak pesanan (guest)** — buka `/pesanan` → isi nomor order + email/no. WA → lihat status bayar, produksi, dan resi.
+5. **Refund** — Keuangan membuka order → Refund (penuh/sebagian) dengan alasan → diproses via Midtrans (kartu/e-wallet yang mendukung) atau transfer manual → status & audit log tercatat.
 
 ## Kebutuhan fungsional
 
@@ -205,12 +248,20 @@ Prioritas: **P0** wajib di rilis pertama, **P1** rilis kedua, **P2** nanti.
 | W-06 | Upload file desain di RFQ (PDF, AI, CDR, JPG, PNG; maks. 20 MB) | P0 |
 | W-07 | Konten bilingual ID/EN dengan URL terpisah & hreflang | P0 |
 | W-08 | Semua konten dikelola dari CMS | P0 |
-| W-09 | Keranjang penawaran multi-produk | P1 |
+| W-09 | Keranjang multi-produk; isi keranjang bisa dibayar atau dikirim sebagai satu RFQ | P0 |
 | W-10 | Portofolio, testimoni, logo klien | P1 |
 | W-11 | Blog & FAQ | P1 |
 | W-12 | Unduh katalog PDF dengan gate lead | P1 |
-| W-13 | Kalkulator estimasi harga | P2 |
-| W-14 | Portal pelanggan: lacak status order & setujui proof desain | P2 |
+| W-13 | Konfigurator produk (standar & custom) dengan harga dihitung otomatis di server dari aturan harga | P0 |
+| W-14 | Portal pelanggan: setujui proof desain online | P1 |
+| W-15 | Checkout tanpa akun (guest); akun pembeli opsional dengan riwayat order | P0 |
+| W-16 | Ongkir otomatis RajaOngkir sampai tingkat kecamatan, pilih kurir & layanan, opsi ambil sendiri | P0 |
+| W-17 | Pembayaran Midtrans Snap: VA, QRIS, e-wallet, kartu kredit, paylater | P0 |
+| W-18 | Status order diperbarui hanya dari webhook Midtrans yang terverifikasi signature-nya | P0 |
+| W-19 | Email konfirmasi order + invoice PDF setelah terbayar (WhatsApp otomatis menyusul via S-16) | P0 |
+| W-20 | Lacak pesanan untuk guest (nomor order + email/no. WA): status bayar, produksi, resi | P0 |
+| W-21 | Voucher / kode diskon | P1 |
+| W-22 | Halaman Syarat & Ketentuan dan Kebijakan Pengembalian | P0 |
 
 ### Sistem
 
@@ -236,6 +287,12 @@ Prioritas: **P0** wajib di rilis pertama, **P1** rilis kedua, **P2** nanti.
 | S-18 | Designs: pelanggan wajib diisi; format & versi file otomatis; unggah revisi menaikkan versi; pencarian pelanggan di dropdown | P0 |
 | S-19 | Designs: link proof untuk pelanggan (preview PDF/PNG), tombol Setujui / Minta Revisi, status berubah otomatis | P1 |
 | S-20 | Akses /admin/ Django dibatasi IP/VPN dan wajib 2FA | P0 |
+| S-21 | Order online terbayar otomatis menjadi Sales Order (status, item, spesifikasi, file desain, alamat, kurir) dan ditugaskan ke marketing | P0 |
+| S-22 | Modul order online: daftar & filter status bayar, detail transaksi Midtrans, kirim ulang link bayar, batalkan order belum bayar | P0 |
+| S-23 | Refund penuh/sebagian dengan alasan & persetujuan Keuangan/Owner | P0 |
+| S-24 | Aturan harga dapat diatur admin (bahan, warna, finishing, biaya setup, jenjang qty) dengan riwayat perubahan; harga di order terkunci saat checkout | P0 |
+| S-25 | Input nomor resi saat kirim; status pengiriman dilacak dari API RajaOngkir (bila paket mendukung) dan dikirim ke pembeli | P1 |
+| S-26 | Rekonsiliasi: laporan transaksi Midtrans vs order, termasuk biaya MDR | P1 |
 
 ## Kebutuhan non-fungsional
 
@@ -246,6 +303,10 @@ Prioritas: **P0** wajib di rilis pertama, **P1** rilis kedua, **P2** nanti.
 | Mobile | Website mobile-first; modul operator & gudang nyaman dipakai di HP Android 6 inci |
 | Keamanan | HTTPS wajib, password di-hash (bcrypt/argon2), CSRF, rate limit login, sesi timeout 8 jam, 2FA opsional untuk Admin/Owner |
 | Privasi | Kepatuhan UU PDP No. 27/2022: kebijakan privasi, persetujuan di form, data lead hanya untuk tim marketing |
+| Keamanan pembayaran | Data kartu tidak pernah melewati atau disimpan di server Brispack (Midtrans Snap menangani input kartu, 3DS wajib); Server Key hanya di environment server; webhook diverifikasi `signature_key` (SHA-512 dari order_id + status_code + gross_amount + Server Key) lalu dicek ulang ke API status Midtrans; pemrosesan webhook idempoten; nominal dari webhook dicocokkan dengan total order |
+| Integritas harga | Harga, ongkir, diskon, dan PPN dihitung ulang di server saat membuat transaksi; nilai dari browser tidak dipercaya |
+| Lingkungan | Sandbox Midtrans & akun uji RajaOngkir untuk development/staging; production terpisah |
+| Performa checkout | Konfigurator menampilkan harga < 500 ms; hasil ongkir RajaOngkir di-cache per asal-tujuan-berat-kurir (mis. 24 jam) untuk hemat kuota API |
 | Ketersediaan | Uptime 99,5%; backup database harian, simpan 30 hari, uji restore bulanan |
 | Aksesibilitas | Kontras WCAG AA, label form, navigasi keyboard |
 | Browser | Chrome, Safari, Edge, Firefox 2 versi terakhir; Chrome Android |
@@ -256,7 +317,7 @@ Prioritas: **P0** wajib di rilis pertama, **P1** rilis kedua, **P2** nanti.
 
 ## Model data & integrasi
 
-Website dan sistem memakai satu backend dan satu database, sehingga produk di katalog dan lead dari website langsung terbaca di sistem.
+Website dan sistem memakai satu backend dan satu database, sehingga produk di katalog, lead, dan order online dari website langsung terbaca di sistem.
 
 ### Entitas utama
 
@@ -265,13 +326,21 @@ Website dan sistem memakai satu backend dan satu database, sehingga produk di ka
 | User | username, nama, email, no. HP, role, status aktif | punya banyak Role |
 | Role / Permission | nama role, modul, aksi | — |
 | Customer | nama, perusahaan, NPWP, alamat, kontak, segmen industri | punya banyak Lead, Quotation, SalesOrder |
-| Product (katalog) | slug, nama ID/EN, kategori, deskripsi, spesifikasi, MOQ, foto, status publish | milik Category |
+| Product (katalog) | slug, nama ID/EN, kategori, deskripsi, spesifikasi, MOQ, foto, status publish, tipe (standar/custom), harga dasar, berat & dimensi per unit/ikat, stok (standar) | milik Category; punya banyak ProductOption |
+| ProductOption | grup (ukuran, bahan, warna, finishing), nilai, batas min/maks, pengaruh harga & berat | milik Product |
+| PriceRule | komponen (bahan per m², warna, finishing, setup plat/pisau), tarif, jenjang qty, berlaku mulai | dipakai menghitung harga |
+| Order (online) | nomor (mis. `ORD-2026-000123`), data pembeli (guest/akun), alamat kirim, subtotal, ongkir, diskon, PPN, total, status (menunggu bayar, dibayar, diproses, dikirim, selesai, batal, refund) | punya banyak OrderItem, Payment, Shipment; menghasilkan SalesOrder |
+| OrderItem | produk, spesifikasi terpilih (snapshot), qty, harga satuan terkunci, file desain | milik Order |
+| Payment | order, Midtrans order_id & transaction_id, metode, status, nominal, waktu bayar, payload webhook mentah | milik Order |
+| Refund | payment, nominal, alasan, disetujui oleh, status | milik Payment |
+| Shipment | kurir, layanan, ongkir, berat, nomor resi, status lacak | milik Order |
+| Voucher | kode, tipe (persen/nominal), nilai, minimal belanja, kuota, masa berlaku | dipakai Order |
 | Category | slug, nama ID/EN, urutan | punya banyak Product |
 | Material | jenis (kertas/karton/flute), gramatur, ukuran, satuan, harga beli, stok, stok minimum | dipakai WorkOrder |
 | Machine | nama, jenis proses, kapasitas/jam, status | dipakai WorkOrderStep |
 | Lead | nomor, sumber (web/WA/manual), produk, spesifikasi, qty, file, status, PIC | milik Customer |
 | Quotation | nomor, versi, item, subtotal, diskon, PPN, berlaku s.d., status | dari Lead |
-| SalesOrder | nomor, tanggal janji kirim, DP, status | dari Quotation |
+| SalesOrder | nomor, tanggal janji kirim, DP, status, sumber (penawaran/toko online) | dari Quotation atau Order online |
 | WorkOrder (SPK) | nomor, qty target, routing, QR | dari SalesOrder |
 | WorkOrderStep | tahap, mesin, operator, mulai/selesai, qty hasil, reject | milik WorkOrder |
 | StockMovement | material/barang jadi, masuk/keluar, qty, referensi | ke WorkOrder/PO/DO |
@@ -285,12 +354,14 @@ Website dan sistem memakai satu backend dan satu database, sehingga produk di ka
 
 | Integrasi | Kegunaan | Prioritas |
 | --- | --- | --- |
+| Midtrans (Snap + Notification/webhook + Status & Refund API) | Pembayaran online: VA, QRIS, e-wallet, kartu kredit, paylater | P0 |
+| RajaOngkir API | Daftar wilayah, hitung ongkir per kurir, (opsional) lacak resi | P0 |
 | WhatsApp (link `wa.me`) | Redirect RFQ ke marketing | P0 |
 | Email SMTP (domain brispack.com) | Notifikasi lead, lupa password, kirim penawaran/invoice | P0 |
 | Object storage (S3-compatible) | File desain, foto produk, bukti kirim | P0 |
 | Google Analytics 4 & Search Console | Pengukuran trafik dan konversi | P0 |
 | Google Maps embed | Lokasi pabrik di halaman kontak | P0 |
-| WhatsApp Business API | Notifikasi otomatis ke pelanggan | P2 |
+| WhatsApp Business API | Notifikasi otomatis ke pelanggan (konfirmasi order & pembayaran di P0 boleh via email dulu bila API belum siap) | P1 |
 | Software akuntansi (mis. Accurate/Jurnal) | Sinkron invoice & pembayaran | P2 |
 
 ### Usulan teknologi
@@ -299,15 +370,15 @@ Sistem saat ini terkonfirmasi memakai Django (form multi-file memakai formset Dj
 
 ## Roadmap, risiko & pertanyaan terbuka
 
-Rilis pertama fokus pada alur lead sampai produksi (diagram ada di versi dokumen hidup):
+Rilis pertama fokus pada penjualan online dan alur lead sampai produksi (diagram ada di versi dokumen hidup; belum diperbarui untuk toko online):
 
 | Fase | Isi |
 | --- | --- |
-| Fase 1 · MVP (P0) — prospek tercatat, order terpantau | Website multi-halaman + CMS; RFQ tersimpan jadi lead; login, user, role, audit log; lead, penawaran, SO; SPK + monitoring produksi; dashboard dasar |
-| Gerbang | UAT dan go-live |
-| Fase 2 · Operasional (P1) — stok, kirim, tagih | Inventori dan pembelian; pengiriman, surat jalan; invoice dan piutang; jadwal mesin (Gantt); laporan dan ekspor; portofolio, blog, FAQ |
+| Fase 1 · MVP (P0) — jual online, prospek tercatat, order terpantau | Website multi-halaman + CMS; **toko online: konfigurator & harga otomatis (standar + custom), keranjang, checkout guest, ongkir RajaOngkir, pembayaran Midtrans, lacak pesanan, S&K & kebijakan pengembalian**; RFQ tersimpan jadi lead; login, user, role, audit log; lead, penawaran, SO (termasuk SO otomatis dari order online); order online, refund, aturan harga; SPK + monitoring produksi; dashboard dasar |
+| Gerbang | Uji end-to-end di sandbox Midtrans, aktivasi akun Midtrans production, UAT, go-live |
+| Fase 2 · Operasional (P1) — stok, kirim, tagih | Inventori dan pembelian; pengiriman, surat jalan, lacak resi; invoice dan piutang; jadwal mesin (Gantt); laporan, ekspor, rekonsiliasi Midtrans; voucher; proof desain online; notifikasi WA; portofolio, blog, FAQ |
 | Gerbang | UAT fase 2 |
-| Fase 3 · Lanjutan (P2) — layanan mandiri pelanggan | Kalkulator estimasi harga; portal pelanggan, proof; notifikasi WA Business API; integrasi akuntansi |
+| Fase 3 · Lanjutan (P2) — integrasi | Integrasi akuntansi; marketplace (bila dibutuhkan) |
 
 Setiap fase baru dimulai setelah UAT fase sebelumnya lolos; durasi tiap fase ditetapkan setelah estimasi tim pengembang.
 
@@ -319,6 +390,12 @@ Setiap fase baru dimulai setelah UAT fase sebelumnya lolos; durasi tiap fase dit
 | Migrasi data lama (pelanggan, order) tidak bersih | Laporan salah | Template impor Excel + validasi + uji coba migrasi |
 | Operator enggan input data di HP | Monitoring produksi kosong | UI scan QR 2 klik, pelatihan, pilot di 1 mesin dulu |
 | Rumus harga penawaran kompleks (bahan, warna, finishing) | Penawaran salah harga | Workshop dengan marketing & owner; rumus bisa diatur admin |
+| Harga custom otomatis salah, padahal pembeli sudah bayar | Rugi atau harus refund | Rumus divalidasi terhadap ≥ 30 order historis sebelum go-live; batas ukuran/qty di konfigurator; di luar batas → wajib RFQ; harga terkunci per order |
+| Desain dari pembeli tidak layak cetak | Produksi tertunda, komplain | Proof wajib disetujui sebelum produksi; S&K menyebut revisi file; cek file oleh desainer |
+| Ongkir box besar (volumetrik) jauh di atas perkiraan | Ongkir mahal, checkout batal, atau selisih ditanggung Brispack | Data berat & dimensi kemasan kirim per produk akurat; opsi ambil sendiri; untuk order besar arahkan ke kargo/RFQ |
+| Aktivasi akun Midtrans production butuh waktu & dokumen | Go-live tertunda | Ajukan sejak awal proyek (legalitas PT, NPWP, rekening, website dengan S&K & kebijakan pengembalian) |
+| Webhook gagal atau dipalsukan | Order tak terbayar ikut diproses, atau terbayar tapi tertahan | Verifikasi signature + cek ulang ke API status, idempoten, job rekonsiliasi berkala untuk order pending |
+| Sengketa/chargeback kartu kredit & paylater | Dana ditarik kembali | 3DS wajib, bukti proof & pengiriman tersimpan, S&K jelas |
 | Spam di form RFQ | Lead palsu | Honeypot, rate limit, verifikasi nomor WA |
 | Foto produk berkualitas rendah | Website kurang meyakinkan | Sesi foto produk & pabrik sebelum go-live |
 
@@ -326,9 +403,16 @@ Setiap fase baru dimulai setelah UAT fase sebelumnya lolos; durasi tiap fase dit
 
 - [ ] Modul apa saja yang terlihat oleh akun Admin/Owner di app.brispack.com? Akun Marketing hanya melihat Designs File, jadi audit lengkap perlu akun Admin
 - [ ] Apakah sistem baru dibangun ulang atau melanjutkan kode yang ada (teknologi saat ini)?
-- [ ] Rumus perhitungan harga penawaran dan siapa yang menyetujui diskon?
+- [ ] **Rumus harga semua produk, termasuk custom** (bahan per m², warna, finishing, biaya setup, jenjang qty) — kini *blocker* MVP 1 karena harga custom dihitung otomatis dan langsung dibayar; siapa yang menyetujui diskon?
 - [ ] Berapa MOQ dan lead time standar per kategori produk?
-- [ ] Apakah harga boleh ditampilkan (kisaran) di website?
+- [x] Apakah harga boleh ditampilkan di website? → Ya, semua produk dijual dengan harga terhitung otomatis.
+- [ ] Bayar lunas di muka, atau DP untuk order custom/nilai besar? Apakah ada batas nilai order online maksimal (di atasnya wajib RFQ)?
+- [ ] Harga di website sudah termasuk PPN 11% atau belum? Apakah perlu faktur pajak untuk pembeli ber-NPWP?
+- [ ] Status akun Midtrans: sudah punya? Metode mana yang diaktifkan (bank VA, kartu kredit, Akulaku/Kredivo) dan biaya MDR ditanggung siapa?
+- [ ] Paket/akun API RajaOngkir yang dipakai (menentukan kurir yang tersedia, cek ongkir sampai kecamatan, dan lacak resi)? Kurir apa saja yang ditawarkan, dan alamat asal pengiriman?
+- [ ] Data berat & dimensi kemasan kirim per produk/qty (untuk ongkir volumetrik)?
+- [ ] Kebijakan refund/retur untuk produk custom dan bila order dibatalkan sebelum produksi?
+- [ ] Produk standar punya stok siap kirim, atau semua diproduksi setelah order (make-to-order)?
 - [ ] Struktur organisasi & jumlah user per role?
 - [ ] Daftar klien yang boleh ditampilkan logonya?
 - [ ] Apakah ada software akuntansi yang sudah dipakai?

@@ -1,0 +1,19 @@
+# Vercel hanya mengunggah file yang dipakai situs mockup.
+/*
+!/mockup
+!/vercel.json
+!/assets
+/assets/*
+!/assets/3d
+!/assets/photo
+!/assets/png
+!/assets/payment
+/assets/3d/*
+!/assets/3d/seq
+!/assets/3d/seq-m
+!/assets/3d/seq-navy
+!/assets/3d/seq-navy-m
+/assets/photo/*
+!/assets/photo/web
+/assets/png/*
+!/assets/png/web
