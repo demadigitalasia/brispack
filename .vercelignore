@@ -10,6 +10,7 @@
 !/assets/png
 !/assets/payment
 !/assets/og
+!/assets/swatch
 !/assets/logo
 /assets/logo/*
 !/assets/logo/apple-touch-icon-180.png
@@ -24,3 +25,5 @@
 !/assets/png/web
 /assets/og/*
 !/assets/og/og-1200x630.jpg
+/assets/swatch/*
+!/assets/swatch/web

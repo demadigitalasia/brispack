@@ -63,20 +63,50 @@ p{margin:0}
 
 /* note + header */
 .note{background:var(--ink);color:#d6d8de;font-size:var(--fs-sm);text-align:center;padding:7px 16px}
-header{position:sticky;top:0;z-index:40;background:rgba(14,16,51,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);color:#fff;border-bottom:1px solid var(--lined)}
-header .wrap{display:flex;align-items:center;gap:20px;min-height:68px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 var(--fs-md) var(--disp);letter-spacing:.02em}
+header{position:sticky;top:0;z-index:40;background:rgba(14,16,51,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);color:#fff;border-bottom:1px solid var(--lined);transition:background .25s,box-shadow .25s}
+header.scrolled{background:rgba(14,16,51,.94);box-shadow:0 8px 24px -12px rgba(0,0,0,.5)}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:68px;transition:min-height .25s}
+header.scrolled .wrap{min-height:60px}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:#fff;color:var(--ink);padding:10px 16px;border-radius:10px;font-weight:600;text-decoration:none;transition:top .15s}
+.skip:focus{top:10px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 var(--fs-md) var(--disp);letter-spacing:.02em;flex:none;border-radius:8px}
 .logo svg{height:30px;width:auto;flex:none;display:block}
-.logo small{font:500 var(--fs-xs) var(--text);color:var(--silver);letter-spacing:0;display:block;margin-top:-3px}
-nav.main{display:flex;gap:4px;margin-left:auto}
-nav.main a{padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:500;font-size:var(--fs-sm);color:#dfe2ee}
-nav.main a:hover,nav.main a[aria-current=page]{background:rgba(255,255,255,.1);color:#fff}
-.cartbtn{position:relative;display:inline-grid;place-items:center;width:46px;height:46px;border-radius:999px;background:rgba(255,255,255,.1);color:#fff;text-decoration:none}
-.cartbtn b{position:absolute;top:-2px;right:-2px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--or);font-size:var(--fs-xs);display:grid;place-items:center}
-@media(max-width:1099px){nav.main{display:none}.cartbtn{margin-left:0}header .buy{margin-left:auto}}
-@media(max-width:860px){header .buy{display:none}.cartbtn{margin-left:auto}}
-.mnav{display:none}
-@media(max-width:1099px){.mnav{display:flex;gap:6px;overflow-x:auto;padding:8px max(4vw,16px);background:var(--mid);border-bottom:1px solid var(--lined)}.mnav a{flex:none;color:#dfe2ee;text-decoration:none;font-size:var(--fs-sm);padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.08)}}
+header a:focus-visible,header button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+nav.main{display:flex;gap:2px;margin-left:auto}
+nav.main a{position:relative;padding:10px 13px;border-radius:10px;text-decoration:none;font-weight:500;font-size:var(--fs-sm);color:#cfd3e4;transition:color .15s,background .15s}
+nav.main a:hover{background:rgba(255,255,255,.08);color:#fff}
+nav.main a[aria-current=page]{color:#fff}
+nav.main a[aria-current=page]:after{content:"";position:absolute;left:13px;right:13px;bottom:2px;height:2px;border-radius:2px;background:var(--or)}
+.hact{display:flex;align-items:center;gap:8px;flex:none}
+.hlink{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 12px;border-radius:999px;color:#cfd3e4;text-decoration:none;font-weight:500;font-size:var(--fs-sm);white-space:nowrap}
+.hlink:hover{color:#fff;background:rgba(255,255,255,.08)}
+.hlink svg,.menubtn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+header .buy{min-height:44px;padding:0 20px;font-size:var(--fs-sm)}
+.cartbtn{position:relative;display:inline-grid;place-items:center;width:44px;height:44px;border-radius:999px;background:rgba(255,255,255,.1);color:#fff;text-decoration:none;transition:background .15s}
+.cartbtn:hover{background:rgba(255,255,255,.18)}
+.cartbtn b{position:absolute;top:-3px;right:-3px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--or);font-size:var(--fs-xs);display:grid;place-items:center;box-shadow:0 0 0 2px var(--mid)}
+.cartbtn b[hidden]{display:none}
+.cartbtn.bump{animation:bump .4s}
+@keyframes bump{40%{transform:scale(1.14)}}
+.menubtn{display:none;place-items:center;width:44px;height:44px;border-radius:999px;border:0;background:rgba(255,255,255,.1);color:#fff;cursor:pointer}
+.menubtn .x{display:none}.menubtn[aria-expanded=true] .x{display:block}.menubtn[aria-expanded=true] .bars{display:none}
+.mpanel{display:none}
+@media(max-width:1099px){
+ nav.main,.hlink{display:none}
+ .hact{margin-left:auto}
+ .menubtn{display:inline-grid}
+ .mpanel{display:block;position:absolute;left:0;right:0;top:100%;background:rgba(14,16,51,.98);border-bottom:1px solid var(--lined);box-shadow:0 24px 40px -16px rgba(0,0,0,.6);max-height:calc(100vh - 68px);max-height:calc(100dvh - 68px);overflow-y:auto;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility 0s .2s}
+ .mpanel.open{visibility:visible;opacity:1;transform:none;transition:opacity .2s,transform .2s}
+ .mpanel .wrap{display:grid;gap:4px;padding-block:12px 20px;min-height:0}
+ .mpanel a{display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:0 4px;border-bottom:1px solid rgba(255,255,255,.08);color:#e6e8f2;text-decoration:none;font:600 var(--fs-md) var(--disp)}
+ .mpanel a:after{content:"→";color:#8a90ac;font-weight:400}
+ .mpanel a[aria-current=page]{color:#fff}
+ .mpanel a[aria-current=page]:after{color:var(--or)}
+ .mpanel a.mbuy{margin-top:14px;justify-content:center;border:0;border-radius:999px;background:var(--or);color:#fff;font:600 var(--fs-base) var(--text)}
+ .mpanel a.mbuy:after{content:none}
+}
+@media(max-width:860px){header .buy{display:none}}
+@media(prefers-reduced-motion:reduce){.mpanel,header,header .wrap{transition:none}.cartbtn.bump{animation:none}}
 
 /* views */
 .view{display:none}.view.on{display:block}
@@ -297,6 +327,8 @@ footer a:hover{color:#fff}
 .pagehead{padding-block:clamp(40px,6vw,72px) 28px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:500 var(--fs-base) var(--text);cursor:pointer;color:var(--ink)}
+.chip{display:inline-flex;align-items:center;gap:8px}
+.chip .sw{width:24px;height:24px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 1px rgba(18,19,24,.18)}
 .chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
 .pill{display:inline-block;font-size:var(--fs-xs);font-weight:600;padding:3px 9px;border-radius:999px;background:var(--paper);color:var(--mute)}
 
@@ -310,8 +342,69 @@ footer a:hover{color:#fff}
 .thumbs button{width:76px;height:76px;border-radius:14px;border:2px solid transparent;background:#fff;padding:6px;cursor:pointer}
 .thumbs button[aria-pressed=true]{border-color:var(--navy)}
 .thumbs img{width:100%;height:100%;object-fit:contain}
-.opt{margin-top:22px}
-.opt>p{font-weight:600;margin-bottom:8px}
+.pform{counter-reset:ps;margin-top:6px}
+.opt{margin-top:0;padding-block:20px;border-top:1px solid var(--line)}
+.opt:first-child{border-top:0}
+.opt>p:first-child{font:600 var(--fs-base) var(--text);margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.opt>p:first-child:before{counter-increment:ps;content:counter(ps);display:grid;place-items:center;flex:none;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font:600 var(--fs-xs) var(--disp)}
+.pfacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.pfacts span{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:var(--fs-sm);font-weight:500}
+.pfacts span:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--or)}
+.pcrumb{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-top:22px}
+.pcrumb a{color:var(--mute)}
+.pstage .pnav{position:absolute;top:50%;translate:0 -50%;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;cursor:pointer;display:grid;place-items:center;backdrop-filter:blur(6px);transition:background .15s}
+.pstage .pnav:hover{background:rgba(255,255,255,.24)}
+.pstage .pnav svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pstage .pprev{left:14px}.pstage .pnext{right:14px}
+.pstage .pcount{position:absolute;left:16px;bottom:14px;z-index:2;font:500 var(--fs-xs) var(--text);letter-spacing:.06em;color:#d6d9ec;background:rgba(14,16,51,.6);padding:5px 10px;border-radius:999px}
+.pstage[data-n="1"] .pnav,.pstage[data-n="1"] .pcount{display:none}
+.thumbs{flex-wrap:wrap}
+.thumbs button{width:84px;height:84px;transition:border-color .15s,transform .15s}
+.thumbs button:hover{transform:translateY(-2px)}
+.pbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:16px;padding:14px 16px 14px 20px;border-radius:calc(var(--r) + 2px);background:var(--mid);color:#fff}
+.pbar small{display:block;font-size:var(--fs-xs);color:#aab0c8;letter-spacing:.04em}
+.pbar b{display:block;font:700 var(--fs-xl) var(--disp);letter-spacing:-.02em;line-height:1.1}
+.pbar span{font-size:var(--fs-sm);color:#c9cde0}
+.pbar .btn{min-height:48px;padding:0 20px;font-size:var(--fs-sm);white-space:nowrap}
+.qrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.qin{position:relative;flex:none;width:150px}
+.qin input{padding-right:46px;font-weight:600;font-variant-numeric:tabular-nums}
+.qin span{position:absolute;right:14px;top:50%;translate:0 -50%;font-size:var(--fs-sm);color:var(--mute);pointer-events:none}
+.qpre{display:flex;flex-wrap:wrap;gap:6px}
+.qpre button{min-height:40px;padding:0 13px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:500 var(--fs-sm) var(--text);cursor:pointer;color:var(--ink);font-variant-numeric:tabular-nums}
+.qpre button:hover{border-color:var(--navy)}
+.qpre button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+input[type=file]{padding:10px 12px;border-style:dashed;background:rgba(255,255,255,.6);color:var(--mute);font-size:var(--fs-sm);cursor:pointer}
+input[type=file]::file-selector-button{margin-right:12px;min-height:34px;padding:0 14px;border:0;border-radius:999px;background:var(--navy);color:#fff;font:600 var(--fs-sm) var(--text);cursor:pointer}
+.qnote{display:flex;gap:8px;align-items:flex-start;margin-top:14px;font-size:var(--fs-sm);color:#aab0c8;line-height:1.5}
+.qnote svg{width:16px;height:16px;flex:none;margin-top:2px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pmore{display:grid;gap:clamp(28px,5vw,64px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:980px){.pmore{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.pmore h2{font-size:var(--fs-xl);margin-bottom:18px}
+.pspec{margin:0;border-top:2px solid var(--ink)}
+.pspec div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.pspec dt{font:600 var(--fs-xs) var(--disp);letter-spacing:.12em;text-transform:uppercase;color:var(--steel);padding-top:3px}
+.pspec dd{margin:0;font-size:var(--fs-sm)}
+.psteps{list-style:none;margin:0 0 28px;padding:0;border-top:2px solid var(--ink);counter-reset:st}
+.psteps li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:4px 10px;padding:14px 0;border-bottom:1px solid var(--line)}
+.psteps li:before{counter-increment:st;content:counter(st,decimal-leading-zero);grid-row:span 2;font:600 var(--fs-xs) var(--disp);letter-spacing:.1em;color:var(--steel);padding-top:4px}
+.psteps b{font:600 var(--fs-md) var(--disp)}
+.psteps span{font-size:var(--fs-sm);color:var(--mute)}
+.pfaq details{border-bottom:1px solid var(--line)}
+.pfaq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:52px;font-weight:600}
+.pfaq summary::-webkit-details-marker{display:none}
+.pfaq summary:after{content:"+";font:400 22px var(--text);color:var(--steel);transition:transform .2s}
+.pfaq details[open] summary:after{transform:rotate(45deg)}
+.pfaq p{margin:0 0 16px;color:var(--mute);font-size:var(--fs-sm);max-width:60ch}
+@media(max-width:979px){
+ .pbar{position:fixed;left:0;right:0;bottom:0;z-index:50;margin:0;border-radius:18px 18px 0 0;padding:12px max(16px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));box-shadow:0 -12px 30px -10px rgba(0,0,0,.45);transition:transform .25s}
+ .pbar.off{transform:translateY(110%)}
+ body.pv .wafab{bottom:calc(86px + env(safe-area-inset-bottom))}
+ body.pv .wapop{bottom:calc(154px + env(safe-area-inset-bottom))}
+ .pwrap{padding-bottom:40px}
+}
+@media(min-width:560px) and (max-width:979px){.pstage{aspect-ratio:16/10}.pstage img{inset:6%;width:88%;height:88%}}
+@media(max-width:559px){.pspec div{grid-template-columns:96px minmax(0,1fr)}.thumbs button{width:68px;height:68px}.qin{width:100%}.pbar b{font-size:var(--fs-lg)}}
 .dims{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .dims label{font-size:var(--fs-sm);color:var(--mute)}
 .checks{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
@@ -596,21 +689,24 @@ details.br td:last-child{text-align:right}
 </head>
 <body>
 
-<header>
+<a class="skip" href="#beranda" id="skip">Lewati ke konten</a>
+<header id="hdr">
  <div class="wrap">
   <a class="logo" href="#beranda" aria-label="Brispack beranda">
    <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewBox="0 0 636 120"><path fill="#FFFFFF" fill-rule="evenodd" d="M0 32L48 60V120L0 92ZM12 52V64L36 78V66ZM12 76V88L36 102V90ZM4 26L52 0L100 26L52 52ZM28 26L52 40L76 26L52 12Z"/><path fill="#FFFFFF" fill-rule="evenodd" d="M56 60L104 32V76L72 95V111L56 120ZM72 66V80L92 68V54Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M128 90V29.9H167.6Q172.4 29.9 176.3 31.8Q180.1 33.7 182.3 37Q184.5 40.3 184.5 44.7Q184.5 48.4 183.2 51.2Q181.8 54 179.6 55.8Q177.3 57.6 174.5 58.5V58.9Q177.8 59.6 180.5 61.5Q183.1 63.4 184.6 66.4Q186.1 69.5 186.1 73.6Q186.1 79 183.6 82.7Q181.2 86.3 177 88.2Q172.9 90 167.8 90H128ZM141.9 78.9H164.6Q167.8 78.9 169.8 77.2Q171.9 75.4 171.9 71.7Q171.9 69.6 171 68Q170.1 66.4 168.4 65.5Q166.7 64.7 164.1 64.7H141.9V78.9ZM141.9 54.1H163.1Q165.4 54.1 167 53.2Q168.6 52.4 169.4 50.9Q170.3 49.4 170.3 47.5Q170.3 44.2 168.4 42.5Q166.5 40.8 163.6 40.8H141.9V54.1Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M199.5 90V29.9H238.7Q245.3 29.9 249.6 32.4Q253.9 34.9 256.1 39.1Q258.2 43.4 258.2 48.8Q258.2 54.5 255.5 59.1Q252.9 63.7 247.6 66.1L260 90H244.6L233.9 68.5H213.4V90H199.5ZM213.4 57.6H235.9Q239.7 57.6 241.9 55.3Q244 53 244 49.1Q244 46.5 243.1 44.7Q242.1 43 240.3 42Q238.5 41.1 235.9 41.1H213.4V57.6Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M271.4 90V29.9H285.3V90H271.4Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M329 91Q323 91 317.7 90.1Q312.4 89.1 308.4 86.9Q304.4 84.6 302.1 80.9Q299.8 77.2 299.8 71.8Q299.8 71.5 299.9 71.1Q299.9 70.7 299.9 70.4H313.6Q313.6 70.7 313.6 71.1Q313.5 71.6 313.5 72Q313.5 74.8 315.4 76.6Q317.2 78.4 320.6 79.2Q324 80.1 328.6 80.1Q331 80.1 333.2 79.9Q335.3 79.6 337.1 79.1Q338.9 78.6 340.2 77.9Q341.6 77.1 342.3 76Q343 75 343 73.6Q343 71.3 341.2 69.9Q339.5 68.5 336.5 67.6Q333.5 66.7 329.8 65.9Q326.1 65.2 322.1 64.3Q318.2 63.5 314.5 62.1Q310.7 60.8 307.8 58.8Q304.8 56.9 303 53.8Q301.3 50.7 301.3 46.3Q301.3 41.9 303.3 38.6Q305.3 35.3 309 33.2Q312.6 31 317.7 29.9Q322.7 28.9 328.7 28.9Q334.6 28.9 339.5 30Q344.4 31.1 347.9 33.3Q351.5 35.5 353.4 38.8Q355.3 42.1 355.3 46.5V47.7H341.8V46.8Q341.8 44.7 340.2 43.1Q338.7 41.5 335.8 40.6Q332.9 39.7 329.1 39.7Q324.5 39.7 321.5 40.4Q318.5 41.1 317 42.4Q315.5 43.7 315.5 45.4Q315.5 47.4 317.2 48.7Q319 50 321.9 50.9Q324.9 51.8 328.6 52.5Q332.4 53.2 336.3 54.1Q340.3 54.9 344 56.2Q347.7 57.5 350.7 59.5Q353.7 61.5 355.4 64.5Q357.2 67.4 357.2 71.7Q357.2 78.7 353.5 82.9Q349.9 87.2 343.5 89.1Q337.2 91 329 91Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M371.2 90V29.9H408Q414.2 29.9 418.5 32.4Q422.9 34.9 425.2 39.3Q427.5 43.7 427.5 49.6Q427.5 55.5 425.1 60Q422.8 64.5 418.3 67Q413.8 69.4 407.6 69.4H385.1V90H371.2ZM385.1 58.3H404.9Q409.1 58.3 411.4 56Q413.6 53.7 413.6 49.7Q413.6 46.9 412.6 45Q411.6 43.2 409.7 42.1Q407.8 41.1 404.9 41.1H385.1V58.3Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M427.5 90 453.2 29.9H469.7L495.5 90H480.5L475.8 78.6H446.4L441.8 90H427.5ZM450.8 67.6H471.3L465.6 53.2Q465.2 52.3 464.6 50.8Q464 49.3 463.4 47.6Q462.8 45.8 462.3 44.3Q461.7 42.7 461.4 41.8H460.8Q460.2 43.5 459.4 45.7Q458.6 47.9 457.9 50Q457.1 52 456.6 53.3L450.8 67.6Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M531.7 91Q521.1 91 513.8 87.7Q506.5 84.3 502.8 77.4Q499 70.4 499 60Q499 44.6 507.5 36.7Q516 28.9 531.7 28.9Q540.4 28.9 547.2 31.6Q554 34.4 557.8 39.8Q561.7 45.1 561.7 53H547.9Q547.9 48.8 545.9 46Q543.8 43.1 540.2 41.6Q536.5 40.1 531.6 40.1Q525.6 40.1 521.5 42.3Q517.4 44.4 515.4 48.6Q513.3 52.8 513.3 58.7V61.2Q513.3 67.2 515.4 71.3Q517.5 75.5 521.5 77.7Q525.6 79.9 531.6 79.9Q536.8 79.9 540.5 78.4Q544.3 77 546.3 74.1Q548.4 71.2 548.4 67.1H561.7Q561.7 74.9 557.9 80.2Q554.1 85.6 547.4 88.3Q540.6 91 531.7 91Z"/><path fill="#FFFFFF" fill-rule="nonzero" d="M574.8 90V29.9H588.7V58.8L618.1 29.9H635.6L610.5 54.5L636 90H619.1L600.7 63.6L588.7 73.8V90H574.8Z"/></svg>
   </a>
-  <nav class="main" aria-label="Utama">
-   <a href="#katalog">Katalog</a><a href="#industri">Industri</a><a href="#layanan">Layanan</a><a href="#fasilitas">Pabrik</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a>
-  </nav>
-  <a class="btn buy" href="#p-custom">Pesan sekarang</a>
-  <a class="cartbtn" href="#keranjang" aria-label="Keranjang"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><b id="cartN">0</b></a>
+  <nav class="main" aria-label="Utama"><a href="#katalog" data-nav="katalog">Katalog</a><a href="#industri" data-nav="industri">Industri</a><a href="#layanan" data-nav="layanan">Layanan</a><a href="#fasilitas" data-nav="fasilitas">Pabrik</a><a href="#tentang" data-nav="tentang">Tentang</a><a href="#kontak" data-nav="kontak">Kontak</a></nav>
+  <div class="hact">
+   <a class="hlink" href="#lacak"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Lacak pesanan</a>
+   <a class="btn buy" href="#p-custom">Hitung harga</a>
+   <a class="cartbtn" href="#keranjang" aria-label="Keranjang" id="cartBtn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><b id="cartN" hidden>0</b></a>
+   <button class="menubtn" type="button" id="menuBtn" aria-expanded="false" aria-controls="mpanel" aria-label="Menu"><svg class="bars" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
  </div>
+ <nav class="mpanel" id="mpanel" aria-label="Menu ponsel"><div class="wrap"><a href="#katalog" data-nav="katalog">Katalog</a><a href="#industri" data-nav="industri">Industri</a><a href="#layanan" data-nav="layanan">Layanan</a><a href="#fasilitas" data-nav="fasilitas">Pabrik</a><a href="#tentang" data-nav="tentang">Tentang</a><a href="#kontak" data-nav="kontak">Kontak</a><a href="#lacak" data-nav="lacak">Lacak pesanan</a><a class="mbuy" href="#p-custom">Hitung harga kemasan</a></div></nav>
 </header>
-<nav class="mnav" aria-label="Menu ponsel"><a href="#katalog">Katalog</a><a href="#p-custom">Hitung harga</a><a href="#industri">Industri</a><a href="#layanan">Layanan</a><a href="#fasilitas">Pabrik</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a><a href="#lacak">Lacak</a></nav>
 
-<main>
+<main id="main" tabindex="-1" style="outline:0">
 <!-- BERANDA -->
 <section class="view" id="v-beranda">
  <section class="hero dark" id="hero">
@@ -768,24 +864,32 @@ details.br td:last-child{text-align:right}
 <!-- PRODUK -->
 <section class="view" id="v-produk">
  <div class="wrap">
-  <p class="small mute" style="padding-top:22px"><a href="#katalog">Katalog</a> / <span id="crumb"></span></p>
+  <p class="small mute pcrumb"><a href="#katalog">Katalog</a> <span aria-hidden="true">/</span> <span id="crumb"></span></p>
   <div class="pwrap">
    <div class="pstick">
-    <div class="pstage"><div class="g2l"></div><img id="pImg" alt=""></div>
+    <div class="pstage" id="pStage" data-n="1"><div class="g2l"></div><img id="pImg" alt="">
+     <button class="pnav pprev" type="button" id="pPrev" aria-label="Foto sebelumnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+     <button class="pnav pnext" type="button" id="pNext" aria-label="Foto berikutnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+     <span class="pcount" id="pCount" aria-live="polite"></span>
+    </div>
     <div class="thumbs" id="thumbs"></div>
-    <p class="small mute" style="margin-top:14px" id="pDesc"></p>
+    <div class="pbar" id="pbar"><div><small>Harga per pcs</small><b id="pbU"></b><span id="pbT"></span></div><button class="btn buy" id="pbAdd" type="button">Masukkan keranjang</button></div>
    </div>
    <div>
     <p class="pill" id="pCat"></p>
     <h1 style="font-size:var(--fs-h1);margin-top:10px" id="pName"></h1>
+    <p class="mute lede" id="pDesc" style="margin-top:12px"></p>
+    <div class="pfacts" id="pFacts"></div>
+    <div class="pform">
     <div class="opt" id="optModel"><p>Model</p><div class="chips" id="models"></div></div>
     <div class="opt"><p>Ukuran dalam (cm)</p><div class="dims"><label>Panjang<input id="dP" type="number" inputmode="decimal" min="3" max="80"></label><label>Lebar<input id="dL" type="number" inputmode="decimal" min="3" max="80"></label><label id="tWrap">Tinggi<input id="dT" type="number" inputmode="decimal" min="1" max="60"></label></div><p class="ferr" id="dMsg" role="alert"></p></div>
     <div class="opt"><p>Bahan</p><div class="chips" id="mats"></div></div>
     <div class="opt"><p>Cetak</p><div class="chips" id="prints"></div></div>
-    <div class="opt"><p>Finishing</p><div class="checks" id="fins"></div></div>
-    <div class="opt"><p>Jumlah <span class="mute" id="moqTx" style="font-weight:400"></span></p><input type="range" id="qR" min="0" max="1000" aria-label="Jumlah"><input id="qN" type="number" inputmode="numeric" aria-label="Jumlah pcs"></div>
+    <div class="opt"><p>Finishing <span class="mute" style="font-weight:400">(boleh lebih dari satu)</span></p><div class="checks" id="fins"></div></div>
+    <div class="opt"><p>Jumlah <span class="mute" id="moqTx" style="font-weight:400"></span></p><div class="qrow"><div class="qin"><input id="qN" type="number" inputmode="numeric" aria-label="Jumlah pcs"><span>pcs</span></div><div class="qpre" id="qPre" role="group" aria-label="Pilih cepat jumlah"></div></div><input type="range" id="qR" min="0" max="1000" aria-label="Jumlah"></div>
     <div class="opt"><p>File desain <span class="mute" style="font-weight:400">(opsional, bisa menyusul)</span></p><input type="file" id="fileUp" accept=".pdf,.ai,.cdr,.png,.jpg" aria-label="File desain (opsional)"></div>
-    <div class="quote">
+    </div>
+    <div class="quote" id="quote">
      <p class="small" style="color:#aab0c8">Harga per pcs</p>
      <p class="unit" id="qUnit"></p>
      <p class="tot" id="qTot"></p>
@@ -795,10 +899,24 @@ details.br td:last-child{text-align:right}
      <details class="br"><summary>Rincian harga</summary><table id="qBr"></table></details>
      <div class="row" style="margin-top:16px"><button class="btn buy big" id="addCart" type="button">Masukkan keranjang</button><a class="btn ghost" href="#penawaran" data-rfq>Minta penawaran</a></div>
      <p class="msg" id="qMsg" role="status"></p>
+     <p class="qnote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.2 8 8 9 4.8-1 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><span>Ongkir dihitung di checkout. Bayar lewat QRIS, virtual account, kartu, atau paylater. Produksi dimulai setelah proof desain Anda setujui.</span></p>
     </div>
    </div>
   </div>
  </div>
+ <section class="band white" id="pMoreBand">
+  <div class="wrap">
+   <div class="pmore">
+    <div><h2>Spesifikasi</h2><dl class="pspec" id="pSpec"></dl></div>
+    <div><h2>Cara pesan</h2>
+     <ol class="psteps"><li><b>Atur spesifikasi</b><span>Pilih ukuran, bahan, cetak, dan jumlah. Harga langsung berubah.</span></li><li><b>Bayar online</b><span>Checkout sebagai tamu, tanpa akun. Ongkir otomatis dari kurir pilihan.</span></li><li><b>Setujui proof</b><span>Kami kirim proof digital. Produksi mulai setelah Anda setuju.</span></li><li><b>Produksi dan kirim</b><span>Pabrik mengerjakan, lalu kemasan dikirim. Status bisa dilacak.</span></li></ol>
+     <div class="pfaq" id="pFaq"></div></div>
+   </div>
+  </div>
+ </section>
+ <section class="band">
+  <div class="wrap"><div class="split" style="margin-bottom:28px"><div><p class="kicker" data-n="—">Lainnya</p><h2>Kemasan yang sering dipasangkan</h2></div><a class="btn ghost" href="#katalog">Lihat semua</a></div><div class="grid g4" id="pRel"></div></div>
+ </section>
 </section>
 
 <!-- KERANJANG -->
@@ -939,6 +1057,11 @@ details.br td:last-child{text-align:right}
  <section class="band white" style="padding-top:clamp(40px,5vw,64px)">
   <div class="wrap">
    <div class="split" style="margin-bottom:28px"><div><p class="kicker" data-n="01">Cetak</p><h2>Tiga cara cetak</h2></div><p class="mute lede">Mesin dipilih dari bahan dan jumlah. Anda cukup memilih jumlah warna.</p></div>
+   <div class="fin" style="margin-bottom:28px">
+    <figure><img data-src="photo/web/print-offset-1200.webp" alt="Detail cetak offset full color pada karton" loading="lazy"><figcaption><em>C-01</em><b>Offset full color</b></figcaption></figure>
+    <figure><img data-src="photo/web/print-flexo-1200.webp" alt="Cetak flexo navy langsung di karton gelombang kraft" loading="lazy"><figcaption><em>C-02</em><b>Flexo di karton gelombang</b></figcaption></figure>
+    <figure><img data-src="photo/web/print-digital-1200.webp" alt="Lembar sampel keluar dari mesin cetak digital" loading="lazy"><figcaption><em>C-03</em><b>Digital untuk sampel</b></figcaption></figure>
+   </div>
    <div class="svc" id="svcPrint"></div>
   </div>
  </section>
@@ -948,7 +1071,8 @@ details.br td:last-child{text-align:right}
    <div class="fin" style="margin-bottom:28px">
     <figure><img data-src="photo/web/finishing-foil-1200.webp" alt="Hot foil silver dan emboss pada karton navy" loading="lazy"><figcaption><em>F-01</em><b>Hot stamp &amp; emboss</b></figcaption></figure>
     <figure><img data-src="photo/web/finishing-spotuv-1200.webp" alt="Spot UV pada karton hitam" loading="lazy"><figcaption><em>F-02</em><b>Spot UV</b></figcaption></figure>
-    <figure><img data-src="photo/web/flatlay-materials-1200.webp" alt="Sampel bahan karton, kraft, dan foil" loading="lazy"><figcaption><em>F-03</em><b>Laminasi &amp; bahan</b></figcaption></figure>
+    <figure><img data-src="photo/web/finishing-laminate-1200.webp" alt="Karton navy laminasi doff di kiri dan glossy di kanan" loading="lazy"><figcaption><em>F-03</em><b>Laminasi doff &amp; glossy</b></figcaption></figure>
+    <figure><img data-src="photo/web/finishing-window-1200.webp" alt="Jendela mika pada box kraft berisi pastry" loading="lazy"><figcaption><em>F-04</em><b>Jendela mika</b></figcaption></figure>
    </div>
    <div class="svc" id="svcFin"></div>
    <div class="row" style="margin-top:32px"><a class="btn buy" href="#p-custom">Coba di kalkulator</a><a class="btn ghost" href="#penawaran">Minta penawaran</a></div>
@@ -1193,24 +1317,25 @@ const MODELS={
  sleeve:{n:'Sleeve & hang tag',fam:'card',pond:250000},
  insert:{n:'Sekat / insert',fam:'corr',pond:300000}
 };
+const SW={'Kraft E-flute':'kraft-e-flute','Putih E-flute':'white-e-flute','Kraft B-flute':'kraft-b-flute','Greyboard 2 mm + art paper':'greyboard-art','Greyboard 2 mm + kertas fancy':'greyboard-fancy','Ivory 350 gsm':'ivory-350','Duplex 310 gsm':'duplex-310','Art carton 350 gsm':'art-carton-350','Kraft food grade 300 gsm':'kraft-foodgrade','Ivory food grade 300 gsm':'ivory-350','Kraft 120 gsm':'kraft-120','Art paper 190 gsm + laminasi':'art-carton-350'};
 const PRINT=[['Polos',0],['1 warna',1],['2 warna',2],['Full color',4]];
 const FIN=[['Laminasi doff',0.35,0,0,1],['Spot UV',0,250,400000,2],['Hot stamp',0,300,550000,2],['Emboss',0,220,450000,2],['Jendela mika',0,250,300000,1]];
 const TIERS=[100,500,1000,2000,5000,10000,20000];
 const CATS=['Semua','Corrugated','Rigid box','Folding carton','Makanan','Tas & pouch','Pelengkap'];
 const P=[
- {s:'mailer-kraft',n:'Mailer box kraft',c:'Corrugated',m:'mailer',im:['mailer-kraft-closed','mailer-kraft-open','flat-dieline-sheet'],d:[25,18,8],mat:0,w:0,moq:100,t:'Untuk kirim produk online. Kokoh, bisa dikunci tanpa lakban.'},
- {s:'mailer-navy',n:'Mailer box cetak',c:'Corrugated',m:'mailer',im:['mailer-navy-closed','mailer-kraft-open'],d:[25,18,8],mat:1,w:3,moq:200,t:'Mailer dengan cetak warna penuh di luar, kraft di dalam.'},
- {s:'master-box',n:'Master box RSC',c:'Corrugated',m:'rsc',im:['master-box-rsc'],d:[40,30,30],mat:2,w:1,moq:100,t:'Karton luar untuk gudang dan pengiriman. B-flute lebih kuat ditumpuk.'},
+ {s:'mailer-kraft',n:'Mailer box kraft',c:'Corrugated',m:'mailer',im:['mailer-kraft-closed','mailer-kraft-open','flat-dieline-sheet','insert-in-mailer'],d:[25,18,8],mat:0,w:0,moq:100,t:'Untuk kirim produk online. Kokoh, bisa dikunci tanpa lakban.'},
+ {s:'mailer-navy',n:'Mailer box cetak',c:'Corrugated',m:'mailer',im:['mailer-navy-closed','mailer-navy-open'],d:[25,18,8],mat:1,w:3,moq:200,t:'Mailer dengan cetak warna penuh di luar, kraft di dalam.'},
+ {s:'master-box',n:'Master box RSC',c:'Corrugated',m:'rsc',im:['master-box-rsc','master-box-rsc-open'],d:[40,30,30],mat:2,w:1,moq:100,t:'Karton luar untuk gudang dan pengiriman. B-flute lebih kuat ditumpuk.'},
  {s:'rigid-navy',n:'Rigid box tutup-alas',c:'Rigid box',m:'rigid',im:['rigid-navy-lid','box-stack'],d:[20,20,9],mat:0,w:3,fin:[2],moq:100,t:'Box hadiah kaku. Cocok untuk hampers, parfum, dan produk premium.'},
- {s:'rigid-hampers',n:'Rigid box hampers',c:'Rigid box',m:'rigid',im:['rigid-white-ribbon'],d:[30,25,10],mat:1,w:0,fin:[2],moq:50,t:'Box hampers putih dengan pita. Bisa ditambah sekat.'},
- {s:'carton-kosmetik',n:'Folding carton kosmetik',c:'Folding carton',m:'tuck',im:['carton-white-tuck'],d:[6,6,16],mat:0,w:3,fin:[0],moq:500,t:'Box lipat untuk serum, parfum, dan obat. Dikirim datar.'},
- {s:'box-makanan',n:'Box makanan jendela',c:'Makanan',m:'food',im:['food-box-window'],d:[20,20,6],mat:0,w:1,fin:[4],moq:200,t:'Bahan food grade, jendela mika untuk kue dan pastry.'},
- {s:'box-martabak',n:'Box martabak',c:'Makanan',m:'food',im:['martabak-box'],d:[30,30,6],mat:0,w:1,moq:500,t:'Ukuran standar martabak. Tahan panas dan minyak.'},
- {s:'bag-kraft',n:'Paper bag kraft',c:'Tas & pouch',m:'bag',im:['paper-bag-kraft'],d:[25,12,30],mat:0,w:1,moq:200,t:'Tali kertas pilin. Untuk toko, kafe, dan event.'},
- {s:'bag-navy',n:'Paper bag premium',c:'Tas & pouch',m:'bag',im:['paper-bag-navy'],d:[30,12,35],mat:1,w:3,fin:[0],moq:200,t:'Laminasi doff dengan tali kur. Untuk butik dan korporat.'},
- {s:'pouch-kraft',n:'Standing pouch kraft',c:'Tas & pouch',m:'pouch',im:['pouch-kraft'],d:[14,8,22],mat:0,w:1,moq:500,t:'Zipper dan jendela. Untuk kopi, snack, dan teh.'},
- {s:'sleeve',n:'Sleeve & hang tag',c:'Pelengkap',m:'sleeve',im:['sleeve-hangtag'],d:[22,16,8],mat:0,w:1,moq:200,t:'Pembungkus luar yang membuat box polos terlihat bermerek.'},
- {s:'sekat',n:'Sekat / insert karton',c:'Pelengkap',m:'insert',im:['insert-divider'],d:[30,20,8],mat:0,w:0,moq:200,t:'Penahan botol dan produk pecah belah di dalam box.'}
+ {s:'rigid-hampers',n:'Rigid box hampers',c:'Rigid box',m:'rigid',im:['rigid-white-ribbon','rigid-white-open'],d:[30,25,10],mat:1,w:0,fin:[2],moq:50,t:'Box hampers putih dengan pita. Bisa ditambah sekat.'},
+ {s:'carton-kosmetik',n:'Folding carton kosmetik',c:'Folding carton',m:'tuck',im:['carton-white-tuck','carton-white-tuck-open','carton-white-flat'],d:[6,6,16],mat:0,w:3,fin:[0],moq:500,t:'Box lipat untuk serum, parfum, dan obat. Dikirim datar.'},
+ {s:'box-makanan',n:'Box makanan jendela',c:'Makanan',m:'food',im:['food-box-window','food-box-window-open'],d:[20,20,6],mat:0,w:1,fin:[4],moq:200,t:'Bahan food grade, jendela mika untuk kue dan pastry.'},
+ {s:'box-martabak',n:'Box martabak',c:'Makanan',m:'food',im:['martabak-box','martabak-box-open'],d:[30,30,6],mat:0,w:1,moq:500,t:'Ukuran standar martabak. Tahan panas dan minyak.'},
+ {s:'bag-kraft',n:'Paper bag kraft',c:'Tas & pouch',m:'bag',im:['paper-bag-kraft','paper-bag-kraft-flat'],d:[25,12,30],mat:0,w:1,moq:200,t:'Tali kertas pilin. Untuk toko, kafe, dan event.'},
+ {s:'bag-navy',n:'Paper bag premium',c:'Tas & pouch',m:'bag',im:['paper-bag-navy','paper-bag-navy-side'],d:[30,12,35],mat:1,w:3,fin:[0],moq:200,t:'Laminasi doff dengan tali kur. Untuk butik dan korporat.'},
+ {s:'pouch-kraft',n:'Standing pouch kraft',c:'Tas & pouch',m:'pouch',im:['pouch-kraft','pouch-kraft-back'],d:[14,8,22],mat:0,w:1,moq:500,t:'Zipper dan jendela. Untuk kopi, snack, dan teh.'},
+ {s:'sleeve',n:'Sleeve & hang tag',c:'Pelengkap',m:'sleeve',im:['sleeve-hangtag','sleeve-hangtag-off'],d:[22,16,8],mat:0,w:1,moq:200,t:'Pembungkus luar yang membuat box polos terlihat bermerek.'},
+ {s:'sekat',n:'Sekat / insert karton',c:'Pelengkap',m:'insert',im:['insert-divider','insert-in-mailer'],d:[30,20,8],mat:0,w:0,moq:200,t:'Penahan botol dan produk pecah belah di dalam box.'}
 ];
 const CUSTOM={s:'custom',n:'Kemasan custom',c:'Semua model',m:'mailer',im:['mailer-kraft-closed','mailer-navy-closed','rigid-navy-lid','carton-white-tuck'],d:[25,18,8],mat:0,w:1,moq:100,t:'Pilih model, ukuran, bahan, dan cetak. Harga per pcs langsung keluar.',custom:true};
 const MACH=[['Offset SM52','Cetak','Folding carton, sleeve, label full color'],['Flexo','Cetak','Cetak langsung di karton gelombang'],['Digital A3+','Cetak','Sampel dan order kecil'],['Laminating','Finishing','Laminasi doff dan glossy'],['Spot UV','Finishing','Kilap di area logo'],['Hot stamp / emboss','Finishing','Foil dan timbul'],['Pond die cut','Potong','Potong bentuk dengan pisau custom'],['Rotary slitter','Potong','Belah lembaran karton'],['Eccentric slotter','Potong','Slot dan lipatan box corrugated'],['Paper folding','Lipat','Lipat leaflet dan insert'],['Stitching','Rakit','Jahit kawat sambungan box'],['Tying','Kemas','Ikat bundel untuk kirim']];
@@ -1235,7 +1360,8 @@ function calc(s){
 
 /* ---------- cart ---------- */
 let cart=[];try{cart=JSON.parse(localStorage.getItem('bp-cart3')||'[]')}catch(e){}
-const save=()=>{try{localStorage.setItem('bp-cart3',JSON.stringify(cart))}catch(e){}$('cartN').textContent=cart.length};
+let _cn=-1;const cartBadge=()=>{const n=cart.length,b=$('cartN');b.textContent=n;b.hidden=!n;if(_cn>=0&&n>_cn){const c=$('cartBtn');c.classList.remove('bump');void c.offsetWidth;c.classList.add('bump')}_cn=n;c_lbl()};const c_lbl=()=>$('cartBtn').setAttribute('aria-label',cart.length?'Keranjang, '+cart.length+' item':'Keranjang');
+const save=()=>{try{localStorage.setItem('bp-cart3',JSON.stringify(cart))}catch(e){}cartBadge()};
 save();
 const byS=s=>P.find(p=>p.s===s)||CUSTOM;
 /* nomor WhatsApp Indonesia: 08… atau +62 8…, 10–15 digit */
@@ -1405,7 +1531,7 @@ const fromR=r=>{let q=qMin()*Math.pow(QMAX/qMin(),r/1000);const st=q<1000?50:q<5
 function openProduct(s){
  prod=s==='custom'?CUSTOM:P.find(p=>p.s===s);if(!prod){location.hash='katalog';return}
  st={m:prod.m,d:[...prod.d],mat:prod.mat,w:prod.w,f:[...(prod.fin||[])],q:Math.max(prod.moq,500)};view=0;
- $('crumb').textContent=prod.n;$('pName').textContent=prod.n;$('pCat').textContent=prod.c;$('pDesc').textContent=prod.t;
+ $('crumb').textContent=prod.n;$('pName').textContent=prod.n;$('pCat').textContent=prod.c;$('pDesc').textContent=prod.t;pExtra();
  $('optModel').style.display=prod.custom?'':'none';
  $('qMsg').textContent='';
  drawOpts();sync();
@@ -1414,21 +1540,21 @@ function openProduct(s){
 function drawOpts(){
  const M=MODELS[st.m];
  $('models').innerHTML=Object.entries(MODELS).map(([k,v])=>`<button class="chip" type="button" data-m="${k}" aria-pressed="${k===st.m}">${v.n}</button>`).join('');
- $('mats').innerHTML=MAT[M.fam].map((m,i)=>`<button class="chip" type="button" data-mat="${i}" aria-pressed="${i===st.mat}">${m[0]}</button>`).join('');
+ $('mats').innerHTML=MAT[M.fam].map((m,i)=>`<button class="chip" type="button" data-mat="${i}" aria-pressed="${i===st.mat}">${SW[m[0]]?`<img class="sw" src="${A}swatch/web/${SW[m[0]]}-160.webp" alt="" width="24" height="24">`:''}${m[0]}</button>`).join('');
  $('prints').innerHTML=PRINT.map((p,i)=>`<button class="chip" type="button" data-w="${i}" aria-pressed="${i===st.w}">${p[0]}</button>`).join('');
- $('fins').innerHTML=FIN.map((f,i)=>`<label><input type="checkbox" id="fin${i}" data-f="${i}" ${st.f.includes(i)?'checked':''}>${f[0]}<small>${f[4]?'+'+f[4]+' hr':''}</small></label>`).join('');
+ $('fins').innerHTML=FIN.map((f,i)=>`<label><input type="checkbox" id="fin${i}" data-f="${i}" ${st.f.includes(i)?'checked':''}>${f[0]}<small>${f[4]?'+'+f[4]+' hari':''}</small></label>`).join('');
  [$('dP').value,$('dL').value,$('dT').value]=st.d;
  $('moqTx').textContent='(minimum '+nf(qMin())+' pcs)';
- $('qR').value=toR(st.q);$('qN').value=st.q;$('qN').min=qMin();
- const ims=prod.custom?{mailer:['mailer-kraft-closed','mailer-kraft-open'],rsc:['master-box-rsc'],rigid:['rigid-navy-lid','rigid-white-ribbon'],tuck:['carton-white-tuck'],food:['food-box-window','martabak-box'],bag:['paper-bag-kraft','paper-bag-navy'],pouch:['pouch-kraft'],sleeve:['sleeve-hangtag'],insert:['insert-divider']}[st.m]:prod.im;
+ $('qR').value=toR(st.q);$('qN').value=st.q;$('qN').min=qMin();qPresets();
+ const ims=prod.custom?{mailer:['mailer-kraft-closed','mailer-kraft-open','mailer-navy-open'],rsc:['master-box-rsc','master-box-rsc-open'],rigid:['rigid-navy-lid','rigid-white-ribbon','rigid-white-open'],tuck:['carton-white-tuck','carton-white-tuck-open','carton-white-flat'],food:['food-box-window','food-box-window-open','martabak-box','martabak-box-open'],bag:['paper-bag-kraft','paper-bag-kraft-flat','paper-bag-navy','paper-bag-navy-side'],pouch:['pouch-kraft','pouch-kraft-back'],sleeve:['sleeve-hangtag','sleeve-hangtag-off'],insert:['insert-divider','insert-in-mailer']}[st.m]:prod.im;
  prod._ims=ims;if(view>=ims.length)view=0;
  $('thumbs').innerHTML=ims.map((n,i)=>`<button type="button" data-v="${i}" aria-pressed="${i===view}" aria-label="Tampilan ${i+1}"><img src="${img(n,'-600')}" alt=""></button>`).join('');
- $('pImg').src=img(ims[view]);$('pImg').alt=prod.n;
+ $('pImg').src=img(ims[view]);$('pImg').alt=prod.n+(ims.length>1?', foto '+(view+1)+' dari '+ims.length:'');$('pStage').dataset.n=ims.length;$('pCount').textContent=(view+1)+' / '+ims.length;
  dimCheck();
 }
 function sync(){
  const r=calc(st);
- $('qUnit').textContent=rp(r.unit);
+ $('qUnit').textContent=rp(r.unit);$('pbU').textContent=rp(r.unit);$('pbT').textContent='Total '+rp(r.total);qPresets();
  $('qTot').textContent=`Total ${rp(r.total)} untuk ${nf(st.q)} pcs`;
  $('qLead').textContent=r.lead+' hari';$('qKg').textContent=nf(Math.max(1,r.kg))+' kg';$('qDisc').textContent=r.disc?r.disc*100+'%':'–';
  const tiers=TIERS.filter(t=>t>=qMin());const us=tiers.map(t=>calc({...st,q:t}).unit),mx=Math.max(...us);
@@ -1444,11 +1570,33 @@ $('v-produk').addEventListener('click',e=>{
 });
 $('fins').addEventListener('change',e=>{const i=+e.target.dataset.f;st.f=e.target.checked?[...st.f,i].sort():st.f.filter(x=>x!==i);sync()});
 const DLIM=[['Panjang',3,80],['Lebar',3,80],['Tinggi',1,60]];
+
+/* ---------- halaman produk: pelengkap ---------- */
+function qPresets(){
+ const t=[qMin(),...TIERS.filter(x=>x>qMin()&&x<=QMAX)].slice(0,6);
+ $('qPre').innerHTML=t.map(n=>`<button type="button" data-qp="${n}" aria-pressed="${n===st.q}">${nf(n)}</button>`).join('');
+}
+function pExtra(){
+ const M=MODELS[st.m],fam=MAT[M.fam],lead=calc(st).lead;
+ $('pFacts').innerHTML=`<span>Mulai ${nf(qMin())} pcs</span><span>Produksi ±${lead} hari</span><span>Ukuran bisa disesuaikan</span>`;
+ const rows=[['Jenis',M.n],['Ukuran awal',prod.d.join(' × ')+' cm, bisa diubah'],['Bahan',fam.map(m=>m[0]).join(', ')],['Cetak',PRINT.map(x=>x[0]).join(', ')],['Finishing',FIN.map(f=>f[0]).join(', ')],['Minimum order',nf(qMin())+' pcs'],['Maksimum online',nf(QMAX)+' pcs']];
+ $('pSpec').innerHTML=rows.map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('');
+ $('pFaq').innerHTML=[['Boleh pesan kurang dari minimum?','Jumlah di bawah '+nf(qMin())+' pcs belum bisa lewat toko online. Kirim permintaan penawaran dan tim marketing akan mencarikan jalan keluarnya.'],['Bagaimana kalau ukuran saya tidak ada?','Ukuran bebas selama masih dalam batas mesin. Kalau di luar batas, kirim permintaan penawaran.'],['Apakah harganya sudah termasuk ongkir?','Belum. Ongkir dihitung otomatis di checkout dari berat dan kota tujuan.'],['Kapan produksi dimulai?','Setelah pembayaran diterima dan proof desain Anda setujui. Lama produksi dihitung dari saat itu.']].map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
+ const rel=[...P.filter(x=>x!==prod&&x.c===prod.c),...P.filter(x=>x!==prod&&x.c!==prod.c)].slice(0,4);
+ $('pRel').innerHTML=rel.map((x,i)=>pcard(x,P.indexOf(x))).join('');
+}
+$('qPre').addEventListener('click',e=>{const b=e.target.closest('[data-qp]');if(!b)return;$('qN').value=b.dataset.qp;$('qN').dispatchEvent(new Event('change'))});
+const pGo=d=>{const n=prod._ims.length;view=(view+d+n)%n;drawOpts()};
+$('pPrev').onclick=()=>pGo(-1);$('pNext').onclick=()=>pGo(1);
+$('pStage').addEventListener('keydown',e=>{if(e.key==='ArrowLeft')pGo(-1);if(e.key==='ArrowRight')pGo(1)});
+$('pbAdd').onclick=()=>$('addCart').click();
+if('IntersectionObserver' in window){const vis=new Set(),io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));$('pbar').classList.toggle('off',vis.size>0)});[$('quote'),document.querySelector('footer')].forEach(x=>io.observe(x))}
+
 /* ukuran di luar kapasitas mesin: tampilkan pesan dan kunci tombol keranjang */
 function dimCheck(){
  const bad=['dP','dL','dT'].map((id,i)=>{const v=parseFloat($(id).value),[n,a,b]=DLIM[i],ok=v>=a&&v<=b;$(id).setAttribute('aria-invalid',!ok);return ok?'':`${n} ${a}–${b} cm`}).filter(Boolean);
  $('dMsg').innerHTML=bad.length?`Ukuran di luar kapasitas mesin. Isi ${bad.join(', ')}. Untuk ukuran lain, <a href="#penawaran">minta penawaran</a>.`:'';
- $('addCart').disabled=!!bad.length;return !bad.length}
+ $('addCart').disabled=$('pbAdd').disabled=!!bad.length;return !bad.length}
 ['dP','dL','dT'].forEach((id,i)=>$(id).addEventListener('input',e=>{const v=parseFloat(e.target.value),[,a,b]=DLIM[i];if(v>=a&&v<=b){st.d[i]=v;sync()}dimCheck()}));
 $('qR').addEventListener('input',e=>{st.q=fromR(+e.target.value);$('qN').value=st.q;sync()});
 $('qN').addEventListener('change',e=>{let v=Math.round(+e.target.value||0);if(v<qMin())v=qMin();if(v>QMAX){$('qMsg').textContent='Di atas 20.000 pcs, minta penawaran khusus agar harga dan jadwal disesuaikan.';v=QMAX}else $('qMsg').textContent='';st.q=v;e.target.value=v;$('qR').value=toR(v);sync()});
@@ -1641,6 +1789,22 @@ document.addEventListener('click',e=>{if(!e.target.closest('#wafab,#wapop'))$('w
 $('ftop').onclick=()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 $('wapop').addEventListener('click',e=>{const a=e.target.closest('a[data-wa]');if(!a)return;e.preventDefault();$('waNote').textContent='Membuka chat dengan '+a.dataset.wa+'…'});
 
+
+/* ---------- navbar ---------- */
+function navMark(h,v){
+ const sec=h.startsWith('p-')||v==='katalog'||v==='kat'?'katalog':v==='ind'?'industri':['keranjang','checkout','selesai'].includes(v)?'':v;
+ document.querySelectorAll('[data-nav]').forEach(a=>{const on=a.dataset.nav===sec;if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ menu(false);
+}
+$('skip').onclick=e=>{e.preventDefault();$('main').focus();$('main').scrollIntoView()};
+const hdr=$('hdr'),mb=$('menuBtn'),mp=$('mpanel');
+function menu(o){mb.setAttribute('aria-expanded',o);mp.classList.toggle('open',o);mb.setAttribute('aria-label',o?'Tutup menu':'Menu');if(o)mp.removeAttribute('inert');else mp.setAttribute('inert','')}
+menu(false);
+mb.onclick=()=>menu(mb.getAttribute('aria-expanded')!=='true');
+addEventListener('keydown',e=>{if(e.key==='Escape'&&mb.getAttribute('aria-expanded')==='true'){menu(false);mb.focus()}});
+document.addEventListener('click',e=>{if(mb.getAttribute('aria-expanded')==='true'&&!e.target.closest('#hdr'))menu(false)});
+addEventListener('resize',()=>{if(innerWidth>1099)menu(false)});
+let hdrS=false;addEventListener('scroll',()=>{const y=scrollY>12;if(y!==hdrS){hdrS=y;hdr.classList.toggle('scrolled',y)}},{passive:true});
 const TITLES={beranda:'Brispack · Pabrik kemasan custom di Tasikmalaya',katalog:'Katalog kemasan · Brispack',produk:'Produk · Brispack',keranjang:'Keranjang · Brispack',checkout:'Checkout · Brispack',selesai:'Status pesanan · Brispack',lacak:'Lacak pesanan · Brispack',tentang:'Tentang kami · Brispack',fasilitas:'Mesin & fasilitas · Brispack',layanan:'Layanan cetak & finishing · Brispack',industri:'Kemasan per industri · Brispack',ind:'Industri · Brispack',kat:'Kategori · Brispack',penawaran:'Minta penawaran · Brispack',kontak:'Kontak & lokasi · Brispack',syarat:'Syarat & ketentuan · Brispack',pengembalian:'Kebijakan pengembalian · Brispack',privasi:'Kebijakan privasi · Brispack'};
 function route(){
  const h=location.hash.slice(1)||'beranda';
@@ -1648,7 +1812,7 @@ function route(){
  if(!$('v-'+v))v='beranda';
  document.title=TITLES[v]||'Brispack';
  document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+v));
- document.querySelectorAll('nav.main a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+h&&!a.dataset.go));
+ navMark(h,v);document.body.classList.toggle('pv',v==='produk');
  if(v==='katalog')drawGrid();
  if(v==='produk')openProduct(h.slice(2));
  if(v==='keranjang')drawCart();

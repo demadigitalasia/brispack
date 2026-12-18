@@ -196,3 +196,257 @@ Dark navy textured paper surface with a single kraft box corner entering the fra
 ## Catatan pemeriksaan
 
 Semua produk 1254 × 1254 px (target 2048), RGBA dengan keempat sudut transparan. P-09 dibuat ulang untuk memperbaiki alpha. P-16 hanya untuk ilustrasi. Komposisi desktop dan ponsel dibuat terpisah sehingga detail bisa berbeda. F-12–F-14 adalah ilustrasi AI, bukan dokumentasi fasilitas.
+
+## Audit 18 Desember 2026
+
+Imagegen bawaan. Master D dan E memakai resolusi asli. G dikecilkan ke 1024 px. D-02 dan D-06 dibersihkan dari sisa alpha ≤3. Versi web D diberi margin sekitar 12%. D-09 serta G-07 hingga G-09 dibuat ulang untuk memperjelas bentuk dan tepi bahan. D memakai alpha dengan empat sudut transparan. Pola D-05 dibuat ulang untuk melengkapi flap samping. D-06 memiliki pantulan putih pada mika. Detail pasangan E dapat berbeda. G adalah ilustrasi bahan, warna dan ketebalan perlu dicocokkan dengan sampel asli.
+
+### D-01 · assets/png/mailer-navy-open.png (1254 × 1254)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Edit reference to show SAME physical product, preserve proportions, thickness, color and lighting. Isolated on true transparent background, centered with 12% margin, 3/4 slightly above unless otherwise specified, soft contact shadow only, no extra props, square 2048x2048. The navy mailer box with the lid open upright. Outside printed solid deep navy #1C2161 matte; INSIDE is plain natural kraft corrugated; kraft visible on all cut edges; empty clean interior with tuck flap and side ears.
+
+Referensi assets/png/mailer-navy-closed.png
+
+- assets/png/web/mailer-navy-open.webp · 64900 byte · q82
+
+- assets/png/web/mailer-navy-open-600.webp · 21368 byte · q82
+
+### D-02 · assets/png/master-box-rsc-open.png (1254 × 1254)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Edit reference to show SAME physical product, preserve proportions, thickness, color and lighting. Isolated on true transparent background, centered with 12% margin, 3/4 slightly above unless otherwise specified, soft contact shadow only, no extra props, square 2048x2048. The same brown corrugated shipping carton, no tape, top flaps folded open outward, empty inside, B-flute visible on flap edges.
+
+Referensi assets/png/master-box-rsc.png
+
+- assets/png/web/master-box-rsc-open.webp · 91330 byte · q82
+
+- assets/png/web/master-box-rsc-open-600.webp · 25748 byte · q82
+
+### D-03 · assets/png/rigid-white-open.png (1254 × 1254)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Edit reference to show SAME physical product, preserve proportions, thickness, color and lighting. Isolated on true transparent background, centered with 12% margin, 3/4 slightly above unless otherwise specified, soft contact shadow only, no extra props, square 2048x2048. The same white rigid gift box with the lid removed and leaning against the base, ribbon untied and lying beside it, inside lined with a plain white card insert with two empty rectangular cavities.
+
+Referensi assets/png/rigid-white-ribbon.png
+
+- assets/png/web/rigid-white-open.webp · 96724 byte · q82
+
+- assets/png/web/rigid-white-open-600.webp · 32436 byte · q82
+
+### D-04 · assets/png/carton-white-tuck-open.png (1254 × 1254)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Edit reference to show SAME physical product, preserve proportions, thickness, color and lighting. Isolated on true transparent background, centered with 12% margin, 3/4 slightly above unless otherwise specified, soft contact shadow only, no extra props, square 2048x2048. The same tall white folding carton with the top tuck flap open and bent back, dust flaps visible, empty.
+
+Referensi assets/png/carton-white-tuck.png
+
+- assets/png/web/carton-white-tuck-open.webp · 35408 byte · q82
+
+- assets/png/web/carton-white-tuck-open-600.webp · 12130 byte · q82
+
+### D-05 · assets/png/carton-white-flat.png (1254 × 1254)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Edit reference to show SAME physical product, preserve proportions, thickness, color and lighting. Isolated on true transparent background, centered with 12% margin, orthographic top down, first reference style only, second reference product, four long parallel equal panels and one slender glue tab, both end closures on same panel, soft contact shadow only, no extra props, square 2048x2048. A flat unfolded white folding-carton net (straight tuck end, tall cosmetic box), clean crease lines, top-down orthographic view, no perspective, same style as assets/png/flat-dieline-sheet.png but white ivory board. Required geometry from left to right: narrow glue tab, side panel with short trapezoid dust flaps at BOTH ends, front panel with large tuck closures at BOTH ends, side panel with short trapezoid dust flaps at BOTH ends, plain rear panel. Exactly four dust flaps, two tuck flaps with rounded tabs. All on a single plane.
+
+Referensi assets/png/flat-dieline-sheet.png, assets/png/carton-white-tuck.png
+
+- assets/png/web/carton-white-flat.webp · 63254 byte · q82
+
+- assets/png/web/carton-white-flat-600.webp · 22706 byte · q82
+
+### D-06 · assets/png/food-box-window-open.png (1254 × 1254)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Edit reference to show SAME physical product, preserve proportions, thickness, color and lighting. Isolated on true transparent background, centered with 12% margin, 3/4 slightly above unless otherwise specified, soft contact shadow only, no extra props, square 2048x2048. The same kraft food box with the windowed lid open upright, clear plastic window visible from the inside, empty food-grade interior.
+
+Referensi assets/png/food-box-window.png
+
+- assets/png/web/food-box-window-open.webp · 88944 byte · q82
+
+- assets/png/web/food-box-window-open-600.webp · 28302 byte · q82
+
+### D-07 · assets/png/martabak-box-open.png (1254 × 1254)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Edit reference to show SAME physical product, preserve proportions, thickness, color and lighting. Isolated on true transparent background, centered with 12% margin, 3/4 slightly above unless otherwise specified, soft contact shadow only, no extra props, square 2048x2048. The same square flat kraft martabak box with the lid fully open, empty, slightly lighter grease-resistant inner surface.
+
+Referensi assets/png/martabak-box.png
+
+- assets/png/web/martabak-box-open.webp · 70594 byte · q82
+
+- assets/png/web/martabak-box-open-600.webp · 22518 byte · q82
+
+### D-08 · assets/png/paper-bag-kraft-flat.png (1254 × 1254)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Edit reference to show SAME physical product, preserve proportions, thickness, color and lighting. Isolated on true transparent background, centered with 12% margin, 3/4 slightly above unless otherwise specified, soft contact shadow only, no extra props, square 2048x2048. The same kraft paper bag folded flat as delivered, gusset folded in, twisted handles lying flat on top, viewed at a slight angle from above.
+
+Referensi assets/png/paper-bag-kraft.png
+
+- assets/png/web/paper-bag-kraft-flat.webp · 95810 byte · q82
+
+- assets/png/web/paper-bag-kraft-flat-600.webp · 27894 byte · q82
+
+### D-09 · assets/png/paper-bag-navy-side.png (1254 × 1254)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Edit reference to show SAME physical product, preserve proportions, thickness, color and lighting. Isolated on true transparent background, centered with 12% margin, 3/4 slightly above unless otherwise specified, soft contact shadow only, no extra props, square 2048x2048. The same deep navy matte paper bag seen from a side 3/4 angle so the side gusset is visible, close enough to show the rope handle knotted through a reinforced hole. Rotate bag 50 degrees to expose full width of pleated narrow side. View looking down into bag, see small navy stopper knots inside the bag behind eyelets.
+
+Referensi assets/png/paper-bag-navy.png
+
+- assets/png/web/paper-bag-navy-side.webp · 39100 byte · q82
+
+- assets/png/web/paper-bag-navy-side-600.webp · 13966 byte · q82
+
+### D-10 · assets/png/pouch-kraft-back.png (1254 × 1254)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Edit reference to show SAME physical product, preserve proportions, thickness, color and lighting. Isolated on true transparent background, centered with 12% margin, 3/4 slightly above unless otherwise specified, soft contact shadow only, no extra props, square 2048x2048. The same kraft stand-up pouch seen from the back (no window), top zipper slightly open, bottom gusset visible.
+
+Referensi assets/png/pouch-kraft.png
+
+- assets/png/web/pouch-kraft-back.webp · 80228 byte · q82
+
+- assets/png/web/pouch-kraft-back-600.webp · 20210 byte · q82
+
+### D-11 · assets/png/sleeve-hangtag-off.png (1254 × 1254)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Edit reference to show SAME physical product, preserve proportions, thickness, color and lighting. Isolated on true transparent background, centered with 12% margin, 3/4 slightly above unless otherwise specified, soft contact shadow only, no extra props, square 2048x2048. The same white box with the kraft sleeve slid halfway off to one side, the blank kraft hang tag on twine lying in front of it.
+
+Referensi assets/png/sleeve-hangtag.png
+
+- assets/png/web/sleeve-hangtag-off.webp · 93278 byte · q82
+
+- assets/png/web/sleeve-hangtag-off-600.webp · 28778 byte · q82
+
+### D-12 · assets/png/insert-in-mailer.png (1254 × 1254)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Edit reference to show SAME physical product, preserve proportions, thickness, color and lighting. Isolated on true transparent background, centered with 12% margin, 3/4 slightly above unless otherwise specified, soft contact shadow only, no extra props, square 2048x2048. The same 6-compartment corrugated insert placed inside the open kraft mailer box, holding four small unlabeled amber glass bottles; two compartments empty.
+
+Referensi assets/png/insert-divider.png, assets/png/mailer-kraft-open.png
+
+- assets/png/web/insert-in-mailer.webp · 112750 byte · q82
+
+- assets/png/web/insert-in-mailer-600.webp · 32426 byte · q82
+
+### E-01 · assets/photo/print-offset.png (1672 × 941)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Abstract macro, shallow DOF, full bleed landscape 16:9 desktop 1600x900, protect center 85% for trim. Extreme macro of a full-colour offset print on white ivory carton: a smooth abstract gradient of navy, silver-grey and a touch of burnt orange, CMYK halftone rosette dots visible at the edge of focus, a folded carton corner in the frame, shallow depth of field.
+
+- assets/photo/web/print-offset-1600.webp · 186912 byte · q78
+
+- assets/photo/web/print-offset-1200.webp · 127696 byte · q78
+
+### E-01-m · assets/photo/print-offset-m.png (1122 × 1402)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Abstract macro, shallow DOF, full bleed portrait 4:5 mobile centered subject 1080x1350, protect center 85% for trim. Extreme macro of a full-colour offset print on white ivory carton: a smooth abstract gradient of navy, silver-grey and a touch of burnt orange, CMYK halftone rosette dots visible at the edge of focus, a folded carton corner in the frame, shallow depth of field.
+
+- assets/photo/web/print-offset-m-1080.webp · 163154 byte · q78
+
+### E-02 · assets/photo/print-flexo.png (1672 × 941)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Abstract macro, shallow DOF, full bleed landscape 16:9 desktop 1600x900, protect center 85% for trim. Macro of a solid one-colour deep navy geometric shape flexo-printed directly on natural kraft corrugated board, slight ink texture following the paper fibres, corrugated flute visible on the cut edge, raking side light.
+
+- assets/photo/web/print-flexo-1600.webp · 139618 byte · q78
+
+- assets/photo/web/print-flexo-1200.webp · 94836 byte · q78
+
+### E-02-m · assets/photo/print-flexo-m.png (1122 × 1402)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Abstract macro, shallow DOF, full bleed portrait 4:5 mobile centered subject 1080x1350, protect center 85% for trim. Macro of a solid one-colour deep navy geometric shape flexo-printed directly on natural kraft corrugated board, slight ink texture following the paper fibres, corrugated flute visible on the cut edge, raking side light.
+
+- assets/photo/web/print-flexo-m-1080.webp · 163544 byte · q78
+
+### E-03 · assets/photo/print-digital.png (1672 × 941)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Abstract macro, shallow DOF, full bleed landscape 16:9 desktop 1600x900, protect center 85% for trim. A small stack of freshly printed short-run sample sheets (abstract colourful box nets) in the output tray of a compact digital press, soft daylight, clean and modern, no screens with text.
+
+- assets/photo/web/print-digital-1600.webp · 88492 byte · q78
+
+- assets/photo/web/print-digital-1200.webp · 54992 byte · q78
+
+### E-03-m · assets/photo/print-digital-m.png (1122 × 1402)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Abstract macro, shallow DOF, full bleed portrait 4:5 mobile centered subject 1080x1350, protect center 85% for trim. A small stack of freshly printed short-run sample sheets (abstract colourful box nets) in the output tray of a compact digital press, soft daylight, clean and modern, no screens with text.
+
+- assets/photo/web/print-digital-m-1080.webp · 97438 byte · q78
+
+### E-04 · assets/photo/finishing-laminate.png (1672 × 941)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Abstract macro, shallow DOF, full bleed landscape 16:9 desktop 1600x900, protect center 85% for trim. Two deep navy boards side by side on a warm grey surface: the left one matte (soft, no reflection), the right one glossy with a crisp light reflection sliding across it; clear visual contrast between matte and gloss.
+
+- assets/photo/web/finishing-laminate-1600.webp · 50118 byte · q78
+
+- assets/photo/web/finishing-laminate-1200.webp · 28762 byte · q78
+
+### E-04-m · assets/photo/finishing-laminate-m.png (1122 × 1402)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Abstract macro, shallow DOF, full bleed portrait 4:5 mobile centered subject 1080x1350, protect center 85% for trim. Two deep navy boards side by side on a warm grey surface: the left one matte (soft, no reflection), the right one glossy with a crisp light reflection sliding across it; clear visual contrast between matte and gloss.
+
+- assets/photo/web/finishing-laminate-m-1080.webp · 53164 byte · q78
+
+### E-05 · assets/photo/finishing-window.png (1672 × 941)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Abstract macro, shallow DOF, full bleed landscape 16:9 desktop 1600x900, protect center 85% for trim. Macro of a die-cut window with a clear plastic film on a kraft food box lid, light passing through the film, clean cut edge with visible board thickness, a blurred pastry inside.
+
+- assets/photo/web/finishing-window-1600.webp · 74648 byte · q78
+
+- assets/photo/web/finishing-window-1200.webp · 49106 byte · q78
+
+### E-05-m · assets/photo/finishing-window-m.png (1122 × 1402)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Abstract macro, shallow DOF, full bleed portrait 4:5 mobile centered subject 1080x1350, protect center 85% for trim. Macro of a die-cut window with a clear plastic film on a kraft food box lid, light passing through the film, clean cut edge with visible board thickness, a blurred pastry inside.
+
+- assets/photo/web/finishing-window-m-1080.webp · 88118 byte · q78
+
+### G-01 · assets/swatch/kraft-e-flute.png (1024 × 1024)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Material swatch square 1024x1024 top-down orthographic macro, flat even light, no shadows, board surface fills upper 88%, show ONE horizontal cut edge across bottom so thickness/flute visible, no other edges, no graphics. natural kraft corrugated, E-flute (thin waves) on the cut edge
+
+- assets/swatch/web/kraft-e-flute-160.webp · 1454 byte · q80
+
+### G-02 · assets/swatch/white-e-flute.png (1024 × 1024)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Material swatch square 1024x1024 top-down orthographic macro, flat even light, no shadows, board surface fills upper 88%, show ONE horizontal cut edge across bottom so thickness/flute visible, no other edges, no graphics. white-top corrugated, E-flute on the cut edge
+
+- assets/swatch/web/white-e-flute-160.webp · 648 byte · q80
+
+### G-03 · assets/swatch/kraft-b-flute.png (1024 × 1024)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Material swatch square 1024x1024 top-down orthographic macro, flat even light, no shadows, board surface fills upper 88%, show ONE horizontal cut edge across bottom so thickness/flute visible, no other edges, no graphics. natural kraft corrugated, B-flute (larger waves) on the cut edge
+
+- assets/swatch/web/kraft-b-flute-160.webp · 1514 byte · q80
+
+### G-04 · assets/swatch/greyboard-art.png (1024 × 1024)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Material swatch square 1024x1024 top-down orthographic macro, flat even light, no shadows, board surface fills upper 88%, show ONE horizontal cut edge across bottom so thickness/flute visible, no other edges, no graphics. 2 mm grey chipboard wrapped in smooth white art paper, chipboard visible on the edge
+
+- assets/swatch/web/greyboard-art-160.webp · 340 byte · q80
+
+### G-05 · assets/swatch/greyboard-fancy.png (1024 × 1024)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Material swatch square 1024x1024 top-down orthographic macro, flat even light, no shadows, board surface fills upper 88%, show ONE horizontal cut edge across bottom so thickness/flute visible, no other edges, no graphics. 2 mm grey chipboard wrapped in textured linen-embossed navy fancy paper
+
+- assets/swatch/web/greyboard-fancy-160.webp · 488 byte · q80
+
+### G-06 · assets/swatch/ivory-350.png (1024 × 1024)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Material swatch square 1024x1024 top-down orthographic macro, flat even light, no shadows, board surface fills upper 88%, show ONE horizontal cut edge across bottom so thickness/flute visible, no other edges, no graphics. bright white smooth ivory board 350 gsm
+
+- assets/swatch/web/ivory-350-160.webp · 260 byte · q80
+
+### G-07 · assets/swatch/duplex-310.png (1024 × 1024)
+
+Photorealistic flat lay material sample, 1024x1024 square. duplex board: white coated top, grey back visible on the edge. Single thin SOLID sheet of dense pressed paper, perfectly flat, uniform, filling frame edge to edge. One straight horizontal cut near bottom showing a hairline solid grey recycled pulp edge against a narrow strip of navy background. No air gaps, no waves, no flutes, no corrugation, no ridges. Even diffuse front-left light, no shadows, no text, graphics, logos or people.
+
+- assets/swatch/web/duplex-310-160.webp · 182 byte · q80
+
+### G-08 · assets/swatch/art-carton-350.png (1024 × 1024)
+
+Photorealistic flat lay material sample, 1024x1024 square. glossy-smooth white art carton. Single thin SOLID sheet of dense pressed paper, perfectly flat, uniform, filling frame edge to edge. One straight horizontal cut near bottom showing a hairline solid bright white paper edge against a narrow strip of navy background. No air gaps, no waves, no flutes, no corrugation, no ridges. Even diffuse front-left light, no shadows, no text, graphics, logos or people.
+
+- assets/swatch/web/art-carton-350-160.webp · 220 byte · q80
+
+### G-09 · assets/swatch/kraft-foodgrade.png (1024 × 1024)
+
+Photorealistic flat lay material sample, 1024x1024 square. clean food-grade kraft board, smooth even surface. Single thin SOLID sheet of dense pressed paper, perfectly flat, uniform, filling frame edge to edge. One straight horizontal cut near bottom showing a hairline solid kraft brown edge against a narrow strip of navy background. No air gaps, no waves, no flutes, no corrugation, no ridges. Even diffuse front-left light, no shadows, no text, graphics, logos or people.
+
+- assets/swatch/web/kraft-foodgrade-160.webp · 378 byte · q80
+
+### G-10 · assets/swatch/kraft-120.png (1024 × 1024)
+
+Brispack premium photorealistic editorial product photography, realistic straight folds, fine paper fibres, soft front-left studio key, subtle rim. Palette where applicable navy #1C2161, kraft #B98A5A, paper #EEECE8, silver #A9AFB8, midnight #0E1033. No text, letters, numbers, logos, barcodes, people or watermarks anywhere. Material swatch square 1024x1024 top-down orthographic macro, flat even light, no shadows, board surface fills upper 88%, show ONE horizontal cut edge across bottom so thickness/flute visible, no other edges, no graphics. thin kraft paper 120 gsm, visible fibres, slightly creased
+
+- assets/swatch/web/kraft-120-160.webp · 1232 byte · q80

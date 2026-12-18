@@ -614,5 +614,397 @@
   "height": 675,
   "bytes": 61994,
   "alt": "Tumpukan karton di atas palet di gudang"
+ },
+ {
+  "id": "mailer-navy-open",
+  "path": "assets/png/web/mailer-navy-open.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 64900,
+  "alt": "Mailer navy terbuka dengan bagian dalam kraft"
+ },
+ {
+  "id": "mailer-navy-open-600",
+  "path": "assets/png/web/mailer-navy-open-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 21368,
+  "alt": "Mailer navy terbuka dengan bagian dalam kraft"
+ },
+ {
+  "id": "master-box-rsc-open",
+  "path": "assets/png/web/master-box-rsc-open.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 91330,
+  "alt": "Kardus pengiriman dengan empat penutup terbuka"
+ },
+ {
+  "id": "master-box-rsc-open-600",
+  "path": "assets/png/web/master-box-rsc-open-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 25748,
+  "alt": "Kardus pengiriman dengan empat penutup terbuka"
+ },
+ {
+  "id": "rigid-white-open",
+  "path": "assets/png/web/rigid-white-open.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 96724,
+  "alt": "Kotak hadiah putih dengan dua ruang dan pita perak"
+ },
+ {
+  "id": "rigid-white-open-600",
+  "path": "assets/png/web/rigid-white-open-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 32436,
+  "alt": "Kotak hadiah putih dengan dua ruang dan pita perak"
+ },
+ {
+  "id": "carton-white-tuck-open",
+  "path": "assets/png/web/carton-white-tuck-open.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 35408,
+  "alt": "Karton kosmetik putih dengan tutup terbuka"
+ },
+ {
+  "id": "carton-white-tuck-open-600",
+  "path": "assets/png/web/carton-white-tuck-open-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 12130,
+  "alt": "Karton kosmetik putih dengan tutup terbuka"
+ },
+ {
+  "id": "carton-white-flat",
+  "path": "assets/png/web/carton-white-flat.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 63254,
+  "alt": "Pola datar karton kosmetik putih"
+ },
+ {
+  "id": "carton-white-flat-600",
+  "path": "assets/png/web/carton-white-flat-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 22706,
+  "alt": "Pola datar karton kosmetik putih"
+ },
+ {
+  "id": "food-box-window-open",
+  "path": "assets/png/web/food-box-window-open.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 88944,
+  "alt": "Kotak makanan kraft terbuka dengan jendela mika"
+ },
+ {
+  "id": "food-box-window-open-600",
+  "path": "assets/png/web/food-box-window-open-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 28302,
+  "alt": "Kotak makanan kraft terbuka dengan jendela mika"
+ },
+ {
+  "id": "martabak-box-open",
+  "path": "assets/png/web/martabak-box-open.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 70594,
+  "alt": "Kotak martabak terbuka dengan lapisan dalam terang"
+ },
+ {
+  "id": "martabak-box-open-600",
+  "path": "assets/png/web/martabak-box-open-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 22518,
+  "alt": "Kotak martabak terbuka dengan lapisan dalam terang"
+ },
+ {
+  "id": "paper-bag-kraft-flat",
+  "path": "assets/png/web/paper-bag-kraft-flat.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 95810,
+  "alt": "Tas kertas kraft terlipat rata"
+ },
+ {
+  "id": "paper-bag-kraft-flat-600",
+  "path": "assets/png/web/paper-bag-kraft-flat-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 27894,
+  "alt": "Tas kertas kraft terlipat rata"
+ },
+ {
+  "id": "paper-bag-navy-side",
+  "path": "assets/png/web/paper-bag-navy-side.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 39100,
+  "alt": "Sisi tas kertas navy dengan tali kepang"
+ },
+ {
+  "id": "paper-bag-navy-side-600",
+  "path": "assets/png/web/paper-bag-navy-side-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 13966,
+  "alt": "Sisi tas kertas navy dengan tali kepang"
+ },
+ {
+  "id": "pouch-kraft-back",
+  "path": "assets/png/web/pouch-kraft-back.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 80228,
+  "alt": "Bagian belakang pouch kraft dengan zip terbuka"
+ },
+ {
+  "id": "pouch-kraft-back-600",
+  "path": "assets/png/web/pouch-kraft-back-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 20210,
+  "alt": "Bagian belakang pouch kraft dengan zip terbuka"
+ },
+ {
+  "id": "sleeve-hangtag-off",
+  "path": "assets/png/web/sleeve-hangtag-off.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 93278,
+  "alt": "Kotak putih dengan selongsong kraft dan label gantung"
+ },
+ {
+  "id": "sleeve-hangtag-off-600",
+  "path": "assets/png/web/sleeve-hangtag-off-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 28778,
+  "alt": "Kotak putih dengan selongsong kraft dan label gantung"
+ },
+ {
+  "id": "insert-in-mailer",
+  "path": "assets/png/web/insert-in-mailer.webp",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 112750,
+  "alt": "Mailer dengan enam sekat dan empat botol kaca amber"
+ },
+ {
+  "id": "insert-in-mailer-600",
+  "path": "assets/png/web/insert-in-mailer-600.webp",
+  "width": 600,
+  "height": 600,
+  "bytes": 32426,
+  "alt": "Mailer dengan enam sekat dan empat botol kaca amber"
+ },
+ {
+  "id": "print-offset-1600",
+  "path": "assets/photo/web/print-offset-1600.webp",
+  "width": 1600,
+  "height": 900,
+  "bytes": 186912,
+  "alt": "Detail titik raster cetak offset pada karton ivory"
+ },
+ {
+  "id": "print-offset-1200",
+  "path": "assets/photo/web/print-offset-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 127696,
+  "alt": "Detail titik raster cetak offset pada karton ivory"
+ },
+ {
+  "id": "print-offset-m-1080",
+  "path": "assets/photo/web/print-offset-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 163154,
+  "alt": "Detail titik raster cetak offset pada karton ivory"
+ },
+ {
+  "id": "print-flexo-1600",
+  "path": "assets/photo/web/print-flexo-1600.webp",
+  "width": 1600,
+  "height": 900,
+  "bytes": 139618,
+  "alt": "Tinta navy cetak flexo pada kardus kraft"
+ },
+ {
+  "id": "print-flexo-1200",
+  "path": "assets/photo/web/print-flexo-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 94836,
+  "alt": "Tinta navy cetak flexo pada kardus kraft"
+ },
+ {
+  "id": "print-flexo-m-1080",
+  "path": "assets/photo/web/print-flexo-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 163544,
+  "alt": "Tinta navy cetak flexo pada kardus kraft"
+ },
+ {
+  "id": "print-digital-1600",
+  "path": "assets/photo/web/print-digital-1600.webp",
+  "width": 1600,
+  "height": 900,
+  "bytes": 88492,
+  "alt": "Lembar contoh kemasan hasil cetak digital"
+ },
+ {
+  "id": "print-digital-1200",
+  "path": "assets/photo/web/print-digital-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 54992,
+  "alt": "Lembar contoh kemasan hasil cetak digital"
+ },
+ {
+  "id": "print-digital-m-1080",
+  "path": "assets/photo/web/print-digital-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 97438,
+  "alt": "Lembar contoh kemasan hasil cetak digital"
+ },
+ {
+  "id": "finishing-laminate-1600",
+  "path": "assets/photo/web/finishing-laminate-1600.webp",
+  "width": 1600,
+  "height": 900,
+  "bytes": 50118,
+  "alt": "Perbandingan laminasi doff dan mengilap pada karton navy"
+ },
+ {
+  "id": "finishing-laminate-1200",
+  "path": "assets/photo/web/finishing-laminate-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 28762,
+  "alt": "Perbandingan laminasi doff dan mengilap pada karton navy"
+ },
+ {
+  "id": "finishing-laminate-m-1080",
+  "path": "assets/photo/web/finishing-laminate-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 53164,
+  "alt": "Perbandingan laminasi doff dan mengilap pada karton navy"
+ },
+ {
+  "id": "finishing-window-1600",
+  "path": "assets/photo/web/finishing-window-1600.webp",
+  "width": 1600,
+  "height": 900,
+  "bytes": 74648,
+  "alt": "Detail jendela mika pada kotak kue kraft"
+ },
+ {
+  "id": "finishing-window-1200",
+  "path": "assets/photo/web/finishing-window-1200.webp",
+  "width": 1200,
+  "height": 675,
+  "bytes": 49106,
+  "alt": "Detail jendela mika pada kotak kue kraft"
+ },
+ {
+  "id": "finishing-window-m-1080",
+  "path": "assets/photo/web/finishing-window-m-1080.webp",
+  "width": 1080,
+  "height": 1350,
+  "bytes": 88118,
+  "alt": "Detail jendela mika pada kotak kue kraft"
+ },
+ {
+  "id": "kraft-e-flute-160",
+  "path": "assets/swatch/web/kraft-e-flute-160.webp",
+  "width": 160,
+  "height": 160,
+  "bytes": 1454,
+  "alt": "Kraft gelombang tipis E-flute"
+ },
+ {
+  "id": "white-e-flute-160",
+  "path": "assets/swatch/web/white-e-flute-160.webp",
+  "width": 160,
+  "height": 160,
+  "bytes": 648,
+  "alt": "Karton putih gelombang E-flute"
+ },
+ {
+  "id": "kraft-b-flute-160",
+  "path": "assets/swatch/web/kraft-b-flute-160.webp",
+  "width": 160,
+  "height": 160,
+  "bytes": 1514,
+  "alt": "Kraft gelombang B-flute"
+ },
+ {
+  "id": "greyboard-art-160",
+  "path": "assets/swatch/web/greyboard-art-160.webp",
+  "width": 160,
+  "height": 160,
+  "bytes": 340,
+  "alt": "Greyboard dengan lapisan kertas art putih"
+ },
+ {
+  "id": "greyboard-fancy-160",
+  "path": "assets/swatch/web/greyboard-fancy-160.webp",
+  "width": 160,
+  "height": 160,
+  "bytes": 488,
+  "alt": "Greyboard dengan lapisan linen navy"
+ },
+ {
+  "id": "ivory-350-160",
+  "path": "assets/swatch/web/ivory-350-160.webp",
+  "width": 160,
+  "height": 160,
+  "bytes": 260,
+  "alt": "Karton ivory putih 350 gsm"
+ },
+ {
+  "id": "duplex-310-160",
+  "path": "assets/swatch/web/duplex-310-160.webp",
+  "width": 160,
+  "height": 160,
+  "bytes": 182,
+  "alt": "Karton dupleks 310 gsm dengan lapisan balik abu-abu"
+ },
+ {
+  "id": "art-carton-350-160",
+  "path": "assets/swatch/web/art-carton-350-160.webp",
+  "width": 160,
+  "height": 160,
+  "bytes": 220,
+  "alt": "Art carton putih mengilap 350 gsm"
+ },
+ {
+  "id": "kraft-foodgrade-160",
+  "path": "assets/swatch/web/kraft-foodgrade-160.webp",
+  "width": 160,
+  "height": 160,
+  "bytes": 378,
+  "alt": "Kraft halus untuk kemasan makanan"
+ },
+ {
+  "id": "kraft-120-160",
+  "path": "assets/swatch/web/kraft-120-160.webp",
+  "width": 160,
+  "height": 160,
+  "bytes": 1232,
+  "alt": "Kertas kraft tipis 120 gsm"
  }
 ]
