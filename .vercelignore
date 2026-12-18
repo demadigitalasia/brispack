@@ -2,12 +2,17 @@
 /*
 !/mockup
 !/vercel.json
+!/favicon.ico
 !/assets
 /assets/*
 !/assets/3d
 !/assets/photo
 !/assets/png
 !/assets/payment
+!/assets/og
+!/assets/logo
+/assets/logo/*
+!/assets/logo/apple-touch-icon-180.png
 /assets/3d/*
 !/assets/3d/seq
 !/assets/3d/seq-m
@@ -17,3 +22,5 @@
 !/assets/photo/web
 /assets/png/*
 !/assets/png/web
+/assets/og/*
+!/assets/og/og-1200x630.jpg
